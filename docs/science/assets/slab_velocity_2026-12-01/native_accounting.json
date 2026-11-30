@@ -1,0 +1,11 @@
+{
+  "array": "887300",
+  "completed_slots": 19,
+  "reserved_core_seconds": 3164,
+  "worker_cpu_seconds": 699,
+  "checked_returned_files": 38,
+  "all_exit_zero": true,
+  "end_and_abort_email_configured": true,
+  "returned_hash_manifest_sha256": "72c7d9efcf6cd718f04ca00073a5de46aa1f77303a1146beabdae59d530d1a30",
+  "pbs_accounting_sha256": "9f8bcca0de60f0d8c0c7315620330c209add2e56a32b9ce103b1f1c9fc2fe99f"
+}

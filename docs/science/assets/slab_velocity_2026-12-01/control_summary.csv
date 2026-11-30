@@ -1,0 +1,13 @@
+cohort,depth,fit,images,distinct_image_mask_pairs,empty,false_outline,undefined,incomplete_support,false_area_min_kpc2,false_area_max_kpc2
+remaining_18,slab30,old_initial,18,4,10,8,0,0,0.0,27027.818931334477
+remaining_18,slab30,true_initial_velocity,18,4,10,8,0,0,0.0,27027.818931334477
+remaining_18,slab30,initial_evolved_velocity,18,18,6,12,0,0,0.0,27869.996632950802
+remaining_18,slab10,old_initial,18,4,10,8,0,0,0.0,30936.49256726513
+remaining_18,slab10,true_initial_velocity,18,4,10,8,0,0,0.0,30936.49256726513
+remaining_18,slab10,initial_evolved_velocity,18,18,6,12,0,0,0.0,31601.87278011273
+exposed_pilot,slab30,old_initial,1,1,0,1,0,0,27027.818931334477,27027.818931334477
+exposed_pilot,slab30,true_initial_velocity,1,1,0,1,0,0,27027.818931334477,27027.818931334477
+exposed_pilot,slab30,initial_evolved_velocity,1,1,0,1,0,0,21592.40630171055,21592.40630171055
+exposed_pilot,slab10,old_initial,1,1,0,1,0,0,30936.49256726513,30936.49256726513
+exposed_pilot,slab10,true_initial_velocity,1,1,0,1,0,0,30936.49256726513,30936.49256726513
+exposed_pilot,slab10,initial_evolved_velocity,1,1,0,1,0,0,25212.789751751658,25212.789751751658
