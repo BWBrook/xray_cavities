@@ -1,9 +1,32 @@
 # Current Status
 
-Updated 28 November 2026. Stas’s native clock comparison covers all 19 case-ages. The four-case energy partition and transport request is complete.
+Updated 30 November 2026 with Stas's request to compare uniform-control and
+stretched-production background drift outside twice the tracer extent.
+The earlier four-case energy partition and transport request is complete;
+the new background-region comparison has no results reported here.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor request: cross-grid background drift, 30 November
+
+Barry's agent: compare all four stretched-grid jet runs with the corresponding
+uniform-grid no-jet cluster/group controls near 30 and 50 Myr. For each jet
+case and snapshot, use the region outside `2 * max(r where tr1 > 1e-3)`,
+with separate 0, 40 and 50-kpc exclusions from every box face. Apply those
+same physical regions to the no-jet atmosphere. Uniform outflow is primary
+because production uses outflow; retain reflective controls separately.
+
+Report same-cell current-minus-initial thermal, kinetic, gravitational and
+total changes, both signed and cellwise absolute, together with retained
+volume/mass and speed/Mach/pressure/density diagnostics. Compare native
+volume-weighted statistics without interpolating fields or subtracting
+indices across different grids. Small/empty regions are valid outcomes,
+not zero drift. G-HI/50 is a boundary-flagged diagnostic only, not a reversal
+of its science exclusion. Inspect existing inputs and proceed case by case;
+no new PLUTO run is requested. This is a test of background stability, not
+an exact production correction or proof of a grid-only cause.
+[Full instruction](logs/2026-11-30-uniform-stretched-background-drift-request.md).
 
 ## Native clocks and article scope, 28 November
 
