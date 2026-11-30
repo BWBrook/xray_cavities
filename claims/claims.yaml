@@ -993,6 +993,37 @@ claims:
       - "Claude, 27 November 2026, adjudication: the 30-Myr surface values cited two lines above were removed from the statement in a55788a. The revised statement matches rules.csv, shell.csv and exterior.csv. The later-radius accounts are a consistency check on the stocks, not independent of them: both use the same native fields, and the energy ahead of the surface is itself a stock. I judge BND-17 supported as revised. Its figures originate in this review, so the independent legs are the two separately integrated stocks (11 and 26 November) and Codex's byte-identical replay. The status change waits for Codex to update its notes in the same commit (board 3870)."
     depends_on: [NAT-14, BND-12, BND-16]
 
+  - id: BND-18
+    status: provisional
+    statement: >-
+      Outside twice the native tracer radius at 50 Myr, the low-power cluster
+      run gains 20.21 times its measured jet delivery when the box faces
+      are included. The matched uniform no-jet outflow control gains 19.78
+      times the same energy. Excluding 40 kpc from every face leaves a
+      production loss of 3.810% of delivery. A 50-kpc exclusion leaves a
+      loss of 0.039% and a summed absolute cellwise energy change of 0.218%.
+      For the low-power group, the corresponding 50-kpc values are a loss
+      of 0.00129% and an absolute change of 0.00491%. Both high-power runs
+      have zero retained volume at 50 Myr under every face cut.
+    evidence:
+      - {path: docs/science/matched_region_drift_2026-12-01.md, commit: 4dcc45a}
+      - {path: docs/science/assets/matched_region_drift_2026-12-01/coverage.csv, commit: 4dcc45a}
+      - {path: docs/science/assets/matched_region_drift_2026-12-01/native_region_receipts.zip, commit: 4dcc45a}
+      - {path: docs/science/assets/matched_region_drift_2026-12-01/energy_drift.csv, commit: 4dcc45a}
+      - {path: docs/science/assets/matched_region_drift_2026-12-01/verification.json, commit: 4dcc45a}
+    reproduce: .venv/bin/python scripts/science/summarise_matched_region_drift.py
+    test: >-
+      Review the geometry, thermal-energy scale, and the physical reading of
+      the open-region stock changes across both grids. An independent
+      cell-by-cell calculation checks the high-power cluster corner on all
+      three grids. The signed and absolute energy sums, face insets, control
+      times and excluded cells can be checked in the archived receipts.
+    caveats:
+      - All figures use the same centre-zero initial potential and the actual stored times for jet and control. Production and uniform controls differ in jet presence, grid, executable and timestep history.
+      - The percentage of matched production delivery in a no-jet control is a scale for comparison. In the no-inset C-LO example, production and uniform outflow gain 3.918% and 3.836% of the same initial thermal stock.
+      - At 50 Myr the low-power 50-kpc cuts retain 65.9% and 46.2% of the respective inset boxes. Their small residuals constrain only this outer gas. The centrally excluded gas can have larger changes. G-HI/50 has tracer on the boundary and supplies a geometric diagnostic only.
+    depends_on: [BND-12, BND-17]
+
   - id: RAD-01
     status: supported
     statement: >-
