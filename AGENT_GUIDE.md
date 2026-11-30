@@ -16,6 +16,19 @@ Its form is an experiment; see the end.
 
 ## Current analysis scope
 
+Supervisor direction, 30 November 2026: the paper asks how well literature
+cavity-energetics approaches capture jet feedback. Its primary contribution
+is native enthalpy versus actual injected energy, initially assuming perfect
+cavity geometry/pressure recovery. The second question is which dynamical
+age estimate is best supported for each simulation and evolutionary stage,
+benchmarked against true age and interpreted by physical regime rather than
+adopting one universal clock. Explore projected X-ray recovery third, with
+progressively less emphasis. This supersedes the earlier proposed
+X-ray-before-clocks narrative, without
+changing any measurement status. Barry should recast the abstract and outline
+before expanding sections. See the
+[energetics-first scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md).
+
 Supervisor decision, 25 November 2026: radio spectral-age inference is
 outside this analysis and paper. Use all three standard cavity-age
 prescriptions, sound crossing, buoyant rise and refill, to convert enthalpy

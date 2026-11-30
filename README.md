@@ -1,12 +1,16 @@
 # X-ray cavities as measures of jet energy
 
-How faithfully do cavities in X-ray images measure the energy that radio
-jets transfer to hot gas in galaxy clusters and groups?
+How well do literature approaches to X-ray cavity energetics capture jet
+feedback in galaxy clusters and groups?
 
 This project tests that inference against four deterministic hydrodynamic
-jet simulations. It compares the full three-dimensional fluid state with
-synthetic X-ray and radio observations, separating the physical energy proxy, the measurement
-of cavity geometry, and the age estimate used to infer power. The primary
+jet simulations. The current paper primarily tests native cavity enthalpy
+against actual injected energy, initially assuming perfect cavity recovery.
+It then asks which dynamical age estimate is most appropriate for each
+simulation and evolutionary stage, followed by a limited study of projected
+X-ray recovery. See the
+[30 November framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md).
+The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate
 the measured net injector gas power through the age of each measurement.
 The tables also give labelled jet power times age and the 4pV literature comparator.

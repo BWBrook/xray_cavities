@@ -1,12 +1,34 @@
 # Current Status
 
-Updated 30 November 2026 with Stas's requests for bow-shock Mach/enthalpy
-comparisons, velocity-excluded slab fits and cross-grid background drift.
+Updated 30 November 2026 with Stas's energetics-first paper framing and
+requests for shock/Mach, slab-background and cross-grid drift comparisons.
 The earlier four-case energy partition and transport request is complete;
 the new background-region comparison has no results reported here.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor direction: energetics-first paper, 30 November
+
+Frame the paper around how well literature cavity-energetics approaches
+capture jet feedback. The order is **(1) native enthalpy versus total actual
+jet input, assuming perfect cavity recovery; (2) dynamical age proxies to
+convert energy into power; (3) projected X-ray cavity recovery**. Step 1 is
+the principal contribution, with a secondary exploration of step 2 and a
+limited treatment of step 3. Radio spectral ageing remains excluded.
+
+For step 2, identify and discuss the best-supported **dynamical** age estimate
+for each simulation and evolutionary stage, not a universal best clock or a
+spectral age. Benchmark the separate proxies against true simulation age and
+explain the regime dependence. Allow that none may be reliable; do not select
+a clock because its error happens to cancel the enthalpy error in jet power.
+
+Barry should recast the abstract and outline in this order and with this
+weighting before further section drafting. This supersedes the 28 November
+proposal's placement of X-ray recovery before clocks, not its measurement
+records. Component budgets, qualified Mach tests and background-drift checks
+support the main energy comparison; pending tests are not established results.
+[Scope and suggested structure](logs/2026-11-30-energetics-first-paper-scope.md).
 
 ## Supervisor request: shock Mach and energy underestimate, 30 November
 
@@ -110,7 +132,8 @@ separately, not as a single averaged age or a fixed factor relating clocks.
 Keep true simulation age as a control, 2.5pV primary and 4pV as the literature
 comparison. Compare powers with matched actual injector supply divided by
 true elapsed age; retain the nominal power as a separate reference.
-The physical-energy / observed-volume / assumed-age sequence remains.
+The 30 November direction above supersedes the earlier ordering: native
+energy first, case-dependent dynamical ages second, X-ray projection third.
 
 The active manuscript's radio-age methods/results have been removed. The
 historical RAD-01 evidence is not deleted or invalidated. See the
