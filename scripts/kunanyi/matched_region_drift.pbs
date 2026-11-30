@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -N matched_drift
+#PBS -q normal
+#PBS -J 0-17%4
+#PBS -l select=1:ncpus=1:mem=6gb
+#PBS -l walltime=02:00:00
+#PBS -m ae
+#PBS -j oe
+set -euo pipefail
+umask 077
+cd "${PBS_O_WORKDIR:?}"
+printf '%s  stage.sha256\n' "${DRIFT_STAGE_SHA:?}" | sha256sum --check --quiet -
+sha256sum --check --quiet stage.sha256
+ref="${CLOCK_REFERENCE_STAGE:?}"
+(cd "$ref" && printf '%s  stage.sha256\n' '6d891b93b5905a686d7f6c457cba881bab4e1df6a892cdcc7da39d56cdca3215' | sha256sum --check --quiet - && sha256sum --check --quiet stage.sha256)
+export PYTHONPATH="$ref/science" PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+printf -v receipt 'results/task_%02d.json' "${PBS_ARRAY_INDEX:?}"
+/share/apps/software/Anaconda3/2024.02-1/bin/python -B -u measure_matched_region_drift.py \
+    --inputs inputs --task "$PBS_ARRAY_INDEX" --output "$receipt"

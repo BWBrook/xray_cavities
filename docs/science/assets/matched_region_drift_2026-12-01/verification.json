@@ -1,0 +1,15 @@
+{
+  "completed_native_tasks": 18,
+  "empty_primary_regions": 21,
+  "expected_native_tasks": 18,
+  "flagged_endpoint_measured_radius_kpc": 250.40073759009258,
+  "largest_corner_scaled_disagreement": 5.590583600863062e-11,
+  "legacy_whole_inset_l1_checks": 48,
+  "maximum_matched_fraction_of_legacy_inset_l1": 0.9999983649854792,
+  "measured_nonempty_primary_regions": 51,
+  "native_reader_sha256": [
+    "68cc370de28d0753806b708155a58e979b5b8dd634b494f44c37f8f4720f4661"
+  ],
+  "scalar_corner_fields_checked": 36,
+  "scalar_corner_maxima_checked": 6
+}

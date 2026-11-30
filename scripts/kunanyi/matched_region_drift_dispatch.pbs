@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -N matched_drift
+#PBS -q normal
+#PBS -l select=1:ncpus=1:mem=6gb
+#PBS -l walltime=05:00:00
+#PBS -m ae
+#PBS -j oe
+set -euo pipefail
+cd "${PBS_O_WORKDIR:?}"
+printf '%s  science.sha256\n' '278abcecfcc120c7a364ccc4245b9225f0a918c82283cf71f9b3a29b751e5300' | sha256sum --check --quiet -
+sha256sum --check --quiet science.sha256
+worker=${PBS_ARRAY_INDEX:?}
+if [[ $worker == 0 ]]; then
+    /share/apps/software/Anaconda3/2024.02-1/bin/python -B review_matched_region_drift.py --inputs inputs --output results/corner_review.json
+fi
+for (( index=worker; index<18; index+=4 )); do
+    PBS_ARRAY_INDEX=$index bash matched_region_drift.pbs
+done

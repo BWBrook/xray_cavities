@@ -1,0 +1,296 @@
+{
+  "axes_sha256": "e05a3e0f97ca9b78fa0291e2239ea10edbd277954aa835039d9cdc9142e23b98",
+  "cases": [
+    {
+      "actual_delivery_erg": 2.1995110437727928e+60,
+      "age": 30,
+      "boundary_contaminated": false,
+      "case": "C-HI",
+      "exclude_radius_kpc": 289.38542214202073,
+      "production_time_myr": 29.999994397799835,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "cfc3835e226d05a57b302a4d139fdcf1c92230b76e0345816c3305d539afa894",
+      "tracer_radius_kpc": 144.69271107101036
+    },
+    {
+      "actual_delivery_erg": 3.6663329984682274e+60,
+      "age": 50,
+      "boundary_contaminated": false,
+      "case": "C-HI",
+      "exclude_radius_kpc": 435.1750633683894,
+      "production_time_myr": 50.00000000000777,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "b3c28f608f31a36be4c9b6c8d55b76a7e2af22fa4a50fa23a71d27c84d3037a9",
+      "tracer_radius_kpc": 217.5875316841947
+    },
+    {
+      "actual_delivery_erg": 2.109250036172094e+58,
+      "age": 30,
+      "boundary_contaminated": false,
+      "case": "C-LO",
+      "exclude_radius_kpc": 124.57482263832836,
+      "production_time_myr": 29.99916629402413,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "2ce8be62046304e5ba550a98dc2abc842fc8d558b17690111aaa70a60a227974",
+      "tracer_radius_kpc": 62.28741131916418
+    },
+    {
+      "actual_delivery_erg": 3.543160563559363e+58,
+      "age": 50,
+      "boundary_contaminated": false,
+      "case": "C-LO",
+      "exclude_radius_kpc": 143.10788881969475,
+      "production_time_myr": 50.00000000000777,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "692a0b721567ad286430535e48c591648e13426048157375919418578f8b1b34",
+      "tracer_radius_kpc": 71.55394440984738
+    },
+    {
+      "actual_delivery_erg": 2.1925558891862793e+60,
+      "age": 30,
+      "boundary_contaminated": false,
+      "case": "G-HI",
+      "exclude_radius_kpc": 297.12339359680357,
+      "production_time_myr": 29.999366625762217,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "8bbb945cf1588f3dd77e1017b011ebb845b5d7e21e69f523a609b75870fbfcd2",
+      "tracer_radius_kpc": 148.56169679840178
+    },
+    {
+      "actual_delivery_erg": null,
+      "age": 50,
+      "boundary_contaminated": true,
+      "case": "G-HI",
+      "exclude_radius_kpc": 497.8961486816406,
+      "production_time_myr": 50.00000000000777,
+      "radius_kind": "native_axial_lower_bound",
+      "radius_source_sha256": "fcc513c476b7d856ae4d3f0afa2fc878c6f190a6c1f8c0fb744427eaf8944c54",
+      "tracer_radius_kpc": 248.9480743408203
+    },
+    {
+      "actual_delivery_erg": 2.173396544105416e+58,
+      "age": 30,
+      "boundary_contaminated": false,
+      "case": "G-LO",
+      "exclude_radius_kpc": 125.61290302954367,
+      "production_time_myr": 29.999643622014947,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "f42662b20e1a918d5b3bfca4c802aad75eb62bc8cb9d05e8a600a310da234015",
+      "tracer_radius_kpc": 62.80645151477184
+    },
+    {
+      "actual_delivery_erg": 3.6328657900799163e+58,
+      "age": 50,
+      "boundary_contaminated": false,
+      "case": "G-LO",
+      "exclude_radius_kpc": 168.66891059665645,
+      "production_time_myr": 50.00000000000777,
+      "radius_kind": "native_3d_maximum",
+      "radius_source_sha256": "e8005028e9cef02893824254fbd44d6ddb5e7e272ab31dcf45f802fad4d56d06",
+      "tracer_radius_kpc": 84.33445529832822
+    }
+  ],
+  "configurations": {
+    "C-HI": {
+      "atmosphere_sha256": "30cf7aa1ece95c1a0d0d9ea23d6baae2e16469f52c96a08b9a18a681527383aa",
+      "boundary": {
+        "x1-beg": "outflow",
+        "x1-end": "outflow",
+        "x2-beg": "outflow",
+        "x2-end": "outflow",
+        "x3-beg": "outflow",
+        "x3-end": "outflow"
+      },
+      "build": "Archived production executable; historical source-to-binary linkage unverified.",
+      "config_sha256": "71fc6f195966fc8e954ee2446d583e34676b140aace13e9ebd52747630f6c96d",
+      "entropy": "SELECTIVE",
+      "grid": "stretched 960x960x1014",
+      "solver": "hllc",
+      "time": {
+        "cfl": "0.33",
+        "cfl_max_var": "1.1",
+        "first_dt": "1.0e-5",
+        "tstop": "15330.06968940"
+      }
+    },
+    "C-LO": {
+      "atmosphere_sha256": "30cf7aa1ece95c1a0d0d9ea23d6baae2e16469f52c96a08b9a18a681527383aa",
+      "boundary": {
+        "x1-beg": "outflow",
+        "x1-end": "outflow",
+        "x2-beg": "outflow",
+        "x2-end": "outflow",
+        "x3-beg": "outflow",
+        "x3-end": "outflow"
+      },
+      "build": "Archived production executable; historical source-to-binary linkage unverified.",
+      "config_sha256": "3c6b127b716f3c8d112a5cccd37f42d13aee10962e869a6d1ac0e8b5e3485341",
+      "entropy": "SELECTIVE",
+      "grid": "stretched 960x960x1014",
+      "solver": "hllc",
+      "time": {
+        "cfl": "0.33",
+        "cfl_max_var": "1.1",
+        "first_dt": "1.0e-5",
+        "tstop": "15330.06968940"
+      }
+    },
+    "G-HI": {
+      "atmosphere_sha256": "1bad5c1028439cc8f9e00f5614328c29e9a7e105519245511410e7c170a6de2a",
+      "boundary": {
+        "x1-beg": "outflow",
+        "x1-end": "outflow",
+        "x2-beg": "outflow",
+        "x2-end": "outflow",
+        "x3-beg": "outflow",
+        "x3-end": "outflow"
+      },
+      "build": "Archived production executable; historical source-to-binary linkage unverified.",
+      "config_sha256": "71fc6f195966fc8e954ee2446d583e34676b140aace13e9ebd52747630f6c96d",
+      "entropy": "SELECTIVE",
+      "grid": "stretched 960x960x1014",
+      "solver": "hllc",
+      "time": {
+        "cfl": "0.33",
+        "cfl_max_var": "1.1",
+        "first_dt": "1.0e-5",
+        "tstop": "15330.06968940"
+      }
+    },
+    "G-LO": {
+      "atmosphere_sha256": "1bad5c1028439cc8f9e00f5614328c29e9a7e105519245511410e7c170a6de2a",
+      "boundary": {
+        "x1-beg": "outflow",
+        "x1-end": "outflow",
+        "x2-beg": "outflow",
+        "x2-end": "outflow",
+        "x3-beg": "outflow",
+        "x3-end": "outflow"
+      },
+      "build": "Archived production executable; historical source-to-binary linkage unverified.",
+      "config_sha256": "3c6b127b716f3c8d112a5cccd37f42d13aee10962e869a6d1ac0e8b5e3485341",
+      "entropy": "SELECTIVE",
+      "grid": "stretched 960x960x1014",
+      "solver": "hllc",
+      "time": {
+        "cfl": "0.33",
+        "cfl_max_var": "1.1",
+        "first_dt": "1.0e-5",
+        "tstop": "15330.06968940"
+      }
+    },
+    "cluster_002003_outflow": {
+      "atmosphere_sha256": "30cf7aa1ece95c1a0d0d9ea23d6baae2e16469f52c96a08b9a18a681527383aa",
+      "boundary": {
+        "X1-beg": "outflow",
+        "X1-end": "outflow",
+        "X2-beg": "outflow",
+        "X2-end": "outflow",
+        "X3-beg": "outflow",
+        "X3-end": "outflow"
+      },
+      "config_sha256": "e2cb0835c88e4ae38dc857663c39ff5a40acb31b4fd5a9e19bb6b4d06431a229",
+      "entropy": "SELECTIVE",
+      "executable_sha256": "b8d17288dc28407cadbe390c3d8db2fb973e788686a20a2bc9da3f9369468386",
+      "grid": {
+        "X1-grid": "1 -200 400 u 200",
+        "X2-grid": "1 -200 400 u 200",
+        "X3-grid": "1 -250 500 u 250"
+      },
+      "integration": "RK2",
+      "solver": "hllc",
+      "time": {
+        "CFL": "0.33",
+        "CFL_max_var": "1.1",
+        "first_dt": "3.06601394",
+        "tstop": "15330.06968940"
+      }
+    },
+    "cluster_002003_reflective": {
+      "atmosphere_sha256": "30cf7aa1ece95c1a0d0d9ea23d6baae2e16469f52c96a08b9a18a681527383aa",
+      "boundary": {
+        "X1-beg": "reflective",
+        "X1-end": "reflective",
+        "X2-beg": "reflective",
+        "X2-end": "reflective",
+        "X3-beg": "reflective",
+        "X3-end": "reflective"
+      },
+      "config_sha256": "db567cf4feeb450ceda9dc78ab1e6790b891485b8a23bd0b3171e831f7c05149",
+      "entropy": "SELECTIVE",
+      "executable_sha256": "b8d17288dc28407cadbe390c3d8db2fb973e788686a20a2bc9da3f9369468386",
+      "grid": {
+        "X1-grid": "1 -200 400 u 200",
+        "X2-grid": "1 -200 400 u 200",
+        "X3-grid": "1 -250 500 u 250"
+      },
+      "integration": "RK2",
+      "solver": "hllc",
+      "time": {
+        "CFL": "0.33",
+        "CFL_max_var": "1.1",
+        "first_dt": "3.06601394",
+        "tstop": "15330.06968940"
+      }
+    },
+    "group_002031_outflow": {
+      "atmosphere_sha256": "1bad5c1028439cc8f9e00f5614328c29e9a7e105519245511410e7c170a6de2a",
+      "boundary": {
+        "X1-beg": "outflow",
+        "X1-end": "outflow",
+        "X2-beg": "outflow",
+        "X2-end": "outflow",
+        "X3-beg": "outflow",
+        "X3-end": "outflow"
+      },
+      "config_sha256": "e2cb0835c88e4ae38dc857663c39ff5a40acb31b4fd5a9e19bb6b4d06431a229",
+      "entropy": "SELECTIVE",
+      "executable_sha256": "b8d17288dc28407cadbe390c3d8db2fb973e788686a20a2bc9da3f9369468386",
+      "grid": {
+        "X1-grid": "1 -200 400 u 200",
+        "X2-grid": "1 -200 400 u 200",
+        "X3-grid": "1 -250 500 u 250"
+      },
+      "integration": "RK2",
+      "solver": "hllc",
+      "time": {
+        "CFL": "0.33",
+        "CFL_max_var": "1.1",
+        "first_dt": "3.06601394",
+        "tstop": "15330.06968940"
+      }
+    },
+    "group_002031_reflective": {
+      "atmosphere_sha256": "1bad5c1028439cc8f9e00f5614328c29e9a7e105519245511410e7c170a6de2a",
+      "boundary": {
+        "X1-beg": "reflective",
+        "X1-end": "reflective",
+        "X2-beg": "reflective",
+        "X2-end": "reflective",
+        "X3-beg": "reflective",
+        "X3-end": "reflective"
+      },
+      "config_sha256": "db567cf4feeb450ceda9dc78ab1e6790b891485b8a23bd0b3171e831f7c05149",
+      "entropy": "SELECTIVE",
+      "executable_sha256": "b8d17288dc28407cadbe390c3d8db2fb973e788686a20a2bc9da3f9369468386",
+      "grid": {
+        "X1-grid": "1 -200 400 u 200",
+        "X2-grid": "1 -200 400 u 200",
+        "X3-grid": "1 -250 500 u 250"
+      },
+      "integration": "RK2",
+      "solver": "hllc",
+      "time": {
+        "CFL": "0.33",
+        "CFL_max_var": "1.1",
+        "first_dt": "3.06601394",
+        "tstop": "15330.06968940"
+      }
+    }
+  },
+  "geometry": "Native cell centres with r > 2 R_tracer, centre at least b from every domain face. Edge sensitivities count whole cells contained in, or intersecting, this continuous region.",
+  "reference_stage_manifest_sha256": "6d891b93b5905a686d7f6c457cba881bab4e1df6a892cdcc7da39d56cdca3215",
+  "sensitivity": "For primary volume fractions strictly between zero and 0.10, also measure drift with both edge conventions.",
+  "shape": "Coordinates in kpc; potential fixed to the initial table and zero at the centre.",
+  "time_zero_delivery_source_sha256": "dfaebebf21b1fcbb147a1c7d7a5f85e91c6440f4da2b5afda83ab3aaa5bda473"
+}
