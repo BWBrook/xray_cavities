@@ -1,12 +1,26 @@
 # Current Status
 
-Updated 30 November 2026 with Stas's request to compare uniform-control and
-stretched-production background drift outside twice the tracer extent.
+Updated 30 November 2026 with Stas's requests for velocity-excluded slab
+backgrounds and uniform-versus-stretched-grid background drift.
 The earlier four-case energy partition and transport request is complete;
 the new background-region comparison has no results reported here.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor request: velocity-excluded slab fits, 30 November
+
+Barry's agent: repeat the +/-10 and +/-30 kpc y-slab cavity analysis with
+the >=100 km/s velocity-excluded background and the measured inward slope
+extrapolation, compared directly with the old unmasked radial fit. Keep
+the slab brightness unchanged, the 5% detector and other settings fixed,
+and derive the fitting exclusion from fast cells inside the emitting slab.
+Use the existing four-case selected ages with G-HI/20 separately identified.
+Retain initial-image photometry, initial controls and support-matched control
+fits. Return old/new outlines, radial support and physical area recovery,
+purity and false-area tables. The existing 91.2% thin-slab dimming result is
+not automated recovery. No new simulation or result is reported here.
+[Approved request](logs/2026-11-30-velocity-excluded-slab-background-request.md).
 
 ## Supervisor request: cross-grid background drift, 30 November
 
