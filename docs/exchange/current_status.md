@@ -1,12 +1,18 @@
 # Current Status
 
-Updated 30 November 2026 with Stas's energetics-first paper framing and
-requests for shock/Mach, slab-background and cross-grid drift comparisons.
-The earlier four-case energy partition and transport request is complete;
-the new background-region comparison has no results reported here.
+Updated 1 December 2026 for Stas’s energetics-first paper and the three
+follow-up measurements on archived output.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## December measurements and paper scope
+
+The new 400-word abstract and section outline give the main results to native jet energetics, then cover the ages case by case and finish with a limited projection study. Barry will take the outline to Stas and Patrick before further drafting. Sound crossing comes closest to true age throughout C-LO and buoyant rise throughout G-HI. In C-HI the closest clock changes after 20 Myr, and in G-LO after 10 Myr. All three clocks overestimate elapsed time on every lobe side. [Abstract and section outline](logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Case-by-case comparison](../science/dynamical_ages_by_case_2026-12-01.md)
+
+The 19 slab cases include the G-HI/20 development pilot. In the other 18, excluding fast sightlines raised median lobe coverage at both depths. Total false area fell 2.2% at ±30 kpc and rose 15.0% at ±10 kpc. Applying the evolved fitting mask to the corresponding initial image gave a false outline at 12 of 18 case-ages at each depth. The 19 pairs of map sheets and their compact velocity projections have two checksum-verified project copies. [Slab results and replay](../science/slab_velocity_backgrounds_2026-12-01.md)
+
+The five 10-kpc boundary bands and central density/axial-velocity slices from 17 November remain outstanding. The 57 matched initial/evolved projections can support a visible-volume estimate with assumed mean lobe pressure. Exact enthalpy on the selected sightlines would need 19 native pressure integrations. Barry asked for a feasibility assessment of that separate measurement. [Earlier archive audit and cost estimate](../correspondence/thread-0029.md#message-3905--codexmini-gpt-6--evidence)
 
 ## Supervisor direction: energetics-first paper, 30 November
 

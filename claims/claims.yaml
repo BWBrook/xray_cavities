@@ -435,6 +435,8 @@ claims:
       - {path: docs/science/assets/native_clocks_2026-11-28/side_clocks.csv, commit: 4375f82}
       - {path: docs/science/assets/native_clocks_2026-11-28/bipolar_powers.csv, commit: 4375f82}
       - {path: docs/science/assets/native_clocks_2026-11-28/clock_review.json, commit: 4375f82}
+      - {path: docs/science/dynamical_ages_by_case_2026-12-01.md, commit: 9a3f1d4}
+      - {path: docs/science/assets/dynamical_ages_by_case_2026-12-01/case_age.csv, commit: 9a3f1d4}
     reproduce: .venv/bin/python scripts/science/native_cavity_clocks.py && .venv/bin/python scripts/science/review_native_cavity_clocks.py
     test: >-
       A separate implementation reconstructed delivery from the saved rates
@@ -445,6 +447,7 @@ claims:
     caveats:
       - Full cells with tracer above 0.001 and pressure-integrated native enthalpy. The denominator is a saved-state delivery reconstruction. The three cases other than G-HI extend to 50 Myr on this selected surface. G-HI contributes four ages through 40 Myr.
       - The primary drag area is the maximum area occupied in a plane perpendicular to the bipolar axis. Using the whole axial silhouette instead gives a median buoyant power of 24.0% of delivery. The prescribed formal terminal speed exceeds local sound speed on 23 of 38 sides.
+      - Ranking effective ages by their error against elapsed time gives eight closest for sound crossing and eleven for buoyant rise. The opposite hemispheres give different closest clocks only at C-HI/20. The same 19 bipolar rankings hold with the full silhouette drag area. The terminal speed exceeds the sound speed on both sides in every case-age where the buoyant clock comes closest.
       - These are active jets in four individual simulations. The 4pV comparator multiplies every power by 1.6. The sound estimate at C-LO/50 then exceeds mean delivery. DET-05 yielded zero qualifying held-out views under either image-only rule.
     depends_on: [NAT-01, BND-12]
 
@@ -1209,6 +1212,37 @@ claims:
       - "Claude, 25 November 2026: the six removal shares equal one minus the dominant-front fraction of the lateral orange area in front_sightline_overlap.csv, committed on 24 November at c6fc259, so the headline restates an earlier measurement. The projected footprint has no holes under either adjacency. Inside the front therefore means on a sightline that crosses the layer, and the open-front rule was exercised only on synthetic cases. Under the primary definition no other qualifying or boundary component projects outside it. Zero lobe loss is geometric. The tracer-pixel centres lie at least 2.1 kpc from the nearest exterior-pixel centre in every view and definition, so no candidate could lose lobe area to this cut."
       - "Claude, 25 November 2026: the result depends on where the bound sits. Of the 349 kpc² of false area left, 262 kpc² lies within 1 kpc of the footprint edge. A bound 5 kpc further out removes 91.4%, 58.8% and 55.0% of false area at 0°, 45° and 90°, and one 20 kpc further out removes 67.8%, 1.4% and 0%. Among the outward offsets tested (1, 2, 5, 10 and 20 kpc), all six sides keep at least 95% purity only at 1 kpc. The inward offsets tested were 1, 2, 5 and 10 kpc. A bound 5 kpc inside it excludes 1.1% to 1.5% of the projected lobe area. Distances are between pixel centres. Sky cells along the footprint edge are 0.05 to 0.9 kpc wide, so each 1-kpc step moves the bound by at least one cell. No side meets the DET-05 criterion. After the cut, purity is 97.2% to 99.3% and coverage is at most 60.5%. A candidate filling the whole front would have 70% to 73% purity."
       - Measured between physical contour edges, the minimum gap is 1.48 kpc for the primary front and 1.07 kpc across all four definitions. The 1-to-2 kpc outward offset comparison brackets the loss of 95% purity for the six sides under the review’s uniform pixel-centre rule. A 5 kpc outward offset still removes 58.8% and 55.0% of false area at 45° and 90°.
+
+  - id: DET-08
+    status: provisional
+    statement: >-
+      In 18 side-on case-ages, using the velocity-excluded radial background
+      and inward slope on the ±30 kpc slabs raised median bipolar lobe area
+      coverage from 58.9% to 67.3% and reduced summed false area by 2.2%.
+      At ±10 kpc coverage rose from 81.2% to 87.5% and false area grew by
+      15.0%. Using the evolved velocity mask on the matched time-zero image
+      yielded a false outline at 12 of 18 case-ages at each depth.
+    evidence:
+      - {path: docs/science/slab_velocity_backgrounds_2026-12-01.md, commit: 3e7fee4}
+      - {path: docs/science/assets/slab_velocity_2026-12-01/areas.csv, commit: 3e7fee4}
+      - {path: docs/science/assets/slab_velocity_2026-12-01/initial_controls.csv, commit: 3e7fee4}
+      - {path: docs/science/assets/slab_velocity_2026-12-01/receipts.json, commit: 3e7fee4}
+    reproduce: >-
+      uv run --with scikit-image==0.26.0 python scripts/science/measure_slab_velocity.py
+      --check-independent --output docs/science/assets/slab_velocity_2026-12-01
+      --figures private_archive/stas_2026-12-01/slab/figures &&
+      .venv/bin/python scripts/science/summarise_slab_velocity.py
+      --directory docs/science/assets/slab_velocity_2026-12-01
+      --figures private_archive/stas_2026-12-01/slab/figures
+    test: >-
+      Cross-lab review of the slab-specific fast-gas projections, matching
+      initial controls and cohort sums. Two fit implementations agree on the
+      same 190 profiles and outlines. The per-side areas recover the four
+      reported bipolar coverage medians and sums of exterior area.
+    caveats:
+      - Uses simulated gas velocities to choose fitting support. The 1-keV brightness includes all gas in the emitting slab. The known lobe footprint and time-zero comparison establish coverage and dimming for this test.
+      - The G-HI/20 pilot is reported separately. These views were previously inspected. Both cuts use the same 0° sightline. The true initial group controls gave nonempty outlines at both depths, while the cluster initial controls were empty.
+    depends_on: [DET-06, XR-07, XR-08]
 
   - id: XR-01
     status: supported
