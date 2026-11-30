@@ -1,12 +1,30 @@
 # Current Status
 
-Updated 30 November 2026 with Stas's requests for velocity-excluded slab
-backgrounds and uniform-versus-stretched-grid background drift.
+Updated 30 November 2026 with Stas's requests for bow-shock Mach/enthalpy
+comparisons, velocity-excluded slab fits and cross-grid background drift.
 The earlier four-case energy partition and transport request is complete;
 the new background-region comparison has no results reported here.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor request: shock Mach and energy underestimate, 30 November
+
+Barry's agent: track both forward heads in all four simulations through the
+retained annual snapshots, starting from Stas's furthest outward supersonic
+axial-motion proxy. Spatially average over resolved bow-shock-head patches
+with upstream and downstream bands kept separate; review the patch size and
+sampling with Patrick. Distinguish gas velocity from front propagation and
+internal jet features from ambient compressive fronts. Calculate signed
+front speeds and Mach relative to the upstream gas, with initial-atmosphere
+sound speed as a labelled comparison and jump/trajectory quality flags.
+
+Plot `1 - H/D` for native whole-lobe 2.5pV and 4pV against Mach, by simulation,
+side and actual age, using matched actual injector supply. Retain overestimates,
+missing/ambiguous shocks and boundary qualifications; do not identify the
+enthalpy deficit itself as shock-dissipated energy. No new simulation or new
+result is reported here, and existing provisional shock claims stay provisional.
+[Full request and averaging requirements](logs/2026-11-30-bow-shock-mach-enthalpy-deficit-request.md).
 
 ## Supervisor request: velocity-excluded slab fits, 30 November
 
