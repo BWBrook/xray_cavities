@@ -23,11 +23,9 @@ cavity geometry/pressure recovery. The second question is which dynamical
 age estimate is best supported for each simulation and evolutionary stage,
 benchmarked against true age and interpreted by physical regime rather than
 adopting one universal clock. Explore projected X-ray recovery third, with
-progressively less emphasis. This supersedes the earlier proposed
-X-ray-before-clocks narrative, without
-changing any measurement status. Barry should recast the abstract and outline
-before expanding sections. See the
-[energetics-first scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md).
+progressively less emphasis. The revised 400-word abstract and section outline
+are with Barry for scope agreement with Stas and Patrick.
+[Revised abstract and outline](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
 
 Supervisor decision, 25 November 2026: radio spectral-age inference is
 outside this analysis and paper. Use all three standard cavity-age
@@ -41,8 +39,10 @@ See the [scope handover](docs/exchange/logs/2026-11-25-cavity-age-scope-without-
 The 19 native case-ages now have separate side ages, bipolar powers and
 a true-age control. Median power relative to mean injector delivery is
 20.1% for sound crossing, 25.4% for buoyant rise and 9.3% for refill.
-The two image-only rules each qualified zero held-out lobe sides.
-[Clock tables and replay](docs/science/native_cavity_clocks_2026-11-28.md)
+Sound crossing gives the closest age at eight epochs and buoyant rise at
+eleven. At all eleven, the formal terminal speed exceeds the local sound
+speed on both sides. The two image-only rules each qualified zero held-out
+lobe sides. [Age comparison by case and stage](docs/science/dynamical_ages_by_case_2026-12-01.md) · [Clock tables and replay](docs/science/native_cavity_clocks_2026-11-28.md)
 <!-- claims: NAT-15 DET-05 -->
 
 ## The question

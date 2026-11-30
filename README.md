@@ -8,8 +8,8 @@ jet simulations. The current paper primarily tests native cavity enthalpy
 against actual injected energy, initially assuming perfect cavity recovery.
 It then asks which dynamical age estimate is most appropriate for each
 simulation and evolutionary stage, followed by a limited study of projected
-X-ray recovery. See the
-[30 November framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md).
+X-ray recovery. Barry’s review copy follows that order.
+[Revised abstract and proposed sections](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate
 the measured net injector gas power through the age of each measurement.
@@ -23,8 +23,10 @@ diagnostics are separate archival work; see the
 
 All three clocks overestimate the elapsed source age on every native lobe
 side. Across 19 case-ages, the median inferred powers are 20.1%, 25.4% and
-9.3% of reconstructed mean delivery, respectively.
-[Native clock results and X-ray eligibility](docs/science/native_cavity_clocks_2026-11-28.md)
+9.3% of reconstructed mean delivery, respectively. Sound crossing comes closest
+at every low-power cluster age, buoyant rise at every high-power group age,
+and the other two runs change from sound crossing to buoyant rise.
+[Case-by-case ages and powers](docs/science/dynamical_ages_by_case_2026-12-01.md) · [Native clock results and X-ray eligibility](docs/science/native_cavity_clocks_2026-11-28.md)
 
 > **Status, 28 November 2026.** Active research, developed in the open. The
 > results below are bounded by the [claims ledger](claims/claims.yaml);
