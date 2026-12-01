@@ -12,7 +12,11 @@
     "sound_speed_from_profile": 2.220446049250313e-16,
     "gravity_from_profile": 2.220446049250313e-16,
     "bipolar_power": 4.440892098500626e-16,
-    "side_enthalpy_sum_vs_snapshot": 2.220446049250313e-16
+    "side_enthalpy_sum_vs_snapshot": 2.220446049250313e-16,
+    "receipt_volume": 0.0,
+    "receipt_radius": 0.0,
+    "receipt_section": 0.0,
+    "receipt_enthalpy": 0.0
   },
   "medians": {
     "sound_crossing": {
@@ -58,7 +62,8 @@
     ]
   },
   "tables": {
-    "sides.csv": "08e54af3ecef72ff8bf236047b7a25174c8bcfdf175ea007a3871ce87cc6eba0",
-    "bipolar.csv": "9ae119db3833296a6800446388897a6797a47c3f3b3e96531865c2a4fe73d82a"
+    "sides.csv": "af4b71a5808543c249271928ee60002bf3ee1399a6a5c13392d4298430a3d8fd",
+    "bipolar.csv": "9ae119db3833296a6800446388897a6797a47c3f3b3e96531865c2a4fe73d82a",
+    "by_run.csv": "c63fec503253a1d4cb6d1438d2c3ce3a2ae0d2807b7deb1b7e599490bdfc4926"
   }
 }

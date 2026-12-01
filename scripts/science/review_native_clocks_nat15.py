@@ -13,7 +13,14 @@ Independent legs, each with its own arithmetic:
    jobs (a separate extraction): A(z) = sum_x path dx, V = sum A dz,
    S = max A(z). The y centroid is not constrained by this view.
 4. Bipolar enthalpy, delivery and age against the energy-partition
-   snapshot table (NAT-01 inputs).
+   snapshot table (NAT-01 inputs), and V, R, S and H in the derived side
+   table against the original native receipts.
+
+It also tabulates each clock's bias by run and age, and splits the
+squared ratio of buoyant to sound speed, (2/C_D) g (V/S) / c_s^2, into
+its atmospheric factor g/c_s^2 and its geometric factor V/S. The biases
+t_sound/t and t_buoy/t are, by definition, the time-averaged centroid
+speed R/t divided by c_s and by the formal buoyant speed.
 
 Tables go to docs/science/assets/native_clocks_review_2026-12-01.
 """
@@ -22,6 +29,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import zipfile
 from pathlib import Path
 
 import numpy as np
@@ -121,10 +129,21 @@ def main():
         sides = sides.merge(pd.DataFrame(geometry), on=['case', 'snapshot_index', 'side'], how='left')
         sides['xz_centroid_radius_projection_kpc'] = np.hypot(sides['centroid_x_projection_kpc'], sides['centroid_z_projection_kpc'])
 
+    receipts = []
+    with zipfile.ZipFile(CLOCKS / 'native_receipts.zip') as archive:
+        for name in archive.namelist():
+            record = json.loads(archive.read(name))
+            for side, values in record['sides'].items():
+                receipts.append({'case': record['case'], 'snapshot_index': record['index'], 'side': side,
+                                 'receipt_volume_kpc3': values['volume_kpc3'], 'receipt_radius_kpc': values['centroid_radius_kpc'],
+                                 'receipt_section_kpc2': values['axial_max_section_kpc2'], 'receipt_enthalpy_erg': values['enthalpy_2p5pV_erg']})
+    sides = sides.merge(pd.DataFrame(receipts), on=['case', 'snapshot_index', 'side'], how='left')
+
     sides['mean_centroid_speed_km_s'] = (sides['centroid_radius_kpc'] * KPC_CM / (sides['true_age_myr'] * MYR_S)) / 1e5
     sides['mean_centroid_mach'] = sides['mean_centroid_speed_km_s'] / sides['sound_speed_km_s']
     sides['buoyant_speed_over_sound_speed'] = sides['buoyant_speed_km_s'] / sides['sound_speed_km_s']
     sides['volume_over_section_kpc'] = sides['volume_kpc3'] / sides['axial_max_section_kpc2']
+    sides['gravity_over_sound_squared_per_kpc'] = sides['gravity_cm_s2'] * KPC_CM / (sides['sound_speed_km_s'] * 1e5) ** 2
     sides.to_csv(OUT / 'sides.csv', index=False, lineterminator='\n')
 
     rows = []
@@ -147,6 +166,20 @@ def main():
         rows.append(row)
     table = pd.DataFrame(rows)
     table.to_csv(OUT / 'bipolar.csv', index=False, lineterminator='\n')
+    by_run = sides.groupby('case').agg(
+        volume_over_section_min_kpc=('volume_over_section_kpc', 'min'), volume_over_section_max_kpc=('volume_over_section_kpc', 'max'),
+        gravity_over_sound_squared_min=('gravity_over_sound_squared_per_kpc', 'min'),
+        gravity_over_sound_squared_max=('gravity_over_sound_squared_per_kpc', 'max'),
+        buoyant_over_sound_min=('buoyant_speed_over_sound_speed', 'min'), buoyant_over_sound_max=('buoyant_speed_over_sound_speed', 'max'))
+    for clock in CLOCK_NAMES:
+        trend = table.pivot_table(index='case', columns='snapshot_index', values=f'{clock}_effective_over_true')
+        by_run[f'{clock}_bias_first_age'] = trend.apply(lambda r: r.dropna().iloc[0], axis=1)
+        by_run[f'{clock}_bias_last_age'] = trend.apply(lambda r: r.dropna().iloc[-1], axis=1)
+        by_run[f'{clock}_bias_falls_every_step'] = trend.apply(lambda r: bool((np.diff(r.dropna().to_numpy()) < 0).all()), axis=1)
+        power = table.pivot_table(index='case', columns='snapshot_index', values=f'{clock}_power_over_mean_delivery')
+        by_run[f'{clock}_power_min'] = power.min(axis=1)
+        by_run[f'{clock}_power_max'] = power.max(axis=1)
+    by_run.reset_index().to_csv(OUT / 'by_run.csv', index=False, lineterminator='\n')
 
     relative = lambda a, b: float(np.nanmax(np.abs(np.asarray(a) / np.asarray(b) - 1)))
     summary = {
@@ -158,7 +191,11 @@ def main():
             'sound_speed_from_profile': relative(sides['sound_speed_from_profile_km_s'], sides['sound_speed_km_s']),
             'gravity_from_profile': relative(sides['gravity_from_profile_cm_s2'], sides['gravity_cm_s2']),
             'bipolar_power': max(relative(table[f'{c}_power_over_mean_delivery'], table[f'{c}_power_published']) for c in CLOCK_NAMES),
-            'side_enthalpy_sum_vs_snapshot': float(np.abs(table['side_enthalpy_sum_over_snapshot_2p5pv'] - 1).max())},
+            'side_enthalpy_sum_vs_snapshot': float(np.abs(table['side_enthalpy_sum_over_snapshot_2p5pv'] - 1).max()),
+            'receipt_volume': relative(sides['receipt_volume_kpc3'], sides['volume_kpc3']),
+            'receipt_radius': relative(sides['receipt_radius_kpc'], sides['centroid_radius_kpc']),
+            'receipt_section': relative(sides['receipt_section_kpc2'], sides['axial_max_section_kpc2']),
+            'receipt_enthalpy': relative(sides['receipt_enthalpy_erg'], sides['enthalpy_2p5pv_erg'])},
         'medians': {c: {'effective_over_true': float(table[f'{c}_effective_over_true'].median()),
                         'power_over_mean_delivery': float(table[f'{c}_power_over_mean_delivery'].median())} for c in CLOCK_NAMES},
         'all_side_ages_exceed_true_age': {c: bool((sides[f'{c}_myr_review'] > sides['true_age_myr']).all()) for c in CLOCK_NAMES},
@@ -175,7 +212,7 @@ def main():
             'xz_centroid_radius_minus_published_kpc': [
                 float((sides['xz_centroid_radius_projection_kpc'] - sides['centroid_radius_kpc']).min()),
                 float((sides['xz_centroid_radius_projection_kpc'] - sides['centroid_radius_kpc']).max())]}
-    summary['tables'] = {n: hashlib.sha256((OUT / n).read_bytes()).hexdigest() for n in ('sides.csv', 'bipolar.csv')}
+    summary['tables'] = {n: hashlib.sha256((OUT / n).read_bytes()).hexdigest() for n in ('sides.csv', 'bipolar.csv', 'by_run.csv')}
     (OUT / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=1))
 
