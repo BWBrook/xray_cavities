@@ -1,0 +1,32 @@
+{
+  "source_sha256": "baadd3d388290e4147e1c94d62d1498de62a5a734ede5736bbef6222ccafb720",
+  "largest_difference_from_published": {
+    "front_speed_kms": 1.8189894035458565e-12,
+    "mach_propagation": 5.329070518200751e-15,
+    "mach_pressure": 1.7763568394002505e-15,
+    "mach_density": 7.105427357601002e-15
+  },
+  "counts": {
+    "positive_age_sides": 394,
+    "spatially_qualified": 267,
+    "timed": 222,
+    "passing_review": 89,
+    "passing_flag_mismatches": 0
+  },
+  "supersonic_failures": 129,
+  "supersonic_failures_with_density_lowest": 128,
+  "orderings": {
+    "median_mach_all_timed": "C-LO < G-LO < C-HI < G-HI",
+    "median_mach_passing": "C-LO < G-LO < C-HI < G-HI",
+    "median_u2p5_all_ages": "C-LO < G-LO < C-HI < G-HI",
+    "median_u2p5_passing": "C-LO < G-LO < C-HI < G-HI",
+    "u2p5_at_index_10": "C-LO < G-LO < C-HI < G-HI",
+    "u2p5_at_index_20": "C-LO < G-LO < C-HI < G-HI",
+    "u2p5_at_index_30": "C-LO < G-LO < C-HI < G-HI",
+    "u2p5_at_index_40": "C-LO < G-LO < C-HI < G-HI"
+  },
+  "tables": {
+    "pass_rate_by_mach.csv": "37f71b4f5366a1b0043a90908b62a924a71e9d1eefb7ee50b76d7b1c5007c560",
+    "case_ordering.csv": "661afb271d9f13da3da05afcb87a241612a338eaa6e1dc8ff980ec49cc5d099a"
+  }
+}
