@@ -1,6 +1,6 @@
 # Velocity-excluded X-ray backgrounds on midplane slabs
 
-Excluding fast gas from the background fit recovered more of the projected jet lobe at both depths. It removed only 2.2% of the total false exterior area at ±30 kpc and increased that area by 15.0% at ±10 kpc. Even when the true initial atmosphere supplied the image, the thinner group slabs produced large false outlines. [Paired cohort results](assets/slab_velocity_2026-12-01/cohort_summary.csv) · [Controls](assets/slab_velocity_2026-12-01/control_summary.csv)
+Using the evolved gas velocity to exclude pixels from the background fit drew a false cavity on the undisturbed image in **12 of 18 case-ages at each depth**. In the six where both time-zero outlines were empty, the median paired change in coverage was **+1.0 percentage point at ±30 kpc and +0.4 at ±10 kpc**. The clearest gain was C-HI at 10 Myr in the thinner slab. Its outline added 180.9 kpc² inside the lobe, of which 180.0 kpc² was more than 5% dimmer than at time zero. The larger median gains across the whole cohort depend on cases that fail their controls. [Results grouped by both controls](assets/slab_velocity_review_2026-12-01/strata.csv) · [Pixel overlap in the six cases with empty controls](assets/slab_velocity_2026-12-01/clean_control_overlap.csv)
 
 ## Eighteen case-ages
 
@@ -13,7 +13,7 @@ Each coverage value is the median of 18 bipolar area ratios, with the two hemisp
 
 At full depth, the same velocity-excluded fit covered a median 42.25% of the lobe in these 18 views. The ±30-kpc fit covered more than its own full-depth counterpart in 17 of 18 snapshots. The ±10-kpc fit did so in all 18. The median fractions of the footprint physically dimmed by more than 5% against their matched initial images were 67.7% and 91.2% in the two slabs. These photometric values reproduce the earlier slab measurements. [Matched full-depth ratios](assets/slab_velocity_2026-12-01/cohort_summary.csv) · [Earlier physical dimming measurements](four_case_midplane_slab_results_2026-11-26.md)
 
-The small net change at ±30 kpc combines 21,218 kpc² of false area removed with 17,401 kpc² newly selected. At ±10 kpc those figures were 3,640 and 30,045 kpc². Only 1.6% and 4.4% of the exterior selected by the velocity-excluded fit had dimmed by more than 5% against the matched initial slab. Median purity among detected bipolar outlines fell from 85.0% to 81.5% at ±30 kpc and from 84.7% to 73.2% at ±10 kpc. [Side and bipolar area accounts](assets/slab_velocity_2026-12-01/areas.csv)
+Summed false area changed by −2.2% at ±30 kpc and +15.0% at ±10 kpc. The eight group case-ages supplied 90–98% of the false area under either fit and failed both controls at each depth. The small net change at ±30 kpc combines 21,218 kpc² removed with 17,401 kpc² newly selected. At ±10 kpc those figures were 3,640 and 30,045 kpc². Only 1.6% and 4.4% of the exterior selected by the velocity-excluded fit had dimmed by more than 5% against the matched initial slab. Median purity among detected bipolar outlines fell from 85.0% to 81.5% at ±30 kpc and from 84.7% to 73.2% at ±10 kpc. [Side and bipolar area accounts](assets/slab_velocity_2026-12-01/areas.csv) · [False area by control outcome](assets/slab_velocity_review_2026-12-01/strata.csv)
 
 ![Median bipolar lobe coverage and summed false exterior area for the 18 comparison case-ages, grouped by slab depth and fit](assets/slab_velocity_2026-12-01/slab_comparison.png)
 
@@ -24,7 +24,7 @@ The small net change at ±30 kpc combines 21,218 kpc² of false area removed wit
 | ±30 kpc | 67.1% | 73.4% | 15,335 | 14,037 |
 | ±10 kpc | 79.7% | 85.4% | 14,417 | 17,111 |
 
-At 19.99961 Myr the full-depth velocity-excluded fit covered 58.5%. The same fit on the thin slab recovered more lobe and selected more exterior. [Pilot scores and matched full-depth baseline](assets/slab_velocity_2026-12-01/cohort_summary.csv)
+At 19.99961 Myr the full-depth velocity-excluded fit covered 58.5%. On the thin slab its outline overlapped more of the lobe and extended over more exterior gas. Both slab controls produced false outlines. [Pilot scores and matched full-depth baseline](assets/slab_velocity_2026-12-01/cohort_summary.csv)
 
 ## What the initial controls show
 
@@ -37,6 +37,16 @@ At each depth the four cases have distinct initial image hashes. Within an atmos
 | Evolved-velocity exclusion on matched initial image, 18 comparison case-ages | 12/18 nonempty | 12/18 nonempty |
 
 The last row holds the evolved gap in fitting support fixed while restoring initial brightness. All eight group case-ages and four C-HI ages from 20 to 50 Myr produced false outlines at both depths. The pilot also produced support-matched false areas of 21,592 and 25,213 kpc². This demonstrates that exclusion and extrapolation can yield apparent cavities on the initial atmosphere, including in C-HI where the physical initial control was empty. Low gas speed identifies fitting pixels and does not establish that their brightness is undisturbed. [False areas, status, control overlap with the evolved lobe, and mask identity](assets/slab_velocity_2026-12-01/initial_controls.csv)
+
+| Result on the initial image | Case-ages | Median paired coverage change at ±30 kpc | At ±10 kpc |
+| --- | ---: | ---: | ---: |
+| Both fits empty (C-HI/10 and five C-LO ages) | 6 | +1.0 points | +0.4 points |
+| Only the velocity-excluded fit selects area (C-HI/20–50) | 4 | +6.5 points | +4.3 points |
+| Both fits select area (group runs) | 8 | +7.7 points | +5.3 points |
+
+Each entry is the median of the case-by-case change in the fraction of the full projected lobe covered. In C-HI/20–50 the velocity-excluded initial outlines alone cover medians of 11.9% and 8.2% of the later lobe. [Control-stratified arithmetic](assets/slab_velocity_review_2026-12-01/strata.csv)
+
+In C-HI/10 at ±10 kpc, lobe coverage rose from 71.8% to 79.5%, a gain of 7.8 points using unrounded areas. A direct comparison with the matched initial image shows that 99.5% of the newly selected lobe area had dimmed and no previously selected lobe area was lost. At ±30 kpc the same fit reduced coverage from 32.5% to 29.0%. In C-LO/10 at ±30 kpc both fits missed the lobe entirely although 33.4% of it dimmed. Smaller genuine gains also occur. At C-LO/30 in the same ±30 kpc slab, the refit newly selected 29.6 kpc² of dimmed lobe and lost no dimmed lobe, a net gain of 3.1% of the footprint. The pixel check reproduced all 48 published outline hashes for the two fits, their matched controls, both depths and the six case-ages. [Areas gained and lost on dimmed sightlines](assets/slab_velocity_2026-12-01/clean_control_overlap.csv) · [Pixel-check script](../../scripts/science/check_slab_dimming_overlap.py)
 
 ## How the comparison was made
 
@@ -57,4 +67,5 @@ uv run --with scikit-image==0.26.0 python scripts/science/measure_slab_velocity.
 .venv/bin/python scripts/science/summarise_slab_velocity.py \
     --directory docs/science/assets/slab_velocity_2026-12-01 \
     --figures private_archive/stas_2026-12-01/slab/figures
+.venv/bin/python scripts/science/check_slab_dimming_overlap.py
 ```
