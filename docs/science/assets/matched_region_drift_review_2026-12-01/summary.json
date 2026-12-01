@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "energy_drift.csv": "66b561f0c9505ee479954f1e11cd9a817292f6b0622b6121681890121bb02a5a",
+    "registration.json": "a0d1c7f5aaed5450650fdb8a9cae1ba98622e2994e6b9bd3bc6b785df46ad902"
+  },
+  "production_regions_recounted": 24,
+  "cell_counts_matching": 24,
+  "largest_volume_relative_difference": 1.9984014443252818e-15,
+  "inset_box_kpc3": {
+    "0": 80000000.0,
+    "40": 43026762.78382279,
+    "50": 35980500.02815954
+  },
+  "low_power_own_over_common_thermal_range": [
+    0.9984704282100222,
+    1.0014932943386197
+  ],
+  "low_power_inset_rows": 8,
+  "production_negative": 8,
+  "uniform_outflow_positive": 7,
+  "uniform_reflective_positive": 7,
+  "tables": {
+    "geometry.csv": "002597e6196dd0320e95b36f31001a708f6446b97ce50937e7b4cbf2a02f028a",
+    "comparison.csv": "843455bbe3efb926d5f490bc577135355adeb166960158c0be4ed667a2f1fd72"
+  }
+}
