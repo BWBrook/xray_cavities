@@ -1,0 +1,8 @@
+{
+  "native_enthalpy_anchors": 19,
+  "independent_candidate_checks": 190,
+  "compared_candidate_values": 945,
+  "max_scaled_absolute_difference": 1.5507588259428103e-15,
+  "signed_primary_speeds_recalculated": 222,
+  "shared_inputs": "Frozen native profile arrays for front arithmetic; annual delivery for deficits. Anchor enthalpies use the separate native clock reader."
+}

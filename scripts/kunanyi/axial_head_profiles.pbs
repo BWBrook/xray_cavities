@@ -1,0 +1,47 @@
+#!/bin/bash
+#PBS -N axial_head
+#PBS -q normal
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=03:00:00
+#PBS -m ae
+#PBS -j oe
+#PBS -r y
+set -euo pipefail
+umask 077
+cd "${PBS_O_WORKDIR:?}"
+printf '%s  stage.sha256\n' "${HEAD_STAGE_SHA:?}" | sha256sum --check --quiet -
+sha256sum --check --quiet stage.sha256
+ref="${CLOCK_REFERENCE_STAGE:?}"
+(cd "$ref" && printf '%s  stage.sha256\n' '6d891b93b5905a686d7f6c457cba881bab4e1df6a892cdcc7da39d56cdca3215' | sha256sum --check --quiet - && sha256sum --check --quiet stage.sha256)
+export PYTHONPATH="$ref/science" PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+cases=(C-HI C-LO G-LO G-HI)
+slot=${PBS_ARRAY_INDEX:-${HEAD_SLOT:?}}
+if (( slot == 20 )); then
+    case_id=G-HI
+    indices=0,19,20,21
+elif (( slot == 21 )); then
+    case_id=G-HI
+    indices=0
+elif (( slot >= 0 && slot < 20 )); then
+    case_id=${cases[slot/5]}
+    start=$(( (slot%5)*10 ))
+    end=$(( start+9 ))
+    if (( slot%5 == 4 )); then
+        end=50
+        if [[ $case_id == G-HI ]]; then end=47; fi
+    fi
+    selected=()
+    for (( i=start; i<=end; i++ )); do
+        if [[ $case_id == G-HI && ${HEAD_SKIP_PILOT:-0} == 1 ]] && (( i == 0 || (i >= 19 && i <= 21) )); then
+            continue
+        fi
+        selected+=("$i")
+    done
+    indices=$(IFS=,; echo "${selected[*]}")
+else
+    echo "Unknown profile slot $slot" >&2
+    exit 2
+fi
+/share/apps/software/Anaconda3/2024.02-1/bin/python -u measure_axial_head_profiles.py \
+    --stage "$ref" --case "$case_id" --indices "$indices" --output results

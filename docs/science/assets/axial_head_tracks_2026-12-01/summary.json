@@ -1,0 +1,113 @@
+{
+  "protocol_sha256": "c96c7c8f14feb8b94dc3d3deaf295aa649efdc81f10eafe4ee3efe9f8d974762",
+  "energy_sha256": "71ad8882566f5e3e795448696eac3dc1f0b0c1dccae4b1144b28c77cbdab56cf",
+  "historic_locator_sha256": "e124a92eb6612e5a90c1eb1d0edf5bc1a66266e1fd5a22854a8209a7a6a1a558",
+  "initial_radial_atmosphere_sha256": "898b7ab09d82b1513689ed8224d580b470f93247cbb0598fa87dccdb15f0c887",
+  "whole_lobe_tips_sha256": "11b20035cf6b3762a9f97c9535337c51d3e53a5e4da8946f6fd89ec7147ba5c9",
+  "native_snapshot_count": 201,
+  "annual_bipolar_energy_rows": 201,
+  "positive_annual_energy_rows": 197,
+  "counts": {
+    "C-HI": {
+      "negative_z": {
+        "positive_ages": 50,
+        "spatial": 30,
+        "timed": 18,
+        "joint": 3,
+        "joint_above_sonic_after_half_cell_scale": 3,
+        "mach_range": [
+          3.917328950400657,
+          4.3331604995731015
+        ],
+        "spearman_mach_u2p5": 1.0
+      },
+      "positive_z": {
+        "positive_ages": 50,
+        "spatial": 26,
+        "timed": 21,
+        "joint": 6,
+        "joint_above_sonic_after_half_cell_scale": 6,
+        "mach_range": [
+          3.563435925020618,
+          4.807871270002029
+        ],
+        "spearman_mach_u2p5": 0.4285714285714286
+      }
+    },
+    "C-LO": {
+      "negative_z": {
+        "positive_ages": 50,
+        "spatial": 22,
+        "timed": 20,
+        "joint": 18,
+        "joint_above_sonic_after_half_cell_scale": 3,
+        "mach_range": [
+          1.021419080072546,
+          1.6250310187612618
+        ],
+        "spearman_mach_u2p5": 0.28792569659442724
+      },
+      "positive_z": {
+        "positive_ages": 50,
+        "spatial": 27,
+        "timed": 23,
+        "joint": 21,
+        "joint_above_sonic_after_half_cell_scale": 2,
+        "mach_range": [
+          1.011323937750478,
+          1.426052699639967
+        ],
+        "spearman_mach_u2p5": 0.4246753246753247
+      }
+    },
+    "G-HI": {
+      "negative_z": {
+        "positive_ages": 47,
+        "spatial": 35,
+        "timed": 30,
+        "joint": 1,
+        "joint_above_sonic_after_half_cell_scale": 1,
+        "mach_range": [
+          9.777058974761177,
+          9.777058974761177
+        ],
+        "spearman_mach_u2p5": null
+      },
+      "positive_z": {
+        "positive_ages": 47,
+        "spatial": 39,
+        "timed": 30,
+        "joint": 0,
+        "joint_above_sonic_after_half_cell_scale": 0,
+        "mach_range": null,
+        "spearman_mach_u2p5": null
+      }
+    },
+    "G-LO": {
+      "negative_z": {
+        "positive_ages": 50,
+        "spatial": 44,
+        "timed": 40,
+        "joint": 18,
+        "joint_above_sonic_after_half_cell_scale": 17,
+        "mach_range": [
+          1.7143135844990232,
+          2.924586882821981
+        ],
+        "spearman_mach_u2p5": -0.2693498452012384
+      },
+      "positive_z": {
+        "positive_ages": 50,
+        "spatial": 44,
+        "timed": 40,
+        "joint": 22,
+        "joint_above_sonic_after_half_cell_scale": 21,
+        "mach_range": [
+          1.7408405690829774,
+          2.9894427107160415
+        ],
+        "spearman_mach_u2p5": 0.2625635234330887
+      }
+    }
+  }
+}
