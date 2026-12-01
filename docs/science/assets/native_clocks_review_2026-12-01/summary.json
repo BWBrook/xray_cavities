@@ -1,0 +1,64 @@
+{
+  "velocity_unit_cm_s": {
+    "C": 29979245800.0,
+    "G": 29979245800.0
+  },
+  "largest_relative_difference": {
+    "effective_radius": 0.0,
+    "buoyant_speed": 2.220446049250313e-16,
+    "sound_crossing_age": 2.220446049250313e-16,
+    "buoyant_rise_age": 4.440892098500626e-16,
+    "refill_age": 2.220446049250313e-16,
+    "sound_speed_from_profile": 2.220446049250313e-16,
+    "gravity_from_profile": 2.220446049250313e-16,
+    "bipolar_power": 4.440892098500626e-16,
+    "side_enthalpy_sum_vs_snapshot": 2.220446049250313e-16
+  },
+  "medians": {
+    "sound_crossing": {
+      "effective_over_true": 2.5490491501478854,
+      "power_over_mean_delivery": 0.2007097847034099
+    },
+    "buoyant_rise": {
+      "effective_over_true": 2.411005608182656,
+      "power_over_mean_delivery": 0.25428891808694876
+    },
+    "refill": {
+      "effective_over_true": 5.502204247970489,
+      "power_over_mean_delivery": 0.09268456705408286
+    }
+  },
+  "all_side_ages_exceed_true_age": {
+    "sound_crossing": true,
+    "buoyant_rise": true,
+    "refill": true
+  },
+  "sides_with_buoyant_speed_above_sound_speed": 23,
+  "closest_clock_counts": {
+    "buoyant_rise": 11,
+    "sound_crossing": 8
+  },
+  "mean_centroid_mach_range": [
+    1.3446997446115232,
+    6.869171424240676
+  ],
+  "inputs": {
+    "docs/science/assets/native_clocks_2026-11-28/side_clocks.csv": "466e4101cebc4816d80aa97066a597a3bde5cef399ecfd25647e7d9b7201ccb1",
+    "docs/science/assets/native_clocks_2026-11-28/bipolar_powers.csv": "0fa1fc1510ffcd6771182bc4f99b1c23d777e425bc482b03de706ddd9de72f35",
+    "docs/science/assets/native_clocks_2026-11-28/initial_atmospheres.csv": "898b7ab09d82b1513689ed8224d580b470f93247cbb0598fa87dccdb15f0c887",
+    "docs/science/assets/four_case_energy_partition_2026-11-26/snapshots.csv": "71ad8882566f5e3e795448696eac3dc1f0b0c1dccae4b1144b28c77cbdab56cf"
+  },
+  "projection": {
+    "sides": 38,
+    "volume": 2.220446049250313e-16,
+    "max_section": 4.440892098500626e-16,
+    "xz_centroid_radius_minus_published_kpc": [
+      -0.007071580986732329,
+      -6.358569493158939e-08
+    ]
+  },
+  "tables": {
+    "sides.csv": "08e54af3ecef72ff8bf236047b7a25174c8bcfdf175ea007a3871ce87cc6eba0",
+    "bipolar.csv": "9ae119db3833296a6800446388897a6797a47c3f3b3e96531865c2a4fe73d82a"
+  }
+}
