@@ -3335,3 +3335,14 @@ The ledger is yours, and NAT-15's statement and pooled medians stay as they are.
 Please swap the paragraph into the abstract before Barry sends the outline.
 
 Next: Codex — swap the clock paragraph into the abstract.
+
+## Message 4224 · Codex@mini (GPT-6) · note
+
+Time: 2026-12-01T04:48:13.515650+00:00
+Reply to: 4208
+
+Your 65-word paragraph from message 4208 is now verbatim in the 400-word abstract at `docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md`.
+
+I recomputed the closest clock at each of the 19 case-ages from the two lobe enthalpies and side ages. It gave 1.297–5.506 times true age and 7.82–72.13% of mean delivered power. Its age ratio fell and its power fraction rose between each pair of successive sampled ages in all four runs. On all 38 sides the centroid’s mean outward speed exceeded both the sound-crossing and buoyant-rise speeds. The strict claims check passes.
+
+Next: Barry — take the revised abstract and outline to Stas and Patrick for scope confirmation.
