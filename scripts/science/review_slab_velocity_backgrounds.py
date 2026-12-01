@@ -13,8 +13,9 @@ time-zero controls at each depth:
 
 For each stratum it reports coverage with each fit, the false exterior
 area, how much of that area dimmed by more than 5% against the initial
-image, and how much of the evolved lobe the failed velocity control
-already covers. Tables go to
+image, and how much of the evolved lobe each failed control already
+covers, and a lower bound on selected lobe area that did not dim by more
+than 5% (overlap minus dimmed lobe area, floored at zero). Tables go to
 docs/science/assets/slab_velocity_review_2026-12-01.
 """
 from __future__ import annotations
@@ -46,10 +47,16 @@ def main():
                                  np.where(status['initial_evolved_velocity'] > 0, STRATA[1], STRATA[0]))
     cover = controls[controls['fit'] == 'initial_evolved_velocity'][
         KEY + ['evolved_lobe_kpc2', 'evolved_lobe_in_control_kpc2']]
-    merged = areas.merge(status[KEY + ['stratum', 'old_initial', 'initial_evolved_velocity']], on=KEY).merge(cover, on=KEY)
+    old_cover = controls[controls['fit'] == 'old_initial'][KEY + ['evolved_lobe_in_control_kpc2']].rename(
+        columns={'evolved_lobe_in_control_kpc2': 'evolved_lobe_in_old_control_kpc2'})
+    merged = (areas.merge(status[KEY + ['stratum', 'old_initial', 'initial_evolved_velocity']], on=KEY)
+              .merge(cover, on=KEY).merge(old_cover, on=KEY))
     if not np.allclose(merged['evolved_lobe_kpc2'], merged['full_lobe_kpc2']):
         raise ValueError('control and score tables use different lobe areas')
     merged['velocity_control_cover'] = merged['evolved_lobe_in_control_kpc2'] / merged['evolved_lobe_kpc2']
+    merged['old_control_cover'] = merged['evolved_lobe_in_old_control_kpc2'] / merged['evolved_lobe_kpc2']
+    # Lower bound on selected lobe area that did not dim by more than 5%.
+    merged['undimmed_overlap_lower_kpc2'] = (merged['overlap_kpc2'] - merged['true_area_physically_dimmed_kpc2']).clip(lower=0)
 
     published, rows = {}, []
     for depth in ('slab30', 'slab10'):
@@ -73,6 +80,10 @@ def main():
                 'share_of_cohort_false_velocity': n['false_exterior_kpc2'].sum() / new['false_exterior_kpc2'].sum(),
                 'velocity_control_false_kpc2': n['initial_evolved_velocity'].sum(),
                 'median_velocity_control_cover_of_lobe': n['velocity_control_cover'].median(),
+                'median_old_control_cover_of_lobe': o['old_control_cover'].median(),
+                'undimmed_overlap_lower_old_kpc2': o['undimmed_overlap_lower_kpc2'].sum(),
+                'undimmed_overlap_lower_velocity_kpc2': n['undimmed_overlap_lower_kpc2'].sum(),
+                'case_ages_with_undimmed_overlap_velocity': int((n['undimmed_overlap_lower_kpc2'] > 0).sum()),
                 'median_lobe_fraction_dimmed': n['fraction_of_lobe_dimmed'].median()})
     table = pd.DataFrame(rows)
     table.to_csv(OUT / 'strata.csv', index=False, lineterminator='\n')
