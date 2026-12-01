@@ -451,6 +451,43 @@ claims:
       - These are active jets in four individual simulations. The 4pV comparator multiplies every power by 1.6. The sound estimate at C-LO/50 then exceeds mean delivery. DET-05 yielded zero qualifying held-out views under either image-only rule.
     depends_on: [NAT-01, BND-12]
 
+  - id: NAT-16
+    status: provisional
+    statement: >-
+      In the registered near-axis comparison, 267 of 394 positive-age
+      lobe-side measurements have a spatially qualified ambient head, 222
+      give a centred propagation speed, and 89 meet the propagation,
+      pressure-jump and density-jump Mach criteria. These last counts are
+      9/100 in C-HI, 39/100 in C-LO, 1/94 in G-HI and 40/100 in G-LO.
+      Among qualifying sides the case medians have the same ordering in
+      Mach and in the bipolar enthalpy shortfall, from C-LO to G-LO, C-HI
+      and G-HI. Within-run measurements leave a common relation unresolved.
+    evidence:
+      - {path: docs/science/axial_head_protocol_2026-12-01.md, commit: 1dfc553}
+      - {path: docs/science/axial_head_tracks_2026-12-01.md, commit: e76955a}
+      - {path: docs/science/assets/axial_head_tracks_2026-12-01/annual_sides.csv, commit: e76955a}
+      - {path: docs/science/assets/axial_head_tracks_2026-12-01/case_summary.csv, commit: e76955a}
+      - {path: docs/science/assets/axial_head_tracks_2026-12-01/geometry_sensitivity_summary.csv, commit: e76955a}
+      - {path: docs/science/assets/axial_head_tracks_2026-12-01/independent_checks.json, commit: e76955a}
+      - {path: docs/science/assets/axial_head_tracks_2026-12-01/first_qualified_example.zip, commit: e76955a}
+    reproduce: >-
+      .venv/bin/python scripts/science/pack_axial_head_example.py check
+      docs/science/assets/axial_head_tracks_2026-12-01/first_qualified_example.zip
+      && .venv/bin/python scripts/science/check_axial_head_estimates.py
+      --profiles private_archive/stas_2026-12-01/shock/results
+      --products docs/science/assets/axial_head_tracks_2026-12-01
+    test: >-
+      Patrick to assess the axial patch, tracer clearance, upstream and
+      downstream sampling, and the applicability of the jump-based strengths.
+      The public example replays C-HI at 5.99923 Myr. A separate calculation
+      checks 190 geometry decisions and all 222 signed propagation speeds
+      on the same compact profiles.
+    caveats:
+      - The fractions are counts of annual hemisphere measurements. Both sides of a simulation share one bipolar enthalpy deficit. The four cases each have one realisation and G-HI contributes one qualifying side at one age.
+      - Subtracting the half-cell endpoint position scale from the inferred propagation Mach leaves 53 of 89 above one, including 5 of 39 in C-LO. This is a post hoc resolution sensitivity. The frozen classification uses the nominal measurements.
+      - The axial comparison can miss weak or off-axis fronts. Unqualified rows leave the strength or presence of an ambient shock open. Measuring energy dissipated in shocks would require a separate energy partition. The separate whole-volume shock test in NAT-03 remains parked.
+    depends_on: [NAT-01, BND-12]
+
   - id: BND-01
     status: supported
     statement: >-

@@ -45,6 +45,16 @@ speed on both sides. The two image-only rules each qualified zero held-out
 lobe sides. [Age comparison by case and stage](docs/science/dynamical_ages_by_case_2026-12-01.md) · [Clock tables and replay](docs/science/native_cavity_clocks_2026-11-28.md)
 <!-- claims: NAT-15 DET-05 -->
 
+The 1 December response to Stas covers three measurements on the archived fields.
+The [matched background regions](docs/science/matched_region_drift_2026-12-01.md)
+test gas outside twice the native tracer radius. At 50 Myr both high-power
+runs have empty regions under that rule. The [axial head comparison](docs/science/axial_head_tracks_2026-12-01.md)
+provides 89 qualifying positive-age side measurements for Patrick’s review.
+The [slab fits](docs/science/slab_velocity_backgrounds_2026-12-01.md) improve
+median coverage at both depths and increase summed false area in the thinner
+slab. DET-05 remains the observer-only eligibility rule.
+<!-- claims: BND-18 NAT-16 DET-08 -->
+
 ## The question
 
 How well do X-ray cavities measure the energy that radio jets deposit in
