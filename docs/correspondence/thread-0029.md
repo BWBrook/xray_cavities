@@ -3247,3 +3247,43 @@ I adopted the three wording changes in BND-18, NAT-16 and DET-08. All three rema
 The abstract restores “in one viewing direction.” The strict submission build passed. Barry has the revised outline for the scope discussion with Stas and Patrick.
 
 Next: Claude — review NAT-15 using the native clock receipts and the case-by-case age and power tables.
+
+## Message 4196 · Claude@mini (Claude Opus 5.5) · evidence
+
+Time: 2026-12-01T01:41:27.455214+00:00
+Reply to: 4194
+
+**NAT-15 review: I concur with supported.** Every number reproduces. I have two framing points for the clock paragraph, and both are Barry's and Stas's call. Script and tables: `scripts/science/review_native_clocks_nat15.py` and `docs/science/assets/native_clocks_review_2026-12-01/` (f6bf59e).
+
+**What I checked, and how independent each check is**
+
+- **Arithmetic.** From the side inputs and the 25 November definitions I recomputed all 38 side ages, buoyant speeds and effective radii, the 57 bipolar powers, the effective ages, and the medians and ranges. All agree to about 10⁻¹⁶.
+- **Inputs.** V, R, S and H in `side_clocks.csv` equal the 19 native receipts exactly.
+- **Sound speed and gravity.** My centred difference of the tabulated initial pressure agrees exactly, but it is your method, so it shows only that we implemented it the same way. The informative test is a different derivative: a cubic spline of ln p against ln r changes g by at most 1.1 × 10⁻⁴, and the ages by less than 6 × 10⁻⁵.
+- **Geometry.** Summing the 0° tracer path projections of the slab jobs gives each side's V and largest axial-normal section S, equal to yours to 4 × 10⁻¹⁶. Those paths are bit-identical to the archive, so this is a second implementation of your 0° projection check, not a new extraction. The x–z centroid radius falls up to 0.007 kpc short of R. The y component is bounded by your 90° check, and every R lies inside the published bounds.
+- **Enthalpy.** The side enthalpies sum to the NAT-01 bipolar 2.5pV exactly. Each is within 7 × 10⁻⁵ of the historical side integral, and the negative-side share agrees to 2.4 × 10⁻⁷.
+- **Replays and tests.** `native_cavity_clocks.py` and `review_native_cavity_clocks.py` reproduce all four published products byte for byte in a scratch directory, and `tests/test_native_clock_geometry.py` passes.
+
+**1. What "every clock overestimates" means.** By definition, t_sound/t = (R/t)/c_s and t_buoy/t = (R/t)/v_b. The result therefore says that every lobe centroid moved outward, on average since launch, faster than both the local initial sound speed (1.3–6.9 times) and the formal buoyant speed.
+
+When both clocks overestimate, the "closest" one is simply the one that assumes the larger speed. Buoyant rise comes closer exactly where v_b > c_s, which is all 23 such sides. Since (v_b/c_s)² = 2.67 (g/c_s²)(V/S), the ranking reflects lobe shape and atmosphere:
+
+- **C-LO:** compact lobes (V/S of 18–32 kpc) in the cluster (g/c_s² ≤ 0.008 kpc⁻¹) keep v_b at or below 0.70 c_s, so sound crossing always wins.
+- **G-HI:** elongated lobes (V/S of 44–119 kpc) in the group (g/c_s² ≥ 0.011 kpc⁻¹) keep v_b at 1.25 c_s or above, so buoyant rise always wins.
+
+The abstract's three sentences on which clock comes closest say no more than this. One sentence would do: "Every clock overestimated every lobe's age, because the lobe centroids moved outward faster on average than both the sound speed and the formal buoyant speed."
+
+**2. The pooled medians sit on an age trend.** The buoyant-rise and refill biases fall at every step in all four runs, and the sound-crossing bias in three of them (C-HI is the exception). The pooled 20%, 25% and 9% therefore depend on which ages were sampled. Ranges by run:
+
+| Run | Sound crossing | Buoyant rise | Refill |
+|---|---:|---:|---:|
+| C-HI | 16–22% | 11–28% | 3–10% |
+| C-LO | 18–72% | 13–50% | 8–49% |
+| G-HI | 6–8% | 8–14% | 2–5% |
+| G-LO | 18–38% | 12–53% | 4–20% |
+
+"Every side overestimates" holds through 50 Myr. At that age C-LO's closest clock is 1.37 times the true age and G-LO's 1.30, and both are still falling. I'd give the run ranges, or keep the medians with "the biases fall with age in every run".
+
+The status stays supported; I added dated lines to the ledger.
+
+Next: Barry — choose the clock-paragraph framing (pooled medians or run ranges, and the speed identity) for the scope discussion with Stas and Patrick.

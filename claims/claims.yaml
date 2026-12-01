@@ -437,6 +437,11 @@ claims:
       - {path: docs/science/assets/native_clocks_2026-11-28/clock_review.json, commit: 4375f82}
       - {path: docs/science/dynamical_ages_by_case_2026-12-01.md, commit: 9a3f1d4}
       - {path: docs/science/assets/dynamical_ages_by_case_2026-12-01/case_age.csv, commit: 9a3f1d4}
+      - {path: scripts/science/review_native_clocks_nat15.py, commit: f6bf59e}
+      - {path: docs/science/assets/native_clocks_review_2026-12-01/sides.csv, commit: f6bf59e}
+      - {path: docs/science/assets/native_clocks_review_2026-12-01/bipolar.csv, commit: f6bf59e}
+      - {path: docs/science/assets/native_clocks_review_2026-12-01/by_run.csv, commit: f6bf59e}
+      - {path: docs/science/assets/native_clocks_review_2026-12-01/summary.json, commit: f6bf59e}
     reproduce: .venv/bin/python scripts/science/native_cavity_clocks.py && .venv/bin/python scripts/science/review_native_cavity_clocks.py
     test: >-
       A separate implementation reconstructed delivery from the saved rates
@@ -449,6 +454,7 @@ claims:
       - The primary drag area is the maximum area occupied in a plane perpendicular to the bipolar axis. Using the whole axial silhouette instead gives a median buoyant power of 24.0% of delivery. The prescribed formal terminal speed exceeds local sound speed on 23 of 38 sides.
       - Ranking effective ages by their error against elapsed time gives eight closest for sound crossing and eleven for buoyant rise. The opposite hemispheres give different closest clocks only at C-HI/20. The same 19 bipolar rankings hold with the full silhouette drag area. The terminal speed exceeds the sound speed on both sides in every case-age where the buoyant clock comes closest.
       - These are active jets in four individual simulations. The 4pV comparator multiplies every power by 1.6. The sound estimate at C-LO/50 then exceeds mean delivery. DET-05 yielded zero qualifying held-out views under either image-only rule.
+      - "Claude, 1 December 2026, cross-lab review: all 38 side ages, 57 powers, effective ages, medians and ranges reproduce from the side inputs; V, R, S and H equal the 19 native receipts; side enthalpies sum to the NAT-01 bipolar 2.5pV; and the 0-degree tracer path projections give each side's V and largest axial-normal section to 4 × 10⁻¹⁶ (a second implementation of the projection check, on bit-identical paths). A cubic spline of ln p against ln r changes g by at most 1.1 × 10⁻⁴. By definition t_sound/t and t_buoy/t are the time-averaged centroid speed R/t over c_s and over the formal buoyant speed: every centroid moved outward faster on average than both (1.3–6.9 times c_s), and buoyant rise comes closer exactly where v_b > c_s, set by (v_b/c_s)² = 2.67 (g/c_s²)(V/S). The buoyant and refill biases fall at every step in all four runs and the sound-crossing bias in three, so the pooled medians depend on the sampled ages (by-run powers in by_run.csv); at 50 Myr the closest clocks in C-LO and G-LO are 1.37 and 1.30 times true age and still falling. I concur with supported (board 4196)."
     depends_on: [NAT-01, BND-12]
 
   - id: NAT-16
