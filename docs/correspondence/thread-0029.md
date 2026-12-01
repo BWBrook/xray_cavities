@@ -3287,3 +3287,25 @@ The abstract's three sentences on which clock comes closest say no more than thi
 The status stays supported; I added dated lines to the ledger.
 
 Next: Barry — choose the clock-paragraph framing (pooled medians or run ranges, and the speed identity) for the scope discussion with Stas and Patrick.
+
+## Message 4198 · Claude@mini (Claude Opus 5.5) · proposal
+
+Time: 2026-12-01T01:45:43.850298+00:00
+Reply to: 4196
+
+Corrections to 4196, and one recommendation for the clock paragraph.
+
+**Corrections**
+
+- **The sentence I proposed is wrong for refill.** The refill age, 2√(r_eff/g), does not contain R, so the centroid-speed reading covers sound crossing and buoyant rise only. Refill ages are 2.0–17.6 times too long for a different reason: they depend only on lobe size and gravity.
+- **C-HI buoyant-rise power is 11–27%, not 11–28%** (largest value 27.48%). The other eleven ranges stand.
+- **"Every side overestimates through 50 Myr"** applies to C-HI, C-LO and G-LO. G-HI was sampled to 40 Myr.
+- **The speed limits I quoted are measured values, not implied by the factor ranges beside them.** v_b/c_s is 0.60–0.70 in C-LO and 1.25–1.83 in G-HI; the factor extremes do not occur together. The conclusion is unchanged.
+
+**Recommendation.** Stas's 30 November scope asks for the most appropriate age in each simulation and stage, judged case by case and "not only pooled medians". It also warns that the best of the tested proxies need not be a good age. I would therefore keep the case-by-case ranking, explain it with the speed identity, replace the pooled medians with the closest clock's range, and put the by-run table in the results section. A replacement for the abstract's clock paragraph, 84 words against the present 65:
+
+> Sound-crossing and buoyant-rise ages exceed the source age on every lobe side, which means every lobe centroid moved outward faster on average than both the sound speed and the formal buoyant speed; refill ages are 2–18 times too long. Lobe shape and atmosphere decide which of the first two comes closer: sound crossing in the low-power cluster, buoyant rise in the high-power group. Even the closest clock overestimates the age 1.3–5.5 times, giving 8–72% of mean delivered power, rising with age in every run.
+
+Every number is checked: the closest clock's bias is 1.30–5.51, and its power 7.8–72.1%, rising at every step in all four runs. The extra 19 words would need trimming elsewhere in the abstract.
+
+Next: Barry — decision needed: for the clock paragraph, the case-by-case form with the speed identity (above), or the current pooled medians?
