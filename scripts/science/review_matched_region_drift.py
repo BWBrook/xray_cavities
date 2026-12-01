@@ -1,125 +1,75 @@
-"""Review of the matched-region drift comparison (BND-18).
-
-Works from Codex's public energy_drift.csv and registration.json and the
-production native axes. It
-
-- recounts the production-grid regions (cell centres strictly outside twice
-  the registered tracer radius and at least the stated distance inside all
-  six faces) with its own membership code;
-- compares each arm's own initial thermal stock with the common
-  uniform-outflow stock used for normalisation;
-- tabulates, for every measured low-power row, the signed and cellwise
-  absolute change in units of production delivery and of BND-04's
-  low-power scale S = 2e43 erg/s x t, and the ratio of production to
-  uniform-outflow gain.
-
-Tables go to docs/science/assets/matched_region_drift_review_2026-12-01.
-"""
-from __future__ import annotations
-
-import hashlib
+"""Read the 30 Myr high-power cluster corner cells individually on all three grids."""
+import argparse
+from collections import defaultdict
+import itertools
 import json
+import math
 from pathlib import Path
 
+import h5py
 import numpy as np
-import pandas as pd
-
-ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / 'docs/science/assets/matched_region_drift_2026-12-01'
-AXES = ROOT / 'docs/science/assets/ghi20_compressive_front_native_2026-11-23/native_axes.npz'
-OUT = ROOT / 'docs/science/assets/matched_region_drift_review_2026-12-01'
-MYR_S = 3.15576e13
-LOW_POWER_ERG_S = 2e43
-BUFFERS = (0, 40, 50)
 
 
-def regions(registration, axes):
-    x, y, z = axes['x'], axes['y'], axes['z']
-    edges = {k: axes[f'{k}_edges'] for k in 'xyz'}
-    widths = {k: np.diff(edges[k]) for k in 'xyz'}
-    area = widths['y'][:, None] * widths['x'][None, :]
-    radius_xy = x[None, :] ** 2 + y[:, None] ** 2
-    inside = lambda c, e, buffer: (c - e[0] >= buffer) & (e[-1] - c >= buffer)
-    rows = []
-    for case in registration['cases']:
-        exclude = case['exclude_radius_kpc']
-        for buffer in BUFFERS:
-            plane = inside(y, edges['y'], buffer)[:, None] & inside(x, edges['x'], buffer)[None, :]
-            cells, volume, box = 0, 0.0, 0.0
-            for k in np.flatnonzero(inside(z, edges['z'], buffer)):
-                member = plane & (radius_xy + z[k] ** 2 > exclude ** 2)
-                cells += int(member.sum())
-                volume += float(area[member].sum() * widths['z'][k])
-                box += float(area[plane].sum() * widths['z'][k])
-            rows.append({'case': case['case'], 'requested_myr': case['age'], 'buffer_kpc': buffer,
-                         'exclude_radius_kpc': exclude, 'cells_review': cells, 'volume_review_kpc3': volume,
-                         'inset_box_review_kpc3': box, 'fraction_review': volume / box})
-    return pd.DataFrame(rows)
+def vectors(h5, group):
+    result = []
+    for name, index in (("X",(0,0,slice(None))),("Y",(0,slice(None),0)),("Z",(slice(None),0,0))):
+        d = h5[group+"/"+name]
+        result.append(np.asarray(d[:] if d.ndim == 1 else d[index],dtype=np.float64))
+    return result
 
 
-def main():
-    OUT.mkdir(exist_ok=True)
-    table = pd.read_csv(SOURCE / 'energy_drift.csv')
-    registration = json.loads((SOURCE / 'registration.json').read_text())
-    with np.load(AXES, allow_pickle=False) as data:
-        axes = {key: data[key] for key in data.files}
-    if hashlib.sha256(AXES.read_bytes()).hexdigest() != registration['axes_sha256']:
-        raise ValueError('native axes differ from the registered grid')
-
-    centre = table[table['membership'] == 'centre']
-    production = centre[(centre['arm'] == 'production') & (centre['component'] == 'total')]
-    geometry = regions(registration, axes).merge(
-        production[['case', 'requested_myr', 'buffer_kpc', 'cell_count', 'volume_kpc3', 'fraction_of_inset_box']],
-        on=['case', 'requested_myr', 'buffer_kpc'])
-    geometry['cells_match'] = geometry['cells_review'] == geometry['cell_count']
-    geometry['volume_relative_difference'] = np.where(
-        geometry['volume_kpc3'] > 0, geometry['volume_review_kpc3'] / geometry['volume_kpc3'].where(geometry['volume_kpc3'] > 0) - 1, 0)
-    geometry.to_csv(OUT / 'geometry.csv', index=False, lineterminator='\n')
-
-    measured = centre[centre['status'] == 'measured']
-    thermal = measured[measured['component'] == 'thermal'].set_index(['case', 'requested_myr', 'buffer_kpc', 'arm'])
-    total = measured[measured['component'] == 'total'].set_index(['case', 'requested_myr', 'buffer_kpc', 'arm'])
-    rows = []
-    for (case, age, buffer), group in total.groupby(level=[0, 1, 2]):
-        if case not in ('C-LO', 'G-LO'):
-            continue
-        row = {'case': case, 'requested_myr': age, 'buffer_kpc': buffer}
-        for arm in ('production', 'uniform_outflow', 'uniform_reflective'):
-            entry = group.loc[(case, age, buffer, arm)]
-            scale = LOW_POWER_ERG_S * entry['actual_myr'] * MYR_S
-            row.update({
-                f'{arm}_signed_over_delivery': entry['signed_over_production_delivery'],
-                f'{arm}_absolute_over_delivery': entry['absolute_over_production_delivery'],
-                f'{arm}_signed_over_S': entry['signed_erg'] / scale,
-                f'{arm}_absolute_over_S': entry['absolute_erg'] / scale,
-                f'{arm}_own_initial_thermal_over_common': thermal.loc[(case, age, buffer, arm), 'initial_erg']
-                / thermal.loc[(case, age, buffer, arm), 'common_uniform_outflow_initial_thermal_erg']})
-        row['production_over_outflow_signed'] = (group.loc[(case, age, buffer, 'production'), 'signed_erg']
-                                                 / group.loc[(case, age, buffer, 'uniform_outflow'), 'signed_erg'])
-        rows.append(row)
-    comparison = pd.DataFrame(rows)
-    comparison.to_csv(OUT / 'comparison.csv', index=False, lineterminator='\n')
-
-    insets = comparison[comparison['buffer_kpc'] > 0]
-    summary = {
-        'inputs': {name: hashlib.sha256((SOURCE / name).read_bytes()).hexdigest()
-                   for name in ('energy_drift.csv', 'registration.json')},
-        'production_regions_recounted': len(geometry), 'cell_counts_matching': int(geometry['cells_match'].sum()),
-        'largest_volume_relative_difference': float(np.abs(geometry['volume_relative_difference']).max()),
-        'inset_box_kpc3': {str(b): float(geometry.loc[geometry['buffer_kpc'] == b, 'inset_box_review_kpc3'].iloc[0]) for b in BUFFERS},
-        'low_power_own_over_common_thermal_range': [float(comparison[f'{a}_own_initial_thermal_over_common'].min())
-                                                    for a in ('production',)] +
-                                                   [float(comparison['production_own_initial_thermal_over_common'].max())],
-        'low_power_inset_rows': len(insets),
-        'production_negative': int((insets['production_signed_over_delivery'] < 0).sum()),
-        'uniform_outflow_positive': int((insets['uniform_outflow_signed_over_delivery'] > 0).sum()),
-        'uniform_reflective_positive': int((insets['uniform_reflective_signed_over_delivery'] > 0).sum()),
-        'tables': {name: hashlib.sha256((OUT / name).read_bytes()).hexdigest() for name in ('geometry.csv', 'comparison.csv')}}
-    (OUT / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
-    pd.set_option('display.width', 250)
-    print(json.dumps(summary, indent=1))
-    print(comparison.round(6).to_string(index=False))
+def sample(task, atmosphere):
+    records = task["states"]
+    radius = task["exclude_radius_kpc"]
+    sums, peak, count = defaultdict(list), {}, 0
+    with h5py.File(records[0]["path"]) as zero, h5py.File(records[1]["path"]) as current:
+        centres, edges = vectors(current,"cell_coords"), vectors(current,"node_coords")
+        valid = [np.flatnonzero((c-e[0]>=50)&(e[-1]-c>=50)) for c,e in zip(centres,edges)]
+        max2 = [max(c[i]**2) for c,i in zip(centres,valid)]
+        candidates = [i[c[i]**2 + sum(max2)-mx >= radius**2] for c,i,mx in zip(centres,valid,max2)]
+        states = [handle[row["timestep"]+"/vars"] for handle,row in zip((zero,current), records)]
+        length, density, velocity = 3.0856775814913673e21, 1.0023678e-24, 2.99792458e10
+        rr, g = atmosphere[:,0], -atmosphere[:,4]
+        phi = np.r_[0,np.cumsum(np.diff(rr)*(g[:-1]+g[1:])/2)]
+        for i,j,k in itertools.product(*candidates):
+            xyz = [c[n] for c,n in zip(centres,(i,j,k))]
+            r = math.hypot(*xyz)
+            if r <= radius:
+                continue
+            count += 1
+            vol = math.prod(e[n+1]-e[n] for e,n in zip(edges,(i,j,k)))
+            massunit = vol*length**3*density
+            potential = np.interp(r*length,rr,phi)
+            stocks = []
+            for st in states:
+                rho,p,vx,vy,vz = (float(st[name][k,j,i]) for name in ("rho","prs","vx1","vx2","vx3"))
+                v = math.hypot(vx,vy,vz)
+                mass = rho*massunit
+                stocks.append((mass, 1.5*p*massunit*velocity**2, mass*(v*velocity)**2/2, mass*potential))
+            delta = [b-a for a,b in zip(*stocks)]
+            for label, val in zip(("mass_g","thermal_erg","kinetic_erg","gravitational_erg","total_energy_erg"),
+                                  [*delta,sum(delta[1:])]):
+                sums["signed_"+label].append(val)
+                sums["absolute_"+label].append(abs(val))
+            mach = v / math.sqrt((5/3)*p/rho)
+            peak["speed_km_s"] = max(peak.get("speed_km_s",0.),v*velocity/1e5)
+            peak["mach"] = max(peak.get("mach",0.),mach)
+            sums["volume_kpc3"].append(vol)
+            sums["initial_mass_g"].append(stocks[0][0])
+    if count not in (24,72):
+        raise ValueError(f"Expected a recorded 24- or 72-cell corner, found {count}")
+    return dict(cell_count=count, maxima=peak, sums={name:math.fsum(v) for name,v in sums.items()})
 
 
-if __name__ == '__main__':
-    main()
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--inputs",type=Path,required=True)
+    parser.add_argument("--output",type=Path,required=True)
+    args = parser.parse_args()
+    plan = json.loads((args.inputs/"site_inputs.json").read_text())
+    checks = {t["arm"]:sample(t,np.loadtxt(args.inputs/t["atmosphere_file"])) for t in plan["tasks"]
+              if t["case"]=="C-HI" and t["age"]==30}
+    if set(checks) != {"production","uniform_outflow","uniform_reflective"}:
+        raise ValueError("Missing comparison arm")
+    args.output.write_text(json.dumps(dict(case="C-HI",age=30,buffer_kpc=50,
+        registration_sha256=plan["registration_sha256"],corner_checks=checks),indent=2,allow_nan=False)+"\n")
