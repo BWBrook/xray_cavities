@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "areas.csv": "30f6f39b5f5b88896bb8a4661eddb023cbf7c86ae4c28761bdade44ff263972b",
+    "initial_controls.csv": "3b8e8c116dd6d6537f83fb5311b1015631af7e93ed8bd5f60e34f7891dbd7b33"
+  },
+  "published_values_recomputed": {
+    "slab30": {
+      "median_coverage_old": 0.5891350606691069,
+      "median_coverage_velocity": 0.6725956076470397,
+      "false_old_kpc2": 171217.14197851857,
+      "false_velocity_kpc2": 167400.59230185006,
+      "false_change": -0.022290698422867905
+    },
+    "slab10": {
+      "median_coverage_old": 0.8116062443223244,
+      "median_coverage_velocity": 0.8746278852339728,
+      "false_old_kpc2": 176389.84887503687,
+      "false_velocity_kpc2": 202794.2162992509,
+      "false_change": 0.14969323684221858
+    }
+  },
+  "tables": {
+    "strata.csv": "ee367b5f5e75464980558850bd40b927946dd16ce81242d7f30688f83251b726"
+  }
+}
