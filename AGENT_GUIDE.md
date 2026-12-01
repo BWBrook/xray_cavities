@@ -45,14 +45,15 @@ speed on both sides. The two image-only rules each qualified zero held-out
 lobe sides. [Age comparison by case and stage](docs/science/dynamical_ages_by_case_2026-12-01.md) · [Clock tables and replay](docs/science/native_cavity_clocks_2026-11-28.md)
 <!-- claims: NAT-15 DET-05 -->
 
-The 1 December response to Stas covers three measurements on the archived fields.
-The [matched background regions](docs/science/matched_region_drift_2026-12-01.md)
-test gas outside twice the native tracer radius. At 50 Myr both high-power
-runs have empty regions under that rule. The [axial head comparison](docs/science/axial_head_tracks_2026-12-01.md)
-provides 89 qualifying positive-age side measurements for Patrick’s review.
-The [slab fits](docs/science/slab_velocity_backgrounds_2026-12-01.md) improve
-median coverage at both depths and increase summed false area in the thinner
-slab. DET-05 remains the observer-only eligibility rule.
+Three provisional measurements from 1 December have different limits. Beyond
+twice the tracer radius, the C-LO/50 energy sums with a 50-kpc face inset
+measure change from all causes in that region. One native reader measured
+those small sums. The axial test passes all 38 supersonic heads through Mach
+1.5 and 10 of 121 above Mach 3. Patrick will assess the density sampling.
+For the slab fits, compare paired coverage by the outcome of both time-zero
+controls. Each depth has six case-ages with two empty controls and twelve
+where the evolved velocity exclusion draws a false outline. DET-05 sets
+observer-only eligibility. [Outer-region energy](docs/science/matched_region_drift_2026-12-01.md) · [Head selection](docs/science/axial_head_tracks_2026-12-01.md) · [Slab controls](docs/science/slab_velocity_backgrounds_2026-12-01.md)
 <!-- claims: BND-18 NAT-16 DET-08 -->
 
 ## The question

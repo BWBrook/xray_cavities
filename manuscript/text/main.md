@@ -204,8 +204,9 @@ budgets, tested the radio emissivity weighting, sealed and scored the X-ray outl
 Anthropic Claude (Fable 5.2) registered the low-power energy forecasts,
 independently checked the four restart budgets and lobe contrasts, refitted
 the public radio spectra, and replayed the held-out X-ray masks and overlap
-measurements. Google
-DeepMind Gemini (4 Carbon) independently checked the low-power lobe
+measurements. Claude (Opus 5.5) reviewed the December measurements of
+outer-atmosphere energy change, axial shock strength and slab background fits.
+Google DeepMind Gemini (4 Carbon) independently checked the low-power lobe
 arithmetic, compared the production histories and proposed the radio test.
 
 ## References

@@ -42,7 +42,7 @@ and the other two runs change from sound crossing to buoyant rise.
 | How does the energy balance change as the jet ages? | [All 197 production intervals and the short-window calibration](docs/science/assets/production_entropy_review_2026-11-23/README.md) |
 | Separate radio-age diagnostic, outside the current paper scope | [Archived tracer-weight comparison in one G-HI radio spectrum](docs/science/radio_tracer_weight_check_2026-11-23.md) |
 | Do the X-ray arcs follow the compressed gas? | [Three G-HI views at 20 Myr](docs/science/ghi20_compressive_front_comparison_2026-11-23.md) and [how much false area lies beyond the front](docs/science/ghi20_front_constraint_2026-11-25.md) |
-| How much can the atmosphere drift away from the lobe? | [Matched stretched-grid and uniform-grid measurements with and without the box faces](docs/science/matched_region_drift_2026-12-01.md) |
+| How much does the energy of the distant atmosphere change? | [Matched regions outside twice the lobe radius, with 0, 40 and 50 kpc excluded at the faces](docs/science/matched_region_drift_2026-12-01.md) |
 | Does the enthalpy shortfall track bow-shock strength? | [Axial tracks, qualification counts and the worked example for review](docs/science/axial_head_tracks_2026-12-01.md) |
 | How much of the lobe do the X-ray outlines recover? | [54 held-out views, all side scores and the independent review](docs/science/heldout_xray_results_2026-11-24.md) |
 | Does excluding the lobe or moving gas improve the X-ray background fit? | [Full-depth comparison against the published radial outlines](docs/science/source_excluded_background_results_2026-11-25.md) · [Velocity-excluded fits on the ±30 and ±10 kpc slabs](docs/science/slab_velocity_backgrounds_2026-12-01.md) |

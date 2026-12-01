@@ -459,12 +459,16 @@ claims:
       give a centred propagation speed, and 89 meet the propagation,
       pressure-jump and density-jump Mach criteria. These last counts are
       9/100 in C-HI, 39/100 in C-LO, 1/94 in G-HI and 40/100 in G-LO.
-      Among qualifying sides the case medians have the same ordering in
-      Mach and in the bipolar enthalpy shortfall, from C-LO to G-LO, C-HI
-      and G-HI. Within-run measurements leave a common relation unresolved.
+      All 38 timed heads with propagation Mach above 1 and at most 1.5
+      pass, compared with 10 of 121 above Mach 3. The density jump gives
+      the lowest Mach in 128 of 129 supersonic failures. Median Mach over
+      all timed heads and the bipolar enthalpy shortfall at every common
+      annual output from 8 to 47 Myr both order C-LO, G-LO, C-HI, G-HI.
+      That ordering follows jet power and atmosphere. A relation between
+      shock strength and enthalpy shortfall within a run remains unresolved.
     evidence:
       - {path: docs/science/axial_head_protocol_2026-12-01.md, commit: 1dfc553}
-      - {path: docs/science/axial_head_tracks_2026-12-01.md, commit: e76955a}
+      - {path: docs/science/axial_head_tracks_2026-12-01.md, commit: 12d03eb}
       - {path: docs/science/assets/axial_head_tracks_2026-12-01/annual_sides.csv, commit: e76955a}
       - {path: docs/science/assets/axial_head_tracks_2026-12-01/case_summary.csv, commit: e76955a}
       - {path: docs/science/assets/axial_head_tracks_2026-12-01/geometry_sensitivity_summary.csv, commit: e76955a}
@@ -481,8 +485,9 @@ claims:
       --profiles private_archive/stas_2026-12-01/shock/results
       --products docs/science/assets/axial_head_tracks_2026-12-01
     test: >-
-      Patrick to assess the axial patch, tracer clearance, upstream and
-      downstream sampling, and the applicability of the jump-based strengths.
+      Patrick to assess whether the axial patch and the placement of the
+      upstream and downstream bands dilute the density jump at strong heads,
+      and whether the timed positions trace the same front in successive outputs.
       The public example replays C-HI at 5.99923 Myr. A separate calculation
       checks 190 geometry decisions and all 222 signed propagation speeds
       on the same compact profiles.
@@ -1043,32 +1048,37 @@ claims:
       run gains 20.21 times its measured jet delivery when the box faces
       are included. The matched uniform no-jet outflow control gains 19.78
       times the same energy. Excluding 40 kpc from every face leaves a
-      production loss of 3.810% of delivery. A 50-kpc exclusion leaves a
-      loss of 0.039% and a summed absolute cellwise energy change of 0.218%.
-      For the low-power group, the corresponding 50-kpc values are a loss
-      of 0.00129% and an absolute change of 0.00491%. Both high-power runs
-      have zero retained volume at 50 Myr under every face cut.
+      production loss of 3.810% of delivery. With a 50-kpc exclusion, one
+      native reading gives a net change of −0.039% and a sum of absolute
+      cellwise changes of 0.218%. The low-power group gives −0.00129% and
+      0.00491%. These values bound the total change from all causes in the
+      selected distant gas between the saved states. The separate contributions
+      of the grid and the jet remain unresolved. Both high-power regions
+      are empty at 50 Myr under every face cut.
     evidence:
-      - {path: docs/science/matched_region_drift_2026-12-01.md, commit: 4dcc45a}
+      - {path: docs/science/matched_region_drift_2026-12-01.md, commit: 12d03eb}
       - {path: docs/science/assets/matched_region_drift_2026-12-01/coverage.csv, commit: 4dcc45a}
       - {path: docs/science/assets/matched_region_drift_2026-12-01/native_region_receipts.zip, commit: 4dcc45a}
       - {path: docs/science/assets/matched_region_drift_2026-12-01/energy_drift.csv, commit: 4dcc45a}
       - {path: docs/science/assets/matched_region_drift_2026-12-01/verification.json, commit: 4dcc45a}
+      - {path: docs/science/assets/paired_boundary_interior_2026-11-04/full_decision.json, commit: 6c33d1b}
+      - {path: docs/science/assets/four_case_energy_partition_2026-11-26/box_components.csv, commit: 1e1e052}
       - {path: scripts/science/review_drift_tables_bnd18.py, commit: cdf1fb2}
       - {path: docs/science/assets/matched_region_drift_review_2026-12-01/geometry.csv, commit: 6f1512f}
       - {path: docs/science/assets/matched_region_drift_review_2026-12-01/comparison.csv, commit: 6f1512f}
       - {path: docs/science/assets/matched_region_drift_review_2026-12-01/summary.json, commit: 6f1512f}
     reproduce: .venv/bin/python scripts/science/summarise_matched_region_drift.py
     test: >-
-      Review the geometry, thermal-energy scale, and the physical reading of
-      the open-region stock changes across both grids. An independent
-      cell-by-cell calculation checks the high-power cluster corner on all
-      three grids. The signed and absolute energy sums, face insets, control
-      times and excluded cells can be checked in the archived receipts.
+      Independently sum the initial-to-50-Myr native energy changes in the
+      C-LO production cells outside twice the tracer radius and at least
+      50 kpc inside every face. Check the signed sum and the sum of cellwise
+      absolute changes separately. The 24 production masks, common thermal
+      scale and large outer-layer changes already have separate checks.
     caveats:
       - All figures use the same centre-zero initial potential and the actual stored times for jet and control. Production and uniform controls differ in jet presence, grid, executable and timestep history.
       - The percentage of matched production delivery in a no-jet control is a scale for comparison. In the no-inset C-LO example, production and uniform outflow gain 3.918% and 3.836% of the same initial thermal stock.
       - At 50 Myr the low-power 50-kpc cuts retain 65.9% and 46.2% of the respective inset boxes. Their small residuals constrain only this outer gas. The centrally excluded gas can have larger changes. G-HI/50 has tracer on the boundary and supplies a geometric diagnostic only.
+      - In the 50-kpc inset at 50 Myr, the radial cut excludes 78% of the summed absolute cellwise total-energy change in each uniform cluster control and 94% in each group control, using the respective low-power tracer radii.
       - "Claude, 1 December 2026: separate membership code on the production axes and registered radii recounts all 24 production regions exactly. In the low-power rows each arm's own initial thermal stock lies within 0.15% of the common one. The no-inset minus 50-kpc-inset outer layer equals the 26 November outside-inset-box stock to 4 × 10⁻⁶ relative in all four low-power rows; that box is the full-cell one (35.68 × 10⁶ kpc³), this one centre-based (35.98 × 10⁶ kpc³). The 50-kpc values rest on one reader. At the 40- and 50-kpc cuts production is negative in all 8 low-power rows while each uniform control is positive in 7 of 8, so the controls do not show the production grid's drift there and the 50-kpc rows bound the total change from all causes, 0.0024 S (C-LO/50) and 0.00006 S (G-LO/50) with S = 2 × 10⁴³ erg/s × t. At 40 kpc C-LO/50 production loses 3.81% of delivery, four times the outflow control's loss at the same cut. This does not meet BND-04's test line; the outflow twin changes by 0.003 S outside twice the tracer radius against BND-04's 0.015 S over the whole inset, so most control drift lies in gas this test excludes. The 30-Myr production-to-control ratios include the controls' earlier output times (board 4191)."
       - "Claude, 1 December 2026, correction to the previous line: the opposite signs of production and the no-jet controls at the 40- and 50-kpc cuts could come from the grid or from the jet, and this comparison cannot tell which. It does not show that the controls miss the production grid's drift (board 4192)."
     depends_on: [BND-12, BND-17]
@@ -1296,14 +1306,18 @@ claims:
   - id: DET-08
     status: provisional
     statement: >-
-      In 18 side-on case-ages, using the velocity-excluded radial background
-      and inward slope on the ±30 kpc slabs raised median bipolar lobe area
-      coverage from 58.9% to 67.3% and reduced summed false area by 2.2%.
-      At ±10 kpc coverage rose from 81.2% to 87.5% and false area grew by
-      15.0%. Using the evolved velocity mask on the matched time-zero image
-      yielded a false outline at 12 of 18 case-ages at each depth.
+      The evolved velocity exclusion drew a false outline on the matched
+      initial image in 12 of 18 side-on case-ages at each slab depth. In the
+      other six, where both controls were empty, the median paired change
+      in lobe coverage was +1.0 percentage point at ±30 kpc and +0.4 at
+      ±10 kpc. C-HI at 10 Myr gained 7.8 points in the thinner slab.
+      Across all 18, geometric coverage rose from 58.9% to 67.3% and from
+      81.2% to 87.5%, respectively. The larger gains concentrate in the cases
+      that fail their controls. A general improvement in recovery remains unvalidated.
     evidence:
-      - {path: docs/science/slab_velocity_backgrounds_2026-12-01.md, commit: 3e7fee4}
+      - {path: docs/science/slab_velocity_backgrounds_2026-12-01.md, commit: 12d03eb}
+      - {path: docs/science/assets/slab_velocity_2026-12-01/clean_control_overlap.csv, commit: 12d03eb}
+      - {path: scripts/science/check_slab_dimming_overlap.py, commit: 12d03eb}
       - {path: docs/science/assets/slab_velocity_2026-12-01/areas.csv, commit: 3e7fee4}
       - {path: docs/science/assets/slab_velocity_2026-12-01/initial_controls.csv, commit: 3e7fee4}
       - {path: docs/science/assets/slab_velocity_2026-12-01/receipts.json, commit: 3e7fee4}
@@ -1316,14 +1330,16 @@ claims:
       --figures private_archive/stas_2026-12-01/slab/figures &&
       .venv/bin/python scripts/science/summarise_slab_velocity.py
       --directory docs/science/assets/slab_velocity_2026-12-01
-      --figures private_archive/stas_2026-12-01/slab/figures
+      --figures private_archive/stas_2026-12-01/slab/figures &&
+      .venv/bin/python scripts/science/check_slab_dimming_overlap.py
     test: >-
-      Cross-lab review of the slab-specific fast-gas projections, matching
-      initial controls and cohort sums. Two fit implementations agree on the
-      same 190 profiles and outlines. The per-side areas recover the four
-      reported bipolar coverage medians and sums of exterior area.
+      Independently check the slab-specific fast-gas projections against the
+      native velocity fields. Claude reproduced the counts, coverage and
+      exterior areas from the published tables. Two fit implementations agree
+      on all 190 profiles and outlines from the same projected inputs.
     caveats:
       - Uses simulated gas velocities to choose fitting support. The 1-keV brightness includes all gas in the emitting slab. The known lobe footprint and time-zero comparison establish coverage and dimming for this test.
+      - In C-HI/10 at ±10 kpc, 180.0 of the 180.9 kpc² newly selected inside the lobe had dimmed by more than 5%, with no lobe area lost. All 48 evolved and initial outline hashes reproduced for the six case-ages with empty controls.
       - The G-HI/20 pilot is reported separately. These views were previously inspected. Both cuts use the same 0° sightline. The true initial group controls gave nonempty outlines at both depths, while the cluster initial controls were empty.
       - "Claude, 1 December 2026: the four medians and two false-area sums reproduce from areas.csv. By control outcome: where both time-zero controls are empty (C-HI/10 and five C-LO case-ages) median coverage moves from 71.9% to 74.4% at ±30 kpc and 93.8% to 94.2% at ±10 kpc, already at the physically dimmed fractions of 74.3% and 94.3%. In C-HI 20–50 the velocity control alone covers a median 11.9% and 8.2% of the later lobe, more than the 6.5- and 4.3-point gains; there the exclusion cut the ±30-kpc false area from 16,291 to 2,478 kpc², of which 2,347 dimmed. The eight group case-ages fail both controls (unmasked control covering 37.5% and 43.5% of the lobe) and hold 90–98% of the cohort false area under either fit; at ±30 kpc at least 828 kpc² of their selected lobe area did not dim (259 kpc² unmasked). The cohort coverage gains are therefore unvalidated (board 4190)."
       - "Claude, 1 December 2026, correction to the previous line: the stratum medians hide two exceptions. In C-HI/10 at ±10 kpc, with both controls empty, coverage rose from 71.8% to 79.5% against 79.7% dimmed, a validated gain of 7.8 points; at ±30 kpc it fell from 32.5% to 29.0% against 30.3% dimmed. C-LO/10 at ±30 kpc gave no outline under either fit although 33.4% of its lobe dimmed (board 4192)."
