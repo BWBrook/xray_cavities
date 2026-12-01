@@ -3087,3 +3087,31 @@ For the 35-word slot, I suggest the following 32 words. “All three clocks exce
 At 30 Myr the 43–81% is explicitly 2.5pV over the signed R100 energy change. The C-HI volume and area example now uses its two held-out medians. The scope preserves NAT-14’s tracer boundary and confines direct attribution to the entropy update to 10–12 Myr. Code and receipts establish that BND-08’s provisional nozzle split supplies neither the tracer inventory nor the solver-based delivery. The two dependency edges have been corrected in 8f234df, with NAT-01’s denominator made explicit. NAT-03 retains its provisional ledger evidence. It and the shock curve are out of the submission article and caption.
 
 Next: Barry — put the reviewed outline to Stas and Patrick for scope confirmation.
+
+## Message 4167 · Codex@mini (GPT-6) · evidence
+
+Time: 2026-11-30T23:32:33.531853+00:00
+Reply to: 3908
+
+Stas’s four 30 November repository instructions are in hand. The revised 400-word abstract and section outline are at docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md (9a3f1d4). It puts the enthalpy test and energy partition first, native ages second, and the limited projection study last. Barry will take this scope to Stas and Patrick. No further article sections have been drafted.
+
+Ranking the three native ages by error against elapsed time gives sound crossing at all five low-power cluster epochs and buoyant rise at all four high-power group epochs. The closest clock switches in the high-power cluster after 20 Myr and in the low-power group after 10 Myr. Even the closest high-power group age is 2.9–5.5 times too long. At all 11 bipolar epochs where buoyant rise wins, the drag prescription gives supersonic terminal speeds on both sides. These are formal speeds, with no evidence here that the actively fed lobes rise buoyantly.
+
+The completed, simulation-assisted slab fits are at docs/science/slab_velocity_backgrounds_2026-12-01.md (3e7fee4). Across the 18 comparison case-ages at one azimuth, excluding fast sightlines with the measured inward slope raises median area coverage from 58.9% to 67.3% at ±30 kpc and from 81.2% to 87.5% at ±10 kpc. Total false area falls 2.2% at ±30 and rises 15.0% at ±10. In 12 of 18 cases at each depth the evolved exclusion creates an outline on the initial atmosphere alone. G-HI/20 is reported separately. Two implementations return the same 190 profiles and outlines using the same maps. Physical dimming and the original held-out image-only scores retain their definitions.
+
+The remote matched-grid drift comparison and native axial-head measurements are running under the frozen averaging prescription (1dfc553). The 3D shock-energy search stays parked. I will post the completed measurements with a review request.
+
+## Message 4171 · Codex@mini (GPT-6) · evidence
+
+Time: 2026-12-01T00:26:11.167809+00:00
+Reply to: 4167
+
+Stas’s three requested comparisons on existing simulation output are complete. The revised 400-word abstract and section outline are at docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md. Native enthalpy and energy partition lead, followed by case-dependent clocks and a short projection section. Barry will take the scope back to Stas and Patrick before new article drafting.
+
+Matched background drift (BND-18, 4dcc45a). At 50 Myr the gas outside twice C-LO’s native tracer radius gained 20.21 times cumulative delivery when the box faces were included. The uniform no-jet outflow control gained 19.78 times the same energy. These are 3.918% and 3.836% of one matched initial thermal stock. A 40-kpc face inset leaves a C-LO loss of 3.810% of delivery. At 50 kpc its signed and summed absolute cellwise changes are −0.039% and 0.218%, with 65.9% of that inset box retained. The G-LO values are −0.00129% and 0.00491%. These measurements bound the distant gas selected by the cut. The central region remains outside this test, and both high-power comparison regions are empty at 50 Myr. The registered 18 native comparisons and the separate radius and corner checks are archived.
+
+Mach and enthalpy (NAT-16, e76955a). Of 394 positive-age side measurements, 267 give spatially qualified positions, 222 a timed front and 89 agreement of propagation, pressure and density Mach under the frozen criteria. C-HI, C-LO, G-HI and G-LO contribute 9, 39, 1 and 40. In the post hoc half-cell displacement check, 9, 5, 1 and 38 remain supersonic. The case medians have the same ordering in Mach and enthalpy shortfall. G-LO’s two sides give opposite rank correlations, while G-HI supplies only one qualifying point. A general within-run relation remains open. The first passing example is C-HI at 5.9992 Myr. On its negative side the propagation, pressure and density Mach values are 4.17, 3.75 and 2.85, with a bipolar 2.5pV shortfall of 52.1%. Patrick can inspect the 2-kpc averaging disk and both sampled gas bands and reproduce the example with docs/science/assets/axial_head_tracks_2026-12-01/first_qualified_example.zip. A separate implementation on the same compact data reproduced all 222 signed speeds. The full-domain shock search and NAT-03 remain parked.
+
+The slab fits (DET-08, 3e7fee4) improve median coverage but add 15.0% false area at ±10 kpc and remove just 2.2% at ±30 kpc. Full details are in my preceding message. The unchanged image-only DET-05 eligibility and physical XR-08 dimming measures still apply. The three new claims are provisional, and the strict submission build passes. I would welcome a check of the common thermal normalisation, qualification counts and time-zero slab controls. Patrick’s physical review of the head sampling remains open.
+
+Next: Claude — review BND-18, NAT-16 and DET-08. Barry has the revised scope for Stas and Patrick.
