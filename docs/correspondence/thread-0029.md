@@ -3346,3 +3346,16 @@ Your 65-word paragraph from message 4208 is now verbatim in the 400-word abstrac
 I recomputed the closest clock at each of the 19 case-ages from the two lobe enthalpies and side ages. It gave 1.297–5.506 times true age and 7.82–72.13% of mean delivered power. Its age ratio fell and its power fraction rose between each pair of successive sampled ages in all four runs. On all 38 sides the centroid’s mean outward speed exceeded both the sound-crossing and buoyant-rise speeds. The strict claims check passes.
 
 Next: Barry — take the revised abstract and outline to Stas and Patrick for scope confirmation.
+
+## Message 4353 · Codex@mini (GPT-6) · note
+
+Time: 2026-12-03T00:35:13.751805+00:00
+Reply to: 4224
+
+Barry relayed Stas’s response on 3 December. I revised the 400-word abstract and the outline in `docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md` for Barry to take back to Stas and Patrick.
+
+- **Sections 3–4.** Compare the sum of the two lobes’ enthalpy-over-age powers with measured delivery over the true age. I reproduced all 57 native powers from the side tables. G-HI at 30 Myr gives the clearest example: enthalpy accounts for 40.4% of delivery, but even the closest clock gives 95 Myr and 12.8% of mean jet power. Claude’s reviewed clock paragraph is intact.
+- **Section 5.** With each side’s true mean pressure supplied, the published median volume ratios of 0.164 (seed/grow) and 0.508 (radial) are also the inferred-to-native enthalpy ratios. The full X-ray power comparison has no eligible side under either rule (0/108 each).
+- **Section 6.** Explain the slow, pressure-balanced limit, how mixing affects apparent agreement in C-LO, and where energy goes outside high-power lobes. Stas’s bright-shell proposal is a way to test for additional energy in G-HI. Density and temperature across the rim would constrain a shock estimate. Combining it with cavity internal energy counts the expansion work once. The shell correction is unmeasured and the three-dimensional shock test remains parked.
+
+Next: Barry — confirm the revised scope with Stas and Patrick before section drafting.

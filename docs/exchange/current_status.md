@@ -1,14 +1,13 @@
 # Current Status
 
-Updated 1 December 2026 for Stas’s energetics-first paper and the three
-follow-up measurements on archived output.
+Updated 3 December 2026 for Stas’s response to the proposed paper scope.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
 
 ## December measurements and paper scope
 
-The new 400-word abstract and section outline give the main results to native jet energetics, then cover the ages case by case and finish with a limited projection study. Barry will take the outline to Stas and Patrick before further drafting. Sound crossing comes closest to true age throughout C-LO and buoyant rise throughout G-HI. In C-HI the closest clock changes after 20 Myr, and in G-LO after 10 Myr. All three clocks overestimate elapsed time on every lobe side. [Abstract and section outline](logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Case-by-case comparison](../science/dynamical_ages_by_case_2026-12-01.md)
+Stas reviewed the 1 December outline. Sections 3–4 now take native cavity enthalpy and each side’s age through to inferred bipolar power, compared with measured delivery over the true age. Section 5 quantifies the enthalpy error attributable to the X-ray volume alone. Neither fixed image-only rule qualified on any of 108 held-out sides for the full power comparison. Section 6 asks when enthalpy accounts for jet input and how to test for additional energy in a bright shocked shell around a high-power group cavity. That correction is unmeasured. Barry will take the revised 400-word abstract and outline to Stas and Patrick for scope agreement before section drafting. [Abstract and section outline](logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Case-by-case powers](../science/dynamical_ages_by_case_2026-12-01.md) · [Held-out geometry](../science/heldout_xray_results_2026-11-24.md)
 
 At 50 Myr, C-LO gas outside twice the tracer radius gained 20.21 times the delivered energy when the box faces were included. The matched uniform no-jet outflow control gained 19.78 times that energy. A 40-kpc face inset left a production loss of 3.81% of delivery. At 50 kpc, one native reading gave −0.039% net and 0.218% in summed absolute changes. These bound change from all causes in that distant gas. Most of the controls’ own cellwise change inside the inset lies in the excluded central region. Both high-power masks were empty at 50 Myr. Repeat the C-LO/50 production sums with a separate reader at the next routine native-data session. The submitted corner reader and its public receipt predate the temporary script replacement. [Measurements and provenance check](../science/matched_region_drift_2026-12-01.md)
 
@@ -35,8 +34,8 @@ spectral age. Benchmark the separate proxies against true simulation age and
 explain the regime dependence. Allow that none may be reliable; do not select
 a clock because its error happens to cancel the enthalpy error in jet power.
 
-Barry should recast the abstract and outline in this order and with this
-weighting before further section drafting. This supersedes the 28 November
+The 1 December abstract and outline adopted this order and weighting.
+Stas’s 3 December response is incorporated above. This supersedes the 28 November
 proposal's placement of X-ray recovery before clocks, not its measurement
 records. Component budgets, qualified Mach tests and background-drift checks
 support the main energy comparison; pending tests are not established results.

@@ -6,9 +6,11 @@ feedback in galaxy clusters and groups?
 This project tests that inference against four deterministic hydrodynamic
 jet simulations. The current paper primarily tests native cavity enthalpy
 against actual injected energy, initially assuming perfect cavity recovery.
-It then asks which dynamical age estimate is most appropriate for each
-simulation and evolutionary stage, followed by a limited study of projected
-X-ray recovery. Barry’s review copy follows that order.
+It then combines each lobe’s enthalpy and dynamical age to estimate jet power
+and compares the sum for the two lobes with mean injector delivery. The X-ray
+comparison isolates how cavity volume errors affect inferred enthalpy. The
+discussion asks when enthalpy traces jet input and whether measuring a bright
+shocked shell could improve the estimate for a high-power jet in a group.
 [Revised abstract and proposed sections](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate

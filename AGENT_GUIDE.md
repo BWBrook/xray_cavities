@@ -16,15 +16,16 @@ Its form is an experiment; see the end.
 
 ## Current analysis scope
 
-Supervisor direction, 30 November 2026: the paper asks how well literature
-cavity-energetics approaches capture jet feedback. Its primary contribution
-is native enthalpy versus actual injected energy, initially assuming perfect
-cavity geometry/pressure recovery. The second question is which dynamical
-age estimate is best supported for each simulation and evolutionary stage,
-benchmarked against true age and interpreted by physical regime rather than
-adopting one universal clock. Explore projected X-ray recovery third, with
-progressively less emphasis. The revised 400-word abstract and section outline
-are with Barry for scope agreement with Stas and Patrick.
+Stas’s direction of 30 November and feedback relayed on 3 December put
+native lobe enthalpy versus actual injector delivery first. For each run and
+stage, compare all three dynamical clocks with true age, then sum the two
+side-specific enthalpy-over-age powers and compare with mean injector delivery.
+Use held-out X-ray volumes to quantify the geometry contribution at a common
+pressure for each side. Apply DET-05 eligibility to any image-only power.
+The discussion asks which regimes favour enthalpy and proposes a shell-energy
+measurement for high-power group jets. Its value in these runs is unmeasured.
+Barry holds the revised abstract and outline for scope agreement with Stas
+and Patrick.
 [Revised abstract and outline](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
 
 Supervisor decision, 25 November 2026: radio spectral-age inference is
