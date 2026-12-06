@@ -1,9 +1,28 @@
 # Current Status
 
-Updated 3 December 2026 for Stas’s response to the proposed paper scope.
+Updated 7 December 2026 with Stas's choice of pressure-jump Mach as the
+primary shock-strength measure for the enthalpy-underestimate comparison.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor direction: pressure-jump Mach, 7 December
+
+Barry's agent: replot the Mach/enthalpy-underestimate comparison using one
+consistent primary measure, the spatially averaged pressure-jump Mach for
+gamma = 5/3, `M_p = sqrt((4*p_down/p_up + 1)/5)`. Use separate upstream and
+downstream bands around ambient bow-shock heads. These runs have no cooling.
+Keep density and propagation estimates as diagnostics, not requirements for
+factor-1.5 agreement before plotting pressure-based strength. Valid pressure
+estimates do not require a neighbouring-snapshot propagation speed.
+
+Disclose and review inherited density conditions in the front locator so a
+strength-only replot is not mistaken for a density-independent search. Retain
+location, tracer, sampling and boundary flags and compare within-case tracks
+as well as the four-case ordering. Reuse existing tables/profiles first;
+no new simulation or new result is reported by this handover. The original
+NAT-16 result remains provisional and its frozen measurements are preserved.
+[Decision and reanalysis request](logs/2026-12-07-pressure-jump-mach-primary-request.md).
 
 ## December measurements and paper scope
 
