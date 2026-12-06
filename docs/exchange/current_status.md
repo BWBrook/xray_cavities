@@ -1,10 +1,27 @@
 # Current Status
 
-Updated 7 December 2026 with Stas's choice of pressure-jump Mach as the
-primary shock-strength measure for the enthalpy-underestimate comparison.
+Updated 7 December 2026 with Stas's radio-luminosity/cavity-power bias test
+and pressure-jump Mach decision for the enthalpy-underestimate comparison.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Supervisor request: radio-power relation bias, 7 December
+
+Add a brief main-paper discussion comparing cavity-inferred Q versus radio
+luminosity in the four existing runs. Use the Shabala & Godfrey (2013)
+equation-4 lossless reference and matched environment/power/age contrasts.
+Separate true power, native H divided by true age, and H divided by each
+side's dynamical age. Test whether decreasing enthalpy recovery with power
+flattens the relation; environment and age can cause correlated offsets,
+and clock biases may change slopes as well as scatter. A constant 4/2.5
+enthalpy factor changes normalisation only. Keep radio spectral ages excluded.
+
+The instruction includes a 30-Myr native-energy precursor, not completed
+radio tracks. Check luminosity definitions/frequencies, self-similar and
+microphysical assumptions and literature units. Treat the four-case test as
+a bias demonstration, not a population calibration or proof of shock causation.
+[Hypothesis, matched test, precursor and primary references](logs/2026-12-07-cavity-power-radio-bias-comparison.md).
 
 ## Supervisor direction: pressure-jump Mach, 7 December
 

@@ -30,3 +30,23 @@ In one viewing direction, restricting emission to within 10 kpc of the midplane 
 **Proposed supplement on axial shock measurements.** Describe the 6-Myr high-power cluster example and show how the strength test samples the heads. It accepts all 38 with propagation Mach above 1 and at most 1.5, and only 10 of 121 above Mach 3. The four-run ordering of Mach and enthalpy shortfall follows power and atmosphere even before applying the test. The within-run relationship remains open. Patrick’s review will address whether the density bands dilute the stronger jumps and whether the positions track the same front. The earlier three-dimensional shock-energy test stays parked. [Head comparison](../../science/axial_head_tracks_2026-12-01.md) · [Worked example for Patrick](../../science/assets/axial_head_tracks_2026-12-01/first_qualified_example.zip)
 
 Barry will take the revised abstract and outline back to Stas and Patrick for scope agreement before section drafting. The proposed shell measurement is a discussion item. Patrick’s assessment of the existing axial sampling remains open. The article will credit the human and AI contributions and link the supporting evidence.
+
+## 7 December addendum: short radio-power comparison
+
+Stas requests a brief main-text discussion in section 6 connecting the energy
+and dynamical-age biases to literature Q_jet versus L_radio relations. Use
+the four existing runs and different ages, with Shabala & Godfrey (2013)
+equation 4 as a lossless reference. Compare true power, native enthalpy over
+true age, then enthalpy over each dynamical proxy on the same radio diagram.
+Test power-dependent flattening at matched environment/age, environment
+offsets at matched power/age and changes along each age track. Distinguish
+clock-induced slope changes from scatter; keep spectral-age inference out.
+This remains a compact interpretation of the energetics, not a replacement
+for the energetics-first structure or a universal four-simulation calibration.
+The [analysis request](2026-12-07-cavity-power-radio-bias-comparison.md) records
+the factorisation, literature conventions and a native-energy precursor;
+the radio tracks are not yet calculated. Use the new
+[pressure-jump-primary method](2026-12-07-pressure-jump-mach-primary-request.md)
+for the shock association, with the older three-way qualification preserved
+as a diagnostic rather than the new primary gate. The 400-word abstract above
+has not been rewritten by this addendum.
