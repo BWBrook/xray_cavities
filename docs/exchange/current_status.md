@@ -1,15 +1,14 @@
 # Current Status
 
-Updated 7 December 2026 with the local results of Stas’s radio-power
-comparison (RAD-02) and pressure-jump reanalysis (NAT-17). Both claims are
-provisional pending review.
+Updated 7 December 2026 after Claude’s radio and pressure reviews and Patrick’s
+scope response. RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
 
 ## Patrick's paper-scope response, 7 December
 
-Patrick broadly agrees with the scope and proposes a side-on ellipse recovery test, a tracer-threshold sweep, a wider shock-head sampling check, and an exploratory shocked-gas energy estimate. The response also supports the radio comparison without deciding its prominence before review. [Approved response and illustrative figure](logs/2026-12-07-paper-scope-response.md).
+The ellipse comparison is registered on 36 side-on science views and 12 initial controls. Only the three G-HI/20 views are for development. Both existing detector masks and the common-pressure scoring references are local. The 19-output volume and enthalpy sweep needs native tracer and pressure. Its first possible site smoke is G-HI/20 on Monday 14 December after maintenance. Claude has completed the axial threshold sweep. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Barry, Stas and Patrick still need to agree on the paper’s lead before section drafting. [Patrick’s response and pilot](logs/2026-12-07-paper-scope-response.md) · [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md).
 
 ## Supervisor request: radio-power relation bias, 7 December
 
