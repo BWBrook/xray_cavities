@@ -1,0 +1,137 @@
+{
+  "common_initial_controls": {
+    "radial": {
+      "sides": 24,
+      "detections": 0
+    },
+    "seed_grow": {
+      "sides": 24,
+      "detections": 0
+    }
+  },
+  "samples": {
+    "primary_all": {
+      "minimum_additional_within_factor_two": 8,
+      "methods": {
+        "radial": {
+          "sides": 72,
+          "detections": 60,
+          "nondetections": 12,
+          "median_ratio_all": 0.4681312230280956,
+          "detected_log10_p16": -0.42807151760775947,
+          "detected_log10_median": -0.2742310579447529,
+          "detected_log10_p84": 0.11077963012630838,
+          "detected_log10_p84_minus_p16": 0.5388511477340678,
+          "within_factor_two": 26,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.4125622771889716,
+          "median_iou": 0.3763669858833666,
+          "lobe_sides": 24,
+          "median_of_lobe_median_ratios_all": 0.5437085030856204,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 10,
+          "lobe_sides_unanimous_across_azimuths": 16
+        },
+        "seed_grow": {
+          "sides": 72,
+          "detections": 50,
+          "nondetections": 22,
+          "median_ratio_all": 0.08342325698751922,
+          "detected_log10_p16": -1.3689623083197395,
+          "detected_log10_median": -0.5390170651360955,
+          "detected_log10_p84": -0.2625039191321818,
+          "detected_log10_p84_minus_p16": 1.1064583891875577,
+          "within_factor_two": 19,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.16210453715616785,
+          "median_iou": 0.16210453715616785,
+          "lobe_sides": 24,
+          "median_of_lobe_median_ratios_all": 0.10473292373055622,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 8,
+          "lobe_sides_unanimous_across_azimuths": 19
+        }
+      }
+    },
+    "secondary_unclipped": {
+      "minimum_additional_within_factor_two": 5,
+      "methods": {
+        "radial": {
+          "sides": 48,
+          "detections": 36,
+          "nondetections": 12,
+          "median_ratio_all": 0.3978269537453495,
+          "detected_log10_p16": -0.5905640006297709,
+          "detected_log10_median": -0.33669558749094614,
+          "detected_log10_p84": -0.2185647790872294,
+          "detected_log10_p84_minus_p16": 0.3719992215425415,
+          "within_factor_two": 6,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.3856208483087381,
+          "median_iou": 0.3763669858833666,
+          "lobe_sides": 16,
+          "median_of_lobe_median_ratios_all": 0.42774695161189846,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 2,
+          "lobe_sides_unanimous_across_azimuths": 12
+        },
+        "seed_grow": {
+          "sides": 48,
+          "detections": 28,
+          "nondetections": 20,
+          "median_ratio_all": 0.024441751954852244,
+          "detected_log10_p16": -1.3249948349894198,
+          "detected_log10_median": -0.7853395173942943,
+          "detected_log10_p84": -0.2956204507952365,
+          "detected_log10_p84_minus_p16": 1.0293743841941834,
+          "within_factor_two": 6,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.05655979797761843,
+          "median_iou": 0.05655979797761843,
+          "lobe_sides": 16,
+          "median_of_lobe_median_ratios_all": 0.02665777480912372,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 2,
+          "lobe_sides_unanimous_across_azimuths": 16
+        }
+      }
+    },
+    "descriptive_clipped": {
+      "minimum_additional_within_factor_two": null,
+      "methods": {
+        "radial": {
+          "sides": 24,
+          "detections": 24,
+          "nondetections": 0,
+          "median_ratio_all": 0.8553697930289264,
+          "detected_log10_p16": -0.19156480619540545,
+          "detected_log10_median": -0.06837430637929368,
+          "detected_log10_p84": 0.11529180352864792,
+          "detected_log10_p84_minus_p16": 0.3068566097240534,
+          "within_factor_two": 20,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.4160412136582098,
+          "median_iou": 0.3728760425457057,
+          "lobe_sides": 8,
+          "median_of_lobe_median_ratios_all": 1.0838725200930805,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 8,
+          "lobe_sides_unanimous_across_azimuths": 4
+        },
+        "seed_grow": {
+          "sides": 24,
+          "detections": 22,
+          "nondetections": 2,
+          "median_ratio_all": 0.5138449476053665,
+          "detected_log10_p16": -1.149054441936516,
+          "detected_log10_median": -0.2827992147471209,
+          "detected_log10_p84": -0.19083442974468404,
+          "detected_log10_p84_minus_p16": 0.9582200121918321,
+          "within_factor_two": 13,
+          "det05_passing_sides": 0,
+          "median_coverage": 0.49627211448905034,
+          "median_iou": 0.4957683713343931,
+          "lobe_sides": 8,
+          "median_of_lobe_median_ratios_all": 0.5668524075916581,
+          "lobe_sides_with_at_least_two_of_three_within_factor_two": 6,
+          "lobe_sides_unanimous_across_azimuths": 3
+        }
+      }
+    }
+  }
+}

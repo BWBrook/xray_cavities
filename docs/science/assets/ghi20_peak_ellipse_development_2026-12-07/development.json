@@ -1,0 +1,907 @@
+{
+  "age_myr": 19.999614294878622,
+  "boolean_mask_sha256": {
+    "G-HI_0020_0deg": {
+      "image_tip": {
+        "negative_z": "1d859c887ceba01a6fb724fd5a5627acae395250f242a3cb3077acc7245ff211",
+        "positive_z": "5730c9dc67f9195440e8ef30781e37c704a53f172e9cf7e24022e05403b26977"
+      },
+      "radial": {
+        "negative_z": "27ec78fb1d4b4518d665b57590110b64643b4082572feb5e167a118793d41a4f",
+        "positive_z": "d664b20cc1d3e014ee7b9e7abe1bb757cd7d37eff37fb7b694c7b8dc8e7d6b85"
+      },
+      "seed_grow": {
+        "negative_z": "7af7639e840a66bd65228faa1bc0c4f245243e0370ec7f9ef6d8bb1ce34b014a",
+        "positive_z": "ed8984e508aede09505527cc80be6e175a79a5bd33635f709c158b8cb28d2581"
+      },
+      "tracer_tip": {
+        "negative_z": "973f2b8a6b6d1347ec4c3c694a302a8192a271bfa5aef080f4720d5465057d2f",
+        "positive_z": "0cd05a2ce9d2dced1e46e06633fd08785058529eb9bc25a693010f6d9bca9c17"
+      }
+    },
+    "G-HI_0020_45deg": {
+      "image_tip": {
+        "negative_z": "154a36f7a120098e40c5a8fd49bba7aee661d38bc59d2cb9139567643624c936",
+        "positive_z": "0878ef6b04c6702541b7f1473f2fcc6acd33b66f99a7e4fc704ee9350d265e20"
+      },
+      "radial": {
+        "negative_z": "45a00723879d4ea451e131198495ecca74490c67f80a4f13c329c32a21332002",
+        "positive_z": "0d82057161565aa3029d8197a43a91def220906cb0b29d65287b463a459fc777"
+      },
+      "seed_grow": {
+        "negative_z": "3701b85209b877bebee1fe094116e2f3c06fe99ab9d1423f5be3bab2455e1fc8",
+        "positive_z": "be10e3f11ce551f66efac24b1ef6d8eb0416877bb0c65ed2a52486dd4a455cd4"
+      },
+      "tracer_tip": {
+        "negative_z": "c9ad31c73934171b76887f02d98a9c3bac00fd3123b4c10714f9d88be7f4bdfb",
+        "positive_z": "0fed82995a16415e0a8be07f6570e7968d326de983a8e49d6e88163635ea7f36"
+      }
+    },
+    "G-HI_0020_90deg": {
+      "image_tip": {
+        "negative_z": "1c5c003577f9f51560216fddbb4e569d4b78e4f315eaa43a481c6d154f6b4ef1",
+        "positive_z": "5177a58c4b12bb03d4da389f27279ae67c5f0ba1967ebdd34466da7cb88b017b"
+      },
+      "radial": {
+        "negative_z": "5ae0a9cd22500b710f330374065fa0d815bae2b888ba91dbd825670f79465ab1",
+        "positive_z": "6b30c684380b3e1a35244f64322cc4248775cee731dc65f5b3c1b63db25bdc0c"
+      },
+      "seed_grow": {
+        "negative_z": "b14f5f46aac5dbcac5b9a0c790ec26b291e833ef9d475205c3658c94f4bce088",
+        "positive_z": "c055adaf2f89f7ecf6a6df63c0137b13eb443a455e8a532189dd0643ee31a133"
+      },
+      "tracer_tip": {
+        "negative_z": "9c05c1ba6763829ebecb2d62f1da7d6a859100204ac15756989a96d3aec7cb19",
+        "positive_z": "0041e7042bae999725d859dcc52289eea861dc4e59e863a258db62eb750a81a7"
+      }
+    }
+  },
+  "case": "G-HI",
+  "criteria_sha256": "aaef89201ec5e4ab7fd792b754a66b8463e9ed71756ad33e55d22f84bf9844b8",
+  "driver_sha256": "15ce03969086791c5289271544c8127ab7220303b43b7a562eda3b2c1ebb4d5f",
+  "fits": {
+    "G-HI_0020_0deg": {
+      "image_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 308508.8778064182,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 3.017079500621432,
+              "kpc": 95.0,
+              "log_prominence": 1.1042929275606064
+            }
+          ],
+          "cut_width_difference_fraction": 0.03367003367003358,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.666666666666664,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.560341973912867
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.666666666666664,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.5825916202239485
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.33333333333333,
+              "peaks": [
+                {
+                  "kpc": 38.5,
+                  "log_prominence": 0.6159790393501554
+                }
+              ],
+              "width_kpc": 38.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.33333333333333,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.7239373627669261
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 39.37700887732586,
+          "status": "ok",
+          "tip_kpc": 95.0
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 311032.19643548917,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 2.8019692347482588,
+              "kpc": 94.5,
+              "log_prominence": 1.0303260635007787
+            }
+          ],
+          "cut_width_difference_fraction": 0.046822742474916405,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.5,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.5593586165085371
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.5,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.5662311226912298
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.0,
+              "peaks": [
+                {
+                  "kpc": 39.0,
+                  "log_prominence": 0.7609861499806261
+                }
+              ],
+              "width_kpc": 39.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.0,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.6493688213039182
+                }
+              ],
+              "width_kpc": 37.5
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 39.64217392027082,
+          "status": "ok",
+          "tip_kpc": 94.5
+        }
+      },
+      "radial": {},
+      "seed_grow": {},
+      "tracer_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 336775.74418757856,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.006688963210702395,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.5839586580834117
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.5504756489710569
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.7173002091312517
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.8330117743411813
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 39.64217392027082,
+          "status": "ok",
+          "tip_kpc": 102.32158660888672
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 337410.94862725673,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.0,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.5545675486997741
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.5551786982456894
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.9103561705070335
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.6444078269433495
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 39.50959139879834,
+          "status": "ok",
+          "tip_kpc": 103.20375061035156
+        }
+      }
+    },
+    "G-HI_0020_45deg": {
+      "image_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 330936.9409254756,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 2.400443365043979,
+              "kpc": 96.0,
+              "log_prominence": 0.8096759903140585
+            }
+          ],
+          "cut_width_difference_fraction": 0.07843137254901954,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 32.0,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.5139672681731442
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 32.0,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.5238296217529301
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 64.0,
+              "peaks": [
+                {
+                  "kpc": 39.5,
+                  "log_prominence": 0.7019186852077617
+                }
+              ],
+              "width_kpc": 39.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 64.0,
+              "peaks": [
+                {
+                  "kpc": 40.0,
+                  "log_prominence": 0.6756630821878931
+                }
+              ],
+              "width_kpc": 40.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 40.570251570578165,
+          "status": "ok",
+          "tip_kpc": 96.0
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 350259.3556287649,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 2.1498084708166774,
+              "kpc": 99.0,
+              "log_prominence": 0.697879579797698
+            }
+          ],
+          "cut_width_difference_fraction": 0.10322580645161286,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 33.0,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.4875912414736847
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 33.0,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.49334047298303485
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 66.0,
+              "peaks": [
+                {
+                  "kpc": 41.5,
+                  "log_prominence": 0.6583271695002608
+                }
+              ],
+              "width_kpc": 41.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 66.0,
+              "peaks": [
+                {
+                  "kpc": 40.0,
+                  "log_prominence": 0.6341174724667988
+                }
+              ],
+              "width_kpc": 40.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 41.10058165646808,
+          "status": "ok",
+          "tip_kpc": 99.0
+        }
+      },
+      "radial": {},
+      "seed_grow": {},
+      "tracer_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 336775.74418757856,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.12709030100334442,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 34.5,
+                  "log_prominence": 0.44870068238818295
+                }
+              ],
+              "width_kpc": 34.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 35.5,
+                  "log_prominence": 0.44886670895895
+                }
+              ],
+              "width_kpc": 35.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 40.0,
+                  "log_prominence": 0.6492038264722266
+                }
+              ],
+              "width_kpc": 40.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 39.5,
+                  "log_prominence": 0.6131606703901653
+                }
+              ],
+              "width_kpc": 39.5
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 39.64217392027082,
+          "status": "ok",
+          "tip_kpc": 102.32158660888672
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 365132.11300256033,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.11612903225806442,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 35.0,
+                  "log_prominence": 0.4395353761225129
+                }
+              ],
+              "width_kpc": 35.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 38.0,
+                  "log_prominence": 0.4295832970140596
+                }
+              ],
+              "width_kpc": 38.0
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 41.5,
+                  "log_prominence": 0.5899390293472466
+                }
+              ],
+              "width_kpc": 41.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 40.5,
+                  "log_prominence": 0.564958090475054
+                }
+              ],
+              "width_kpc": 40.5
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 41.10058165646807,
+          "status": "ok",
+          "tip_kpc": 103.20375061035156
+        }
+      }
+    },
+    "G-HI_0020_90deg": {
+      "image_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 297094.25678314257,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 3.0278517117370236,
+              "kpc": 94.0,
+              "log_prominence": 1.1081567225889808
+            }
+          ],
+          "cut_width_difference_fraction": 0.034129692832764416,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.333333333333332,
+              "peaks": [
+                {
+                  "kpc": 36.0,
+                  "log_prominence": 0.5820789243215261
+                }
+              ],
+              "width_kpc": 36.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.333333333333332,
+              "peaks": [
+                {
+                  "kpc": 36.0,
+                  "log_prominence": 0.5663081079322074
+                }
+              ],
+              "width_kpc": 36.0
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 62.666666666666664,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.7859531351733438
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 62.666666666666664,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.7081964144795281
+                }
+              ],
+              "width_kpc": 37.5
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 38.846678791435956,
+          "status": "ok",
+          "tip_kpc": 94.0
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 300716.7585496577,
+          "arm": "image_tip",
+          "cap_candidates": [
+            {
+              "contrast": 3.0659743028548063,
+              "kpc": 94.5,
+              "log_prominence": 1.1206687596473321
+            }
+          ],
+          "cut_width_difference_fraction": 0.027210884353741534,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.5,
+              "peaks": [
+                {
+                  "kpc": 36.5,
+                  "log_prominence": 0.5743252825544491
+                }
+              ],
+              "width_kpc": 36.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 31.5,
+              "peaks": [
+                {
+                  "kpc": 36.0,
+                  "log_prominence": 0.572619650257125
+                }
+              ],
+              "width_kpc": 36.0
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.0,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.7923556418425832
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 63.0,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.7276570012810142
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 38.979261312908434,
+          "status": "ok",
+          "tip_kpc": 94.5
+        }
+      },
+      "radial": {},
+      "seed_grow": {},
+      "tracer_tip": {
+        "negative_z": {
+          "analytic_volume_kpc3": 334526.830648804,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.0,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.6058588959765059
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.10719553629557,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.5957856590951405
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.8774754599669272
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.21439107259114,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.7967246208594396
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "negative_z",
+          "semiaxis_kpc": 39.50959139879834,
+          "status": "ok",
+          "tip_kpc": 102.32158660888672
+        },
+        "positive_z": {
+          "analytic_volume_kpc3": 337410.94862725673,
+          "arm": "tracer_tip",
+          "cut_width_difference_fraction": 0.013422818791946418,
+          "cuts": [
+            {
+              "flank": -1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.5629106923840883
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": 1,
+              "fraction": 0.3333333333333333,
+              "outward_z_kpc": 34.401250203450516,
+              "peaks": [
+                {
+                  "kpc": 37.5,
+                  "log_prominence": 0.5965262706645946
+                }
+              ],
+              "width_kpc": 37.5
+            },
+            {
+              "flank": -1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.8383105076855202
+                }
+              ],
+              "width_kpc": 37.0
+            },
+            {
+              "flank": 1,
+              "fraction": 0.6666666666666666,
+              "outward_z_kpc": 68.80250040690103,
+              "peaks": [
+                {
+                  "kpc": 37.0,
+                  "log_prominence": 0.8649307728866606
+                }
+              ],
+              "width_kpc": 37.0
+            }
+          ],
+          "flags": [],
+          "hemisphere": "positive_z",
+          "semiaxis_kpc": 39.50959139879834,
+          "status": "ok",
+          "tip_kpc": 103.20375061035156
+        }
+      }
+    }
+  },
+  "geometry": {
+    "G-HI_0020_0deg": {
+      "negative_z": {
+        "path_integral_kpc3": 230727.55352030136,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.0268842703495544,
+        "tracer_outline_revolution_over_native": 1.119238569590588
+      },
+      "positive_z": {
+        "path_integral_kpc3": 230877.04066429267,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.032096575242792,
+        "tracer_outline_revolution_over_native": 1.1182978516661772
+      }
+    },
+    "G-HI_0020_45deg": {
+      "negative_z": {
+        "path_integral_kpc3": 230727.5535203015,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.0776161296280429,
+        "tracer_outline_revolution_over_native": 1.2803266230378898
+      },
+      "positive_z": {
+        "path_integral_kpc3": 230877.0406642927,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.126429391320965,
+        "tracer_outline_revolution_over_native": 1.306709668195543
+      }
+    },
+    "G-HI_0020_90deg": {
+      "negative_z": {
+        "path_integral_kpc3": 230727.55352030144,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.0340343981874711,
+        "tracer_outline_revolution_over_native": 1.097317713124876
+      },
+      "positive_z": {
+        "path_integral_kpc3": 230877.0406642926,
+        "spheroid_from_tracer_tip_and_spans_over_native": 1.0285147840110076,
+        "tracer_outline_revolution_over_native": 1.1176824190017962
+      }
+    }
+  },
+  "image_predictor_fields": [
+    "horizontal_axis_kpc",
+    "horizontal_edges_kpc",
+    "z_axis_kpc",
+    "z_edges_kpc",
+    "brightness_current_retained_linear_whole"
+  ],
+  "native_sha256": "d70c396e24e1f66a785a4d26039d83cfc5aa88235872390012c72d3105ec4268",
+  "predictor_sha256": "43d8ca15050909e3278cf6f58d3dd111de05a4ee35fd6cfaa420ec0c7425de71",
+  "side_clock_table_sha256": "466e4101cebc4816d80aa97066a597a3bde5cef399ecfd25647e7d9b7201ccb1",
+  "snapshot_index": 20,
+  "status": "development_only_unsealed",
+  "tip_table_sha256": "11b20035cf6b3762a9f97c9535337c51d3e53a5e4da8946f6fd89ec7147ba5c9",
+  "view_manifest_sha256": "9989a4d71fc7d0115f26d4c2576f8e0e2b35acaa8f1bbbe3721d0404835a217b",
+  "view_packages": {
+    "G-HI_0020_0deg": "46935fca242ddc96c4ad8776db1b4e00e76ec27f9215a923308e29f323d99e80",
+    "G-HI_0020_45deg": "fb0ed2f4b706b00cbb13a28c0fe87ae7455a25e3cf8c562f6dcacc122b1ac896",
+    "G-HI_0020_90deg": "d77542fff88a0866e772623a6595f1a8babebb9a5d0dae5f349262b1576b5956"
+  }
+}

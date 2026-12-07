@@ -8,7 +8,9 @@ the X-ray Cavities simulation project.
 
 ## Patrick's paper-scope response, 7 December
 
-The ellipse comparison is registered on 36 side-on science views and 12 initial controls. Only the three G-HI/20 views are for development. Both existing detector masks and the common-pressure scoring references are local. The 19-output volume and enthalpy sweep needs native tracer and pressure. Its first possible site smoke is G-HI/20 on Monday 14 December after maintenance. Claude has completed the axial threshold sweep. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Barry, Stas and Patrick still need to agree on the paper’s lead before section drafting. [Patrick’s response and pilot](logs/2026-12-07-paper-scope-response.md) · [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md).
+The two-cut X-ray ellipses are developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick’s confirmation of the adoption rule is pending before the method is sealed for the 36 comparison images and 12 controls. The registered report now includes signed bias, scatter, and the 48 sides inside the aperture. [Development figure, results and question for Patrick](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
+
+The 19-output tracer sweep needs native pressure and tracer. The first possible site check is Monday 14 December after maintenance. Its staged wrapper runs the G-HI/20 reader twice to fresh paths, records site versions and checks byte identity before the other 18 reads. Claude’s axial threshold sweep is complete. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Barry, Stas and Patrick still need to agree on the paper’s lead before section drafting. [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
 
 ## Supervisor request: radio-power relation bias, 7 December
 
