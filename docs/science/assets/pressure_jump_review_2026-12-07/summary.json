@@ -200,6 +200,52 @@
     "G-HI": 4,
     "G-LO": 3
   },
+  "same_heads_as_published": true,
+  "ahead_class_steepest_minus_tracer_face": {
+    "C-HI/0": 28,
+    "C-LO/0": 3,
+    "C-LO/1": 1,
+    "C-LO/2": 1,
+    "C-LO/3": 1,
+    "C-LO/4": 1,
+    "G-HI/0": 4,
+    "G-LO/0": 3
+  },
+  "tracer_face_heads_other_disks": {
+    "disk1": {
+      "at_own_tracer_face": 30,
+      "heads": 38,
+      "median_ratio_at_own_tracer_face": 4.242469765158086
+    },
+    "disk4": {
+      "at_own_tracer_face": 33,
+      "heads": 38,
+      "median_ratio_at_own_tracer_face": 4.657361785676919
+    }
+  },
+  "tracer_face_heads_disk2_median_ratio": 4.787814678258635,
+  "within_run_spearman_267": {
+    "C-HI": {
+      "negative_z": -0.2525027808676307,
+      "positive_z": -0.24854700854700856,
+      "one_per_epoch": -0.2967824967824968
+    },
+    "C-LO": {
+      "negative_z": 0.9649915302089217,
+      "positive_z": 0.9291819291819291,
+      "one_per_epoch": 0.9426129426129425
+    },
+    "G-HI": {
+      "negative_z": 0.07142857142857144,
+      "positive_z": -0.1305668016194332,
+      "one_per_epoch": -0.13484320557491292
+    },
+    "G-LO": {
+      "negative_z": -0.5791402396053559,
+      "positive_z": -0.20831571529245949,
+      "one_per_epoch": -0.5451726568005637
+    }
+  },
   "mach_by_steepest_class_median": {
     "C-HI/band_in_front_of_drop": [
       1.2406528410198279,
@@ -563,7 +609,7 @@
     ]
   },
   "tables": {
-    "sides.csv": "7c1072881b6c36035f23eb6fc9b9d1b5071c4888981ac0ebad83431c2c09bfd8",
+    "sides.csv": "7b6fa35978396bb727d2a36fb6c942f48204304043ec30044b4c0cc3ad92bf1f",
     "hi_lo_pairs.csv": "a2b11b8d4c838d5152d9f9dfda9422644c6c63d73dd93c38ac42eb06851eb979",
     "near_band.csv": "89cf4a3f6cb3b6d4c3917c80e3034f4def2ac16e1f1b826124127fe62ef732fb",
     "downstream_offsets.csv": "854675a6039a343bc5cd9be824e04c50b78322fdea2b1c8752f981973fbdc63c"

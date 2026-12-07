@@ -166,6 +166,15 @@ def downstream_offsets(profile, side, face_kpc, offsets=(1, 2, 3, 4, 5, 6, 8)):
     return res
 
 
+def tracer_face_drop(profile, side, patch):
+    """Largest adjacent plane pressure ratio within three planes of a patch's own tracer face."""
+    v = side_view(profile, PATCH[patch], side)
+    k = int(np.flatnonzero(v['tr'] > 1e-3).max())
+    faces = np.arange(k - 3, k + 4)
+    ratio = v['p'][faces] / v['p'][faces + 1]
+    return int(faces[np.argmax(ratio)] - k), float(ratio.max()), float(ratio[3])
+
+
 def steepest_drop(profile, side, face_kpc, before=3, after=3):
     """Where the largest adjacent plane pressure ratio lies, searching from inside the tracer face."""
     v = side_view(profile, PATCH['disk2'], side)
@@ -177,7 +186,7 @@ def steepest_drop(profile, side, face_kpc, before=3, after=3):
     # Primary bands: downstream planes j-2, j-1; omitted j, j+1; upstream j+2, j+3.
     where = ('band_in_front_of_drop' if f <= j - 3 else 'downstream_band_straddles_drop' if f == j - 2
              else 'drop_between_bands' if f <= j + 1 else 'upstream_band_at_or_behind_drop')
-    return {'steepest_face_class': where, 'steepest_minus_selected_planes': f - j,
+    return {'steepest_face_class': where, 'steepest_minus_selected_planes': f - j, 'steepest_minus_tracer_face': f - k,
             'steepest_at_or_inside_tracer_face': f <= k, 'steepest_ratio': float(ratio.max()),
             'selected_face_ratio': float(v['p'][j] / v['p'][j + 1]), 'pinned': j - 2 == k + 1}
 
@@ -213,6 +222,10 @@ def main():
                         near_rows.append({'case': case, 'index': i, 'side': side, 'same_face': bool(np.isclose(nf['face_kpc'], row['face_kpc'])),
                                           'mach_primary': row['mach_pressure'], 'mach_near': float(mach_pressure(nf['jp']))})
                     row.update(steepest_drop(prof, side, row['face_kpc']))
+                    for patch in ('disk1', 'disk4'):
+                        off, ratio, at_face = tracer_face_drop(prof, side, patch)
+                        row.update({f'{patch}_steepest_minus_tracer_face': off, f'{patch}_steepest_ratio': ratio,
+                                    f'{patch}_tracer_face_ratio': at_face})
                     if True:
                         for off, (ratio, crosses) in downstream_offsets(prof, side, row['face_kpc']).items():
                             offset_rows.append({'case': case, 'index': i, 'side': side, 'offset_planes': off,
@@ -283,6 +296,15 @@ def main():
         common = hi.index.intersection(lo.index)
         near_order[env] = f"{int((hi.loc[common, 'mach_near'] > lo.loc[common, 'mach_near']).sum())} of {len(common)}"
     heads = mine[mine['status'].eq('measured') & mine['alternatives_single_group'].eq(True)]
+    tf = heads[(heads['steepest_face_class'] == 'band_in_front_of_drop') & (heads['steepest_minus_tracer_face'] == 0)]
+    spearman_strict = {}
+    m2 = heads.copy()
+    m2['deficit'] = [1 - energy.loc[(c, i), 'native_lobe_2p5pV_over_delivery'] for c, i in zip(m2['case'], m2['index'])]
+    for case, g in m2.groupby('case'):
+        res = {side: float(spearmanr(s_['mach_pressure'], s_['deficit'])[0]) for side, s_ in g.groupby('side')}
+        epoch = g.groupby('index').agg(mach=('mach_pressure', 'mean'), deficit=('deficit', 'first'))
+        res['one_per_epoch'] = float(spearmanr(epoch['mach'], epoch['deficit'])[0])
+        spearman_strict[case] = res
 
     summary = {
         'counts_by_case': {c: {k: int(v) for k, v in r.items() if v} for c, r in counts.iterrows()},
@@ -318,6 +340,17 @@ def main():
                                    for c, g in heads.groupby('case')},
         'steepest_drop_at_or_inside_tracer_face': {c: int(g['steepest_at_or_inside_tracer_face'].sum())
                                                    for c, g in heads.groupby('case')},
+        'same_heads_as_published': bool(set(map(tuple, heads[keys].values))
+                                        == set(map(tuple, pub.loc[pub['pressure_status'] == 'measured', keys].values))),
+        'ahead_class_steepest_minus_tracer_face': {f'{c}/{int(o)}': int(n) for (c, o), n in
+                                                   heads[heads['steepest_face_class'] == 'band_in_front_of_drop']
+                                                   .groupby(['case', 'steepest_minus_tracer_face']).size().items()},
+        'tracer_face_heads_other_disks': {
+            patch: {'at_own_tracer_face': int((tf[f'{patch}_steepest_minus_tracer_face'] == 0).sum()), 'heads': int(len(tf)),
+                    'median_ratio_at_own_tracer_face': float(tf[f'{patch}_tracer_face_ratio'].median())}
+            for patch in ('disk1', 'disk4')},
+        'tracer_face_heads_disk2_median_ratio': float(tf['steepest_ratio'].median()),
+        'within_run_spearman_267': spearman_strict,
         'mach_by_steepest_class_median': {f'{c}/{k}': [float(gg['mach_pressure'].median()), int(len(gg))]
                                           for (c, k), gg in heads.groupby(['case', 'steepest_face_class'])},
         'downstream_offset_median_jp_over_primary': {
