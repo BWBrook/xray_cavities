@@ -16,6 +16,8 @@ and the initial atmospheres. With its own arithmetic it recomputes
   tip-to-tip size, with its own log-uniform density fit (the shape and
   microphysical factors cancel inside one atmosphere);
 - the Cavagnolo residuals at rest-frame 1.4 GHz and 327 MHz;
+- the known-age flattening with the lobe edge at 0.5% and 1% jet material,
+  and the C/20 buoyant margin hemisphere by hemisphere;
 
 and compares each with Codex's published tables. Tables go to
 docs/science/assets/radio_bias_review_2026-12-07.
@@ -150,6 +152,27 @@ def main():
             pairs.append(row)
     pairs = pd.DataFrame(pairs)
 
+    # Lobe-edge sensitivity: enthalpy fractions at 0.1%, 0.5% and 1% jet material (bipolar).
+    cuts = pd.read_csv(A / 'native_delivery_review_2026-11-21/threshold_and_lobe_state.csv').set_index(['case', 'snapshot_index'])
+    side_tab = sides.set_index(['case', 'snapshot_index', 'side'])
+    edge = []
+    for _, r in pairs.iterrows():
+        env, index = r['environment'], int(r['index'])
+        row = {'environment': env, 'index': index}
+        for cut in ('1e-3', '5e-3', '1e-2'):
+            col = f'enthalpy_over_net_gas_tr{cut}'
+            dlf = np.log10(cuts.loc[(f'{env}-HI', index), col] / cuts.loc[(f'{env}-LO', index), col])
+            row[f'flattening_tr{cut}'] = -dlf / r['d_log_q_true']
+            # Hybrid: this cut's enthalpy fraction with the 0.1% buoyant clock factor.
+            row[f'buoyant_minus_true_slope_sign_tr{cut}_hybrid'] = float(np.sign(dlf + r['d_log_b_buoyant_rise']))
+        for side in ('negative_z', 'positive_z'):
+            b_hi = (key.loc[(f'{env}-HI', index), 'true_age_myr'] / side_tab.loc[(f'{env}-HI', index, side), 'buoyant_rise_myr'])
+            b_lo = (key.loc[(f'{env}-LO', index), 'true_age_myr'] / side_tab.loc[(f'{env}-LO', index, side), 'buoyant_rise_myr'])
+            row[f'buoyant_margin_{side}_dex'] = r['d_log_f_h'] + np.log10(b_hi / b_lo)
+        row['buoyant_margin_bipolar_dex'] = r['d_log_f_h'] + r['d_log_b_buoyant_rise']
+        edge.append(row)
+    edge = pd.DataFrame(edge)
+
     offsets = []
     for power in ('HI', 'LO'):
         for index in sorted(set(key.loc[f'C-{power}'].index) & set(key.loc[f'G-{power}'].index)):
@@ -233,12 +256,22 @@ def main():
         'cavagnolo_residual_range_dex': {r: [float(g['log10_native_over_cavagnolo'].min()),
                                              float(g['log10_native_over_cavagnolo'].max())]
                                          for r, g in cav.groupby('relation')},
+        'lobe_edge_flattening_range': {cut: [float(edge[f'flattening_tr{cut}'].min()), float(edge[f'flattening_tr{cut}'].max())]
+                                       for cut in ('1e-3', '5e-3', '1e-2')},
+        'lobe_edge_flattening_by_pair': edge[['environment', 'index', 'flattening_tr1e-3', 'flattening_tr5e-3', 'flattening_tr1e-2']]
+                                        .round(4).astype({'index': int}).to_dict(orient='records'),
+        'c20_buoyant_margin_dex': edge.loc[(edge['environment'] == 'C') & (edge['index'] == 20),
+                                           ['buoyant_margin_bipolar_dex', 'buoyant_margin_negative_z_dex', 'buoyant_margin_positive_z_dex']]
+                                  .round(4).to_dict(orient='records')[0],
+        'buoyant_exceeds_true_hybrid_cuts': {cut: edge.loc[edge[f'buoyant_minus_true_slope_sign_tr{cut}_hybrid'] > 0, ['environment', 'index']]
+                                             .astype(str).agg('/'.join, axis=1).tolist() for cut in ('1e-3', '5e-3', '1e-2')},
         'largest_difference_from_published': diffs,
     }
     cases.to_csv(OUT / 'case_ages.csv', index=False, lineterminator='\n')
     pairs.to_csv(OUT / 'matched_pairs.csv', index=False, lineterminator='\n')
+    edge.to_csv(OUT / 'lobe_edge_sensitivity.csv', index=False, lineterminator='\n')
     digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
-    summary['tables'] = {n: digest(OUT / n) for n in ('case_ages.csv', 'matched_pairs.csv')}
+    summary['tables'] = {n: digest(OUT / n) for n in ('case_ages.csv', 'matched_pairs.csv', 'lobe_edge_sensitivity.csv')}
     (OUT / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     pd.set_option('display.width', 250)
     print(json.dumps(summary, indent=1))

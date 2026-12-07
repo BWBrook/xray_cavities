@@ -166,6 +166,22 @@ def downstream_offsets(profile, side, face_kpc, offsets=(1, 2, 3, 4, 5, 6, 8)):
     return res
 
 
+def steepest_drop(profile, side, face_kpc, before=3, after=3):
+    """Where the largest adjacent plane pressure ratio lies, searching from inside the tracer face."""
+    v = side_view(profile, PATCH['disk2'], side)
+    j = int(np.flatnonzero(np.isclose(v['outer'], face_kpc))[0])
+    k = int(np.flatnonzero(v['tr'] > 1e-3).max())
+    faces = np.arange(k - before, min(j + after, len(v['p']) - 2) + 1)
+    ratio = v['p'][faces] / v['p'][faces + 1]
+    f = int(faces[np.argmax(ratio)])
+    # Primary bands: downstream planes j-2, j-1; omitted j, j+1; upstream j+2, j+3.
+    where = ('band_in_front_of_drop' if f <= j - 3 else 'downstream_band_straddles_drop' if f == j - 2
+             else 'drop_between_bands' if f <= j + 1 else 'upstream_band_at_or_behind_drop')
+    return {'steepest_face_class': where, 'steepest_minus_selected_planes': f - j,
+            'steepest_at_or_inside_tracer_face': f <= k, 'steepest_ratio': float(ratio.max()),
+            'selected_face_ratio': float(v['p'][j] / v['p'][j + 1]), 'pinned': j - 2 == k + 1}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--profiles', type=Path, required=True)
@@ -196,6 +212,7 @@ def main():
                         nf = min(alt['selected'], key=lambda f: abs(f['face_kpc'] - row['face_kpc']))
                         near_rows.append({'case': case, 'index': i, 'side': side, 'same_face': bool(np.isclose(nf['face_kpc'], row['face_kpc'])),
                                           'mach_primary': row['mach_pressure'], 'mach_near': float(mach_pressure(nf['jp']))})
+                    row.update(steepest_drop(prof, side, row['face_kpc']))
                     if True:
                         for off, (ratio, crosses) in downstream_offsets(prof, side, row['face_kpc']).items():
                             offset_rows.append({'case': case, 'index': i, 'side': side, 'offset_planes': off,
@@ -249,11 +266,23 @@ def main():
         epoch = g.groupby('index').agg(mach=('mach_pressure', 'mean'), deficit=('deficit', 'first'))
         res['one_per_epoch'] = float(spearmanr(epoch['mach'], epoch['deficit'])[0])
         spearman[case] = res
-    near = pd.DataFrame(near_rows)
+    keys = ['case', 'index', 'side']
+    strict = mine.loc[mine['status'].eq('measured') & mine['alternatives_single_group'].eq(True), keys].assign(codex_rule=True)
+    near = pd.DataFrame(near_rows).merge(strict, on=keys, how='left').fillna({'codex_rule': False})
     near['change'] = near['mach_near'] / near['mach_primary'] - 1
-    offsets = pd.DataFrame(offset_rows)
-    first = offsets[offsets['offset_planes'] == 1].set_index(['case', 'index', 'side'])['jp']
+    offsets = pd.DataFrame(offset_rows).merge(strict, on=keys, how='left').fillna({'codex_rule': False})
+    first = offsets[offsets['offset_planes'] == 1].set_index(keys)['jp']
     offsets['jp_over_primary'] = offsets['jp'].values / first.loc[list(zip(offsets['case'], offsets['index'], offsets['side']))].values
+    offsets['mach_over_primary'] = mach_pressure(offsets['jp']) / mach_pressure(first.loc[list(zip(offsets['case'], offsets['index'], offsets['side']))].values)
+    clean = offsets[offsets['codex_rule']].groupby(keys)['band_reaches_tracer'].any()
+    fixed_set = offsets[offsets['codex_rule']].merge(clean[~clean].rename('x').reset_index()[keys], on=keys)
+    near_strict = near[near['codex_rule']].set_index(keys)
+    near_order = {}
+    for env in ('C', 'G'):
+        hi, lo = near_strict.xs(f'{env}-HI', level='case'), near_strict.xs(f'{env}-LO', level='case')
+        common = hi.index.intersection(lo.index)
+        near_order[env] = f"{int((hi.loc[common, 'mach_near'] > lo.loc[common, 'mach_near']).sum())} of {len(common)}"
+    heads = mine[mine['status'].eq('measured') & mine['alternatives_single_group'].eq(True)]
 
     summary = {
         'counts_by_case': {c: {k: int(v) for k, v in r.items() if v} for c, r in counts.iterrows()},
@@ -276,7 +305,21 @@ def main():
         'near_band_change_median': {c: [float(g['change'].median()), int(len(g)),
                                         float(g.loc[g['same_face'], 'change'].median()) if g['same_face'].any() else None,
                                         int(g['same_face'].sum())]
-                                    for c, g in near.groupby('case')},
+                                    for c, g in near[near['codex_rule']].groupby('case')},
+        'near_band_mach_median': {c: [float(g['mach_primary'].median()), float(g['mach_near'].median()), int(len(g))]
+                                  for c, g in near[near['codex_rule']].groupby('case')},
+        'near_band_hi_mach_larger': near_order,
+        'fixed_lobe_free_set_mach_over_primary': {
+            c: {'heads': int(g[['index', 'side']].drop_duplicates().shape[0]),
+                **{int(o): float(go['mach_over_primary'].median()) for o, go in g.groupby('offset_planes')}}
+            for c, g in fixed_set.groupby('case')},
+        'steepest_drop_location': {c: g.groupby('pinned')['steepest_face_class'].value_counts().unstack(fill_value=0)
+                                   .rename(index={True: 'pinned', False: 'not_pinned'}).to_dict(orient='index')
+                                   for c, g in heads.groupby('case')},
+        'steepest_drop_at_or_inside_tracer_face': {c: int(g['steepest_at_or_inside_tracer_face'].sum())
+                                                   for c, g in heads.groupby('case')},
+        'mach_by_steepest_class_median': {f'{c}/{k}': [float(gg['mach_pressure'].median()), int(len(gg))]
+                                          for (c, k), gg in heads.groupby(['case', 'steepest_face_class'])},
         'downstream_offset_median_jp_over_primary': {
             c: {int(o): [float(g['jp_over_primary'].median()), int(g['band_reaches_tracer'].sum()), int(len(g))]
                 for o, g in gc.groupby('offset_planes')} for c, gc in offsets.groupby('case')},

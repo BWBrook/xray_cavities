@@ -38,6 +38,101 @@
       -0.4053858460646164
     ]
   },
+  "lobe_edge_flattening_range": {
+    "1e-3": [
+      0.043009142650570785,
+      0.16830003987182826
+    ],
+    "5e-3": [
+      0.039636685931993154,
+      0.15701559488535227
+    ],
+    "1e-2": [
+      0.0373494496009967,
+      0.1477989507226479
+    ]
+  },
+  "lobe_edge_flattening_by_pair": [
+    {
+      "environment": "C",
+      "index": 10,
+      "flattening_tr1e-3": 0.043,
+      "flattening_tr5e-3": 0.0396,
+      "flattening_tr1e-2": 0.0373
+    },
+    {
+      "environment": "C",
+      "index": 20,
+      "flattening_tr1e-3": 0.1037,
+      "flattening_tr5e-3": 0.1035,
+      "flattening_tr1e-2": 0.1039
+    },
+    {
+      "environment": "C",
+      "index": 30,
+      "flattening_tr1e-3": 0.1322,
+      "flattening_tr5e-3": 0.1287,
+      "flattening_tr1e-2": 0.1251
+    },
+    {
+      "environment": "C",
+      "index": 40,
+      "flattening_tr1e-3": 0.1519,
+      "flattening_tr5e-3": 0.1447,
+      "flattening_tr1e-2": 0.1383
+    },
+    {
+      "environment": "C",
+      "index": 50,
+      "flattening_tr1e-3": 0.1683,
+      "flattening_tr5e-3": 0.157,
+      "flattening_tr1e-2": 0.1478
+    },
+    {
+      "environment": "G",
+      "index": 10,
+      "flattening_tr1e-3": 0.0496,
+      "flattening_tr5e-3": 0.0555,
+      "flattening_tr1e-2": 0.0583
+    },
+    {
+      "environment": "G",
+      "index": 20,
+      "flattening_tr1e-3": 0.0884,
+      "flattening_tr5e-3": 0.0976,
+      "flattening_tr1e-2": 0.1013
+    },
+    {
+      "environment": "G",
+      "index": 30,
+      "flattening_tr1e-3": 0.1086,
+      "flattening_tr5e-3": 0.1199,
+      "flattening_tr1e-2": 0.1242
+    },
+    {
+      "environment": "G",
+      "index": 40,
+      "flattening_tr1e-3": 0.1088,
+      "flattening_tr5e-3": 0.1206,
+      "flattening_tr1e-2": 0.1261
+    }
+  ],
+  "c20_buoyant_margin_dex": {
+    "buoyant_margin_bipolar_dex": 0.0505,
+    "buoyant_margin_negative_z_dex": 0.046,
+    "buoyant_margin_positive_z_dex": 0.055
+  },
+  "buoyant_exceeds_true_hybrid_cuts": {
+    "1e-3": [
+      "C/20"
+    ],
+    "5e-3": [
+      "C/20"
+    ],
+    "1e-2": [
+      "C/20"
+    ]
+  },
   "largest_difference_from_published": {
     "praise2_lossless_150MHz": {
       "m_true": 0.0,
@@ -62,6 +157,7 @@
   },
   "tables": {
     "case_ages.csv": "349feaa445d8fd7c53b78099b2812d08fd977db0a6966d870bc4a8c9f34d84c0",
-    "matched_pairs.csv": "9999cd16d5b61b56bb8f4f390bfcd0bcce5e1c747376d97ff55bd301e8f76df9"
+    "matched_pairs.csv": "9999cd16d5b61b56bb8f4f390bfcd0bcce5e1c747376d97ff55bd301e8f76df9",
+    "lobe_edge_sensitivity.csv": "a8dce599f0212722bdcab1f9397ec41c97546ea9b1fcfe347cf05c244c2bc23e"
   }
 }

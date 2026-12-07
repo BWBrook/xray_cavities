@@ -96,6 +96,160 @@
       47
     ]
   },
+  "near_band_mach_median": {
+    "C-HI": [
+      1.7422111219969376,
+      1.699413621241471,
+      56
+    ],
+    "C-LO": [
+      1.1782088408962181,
+      1.1107784226417419,
+      30
+    ],
+    "G-HI": [
+      7.784002619904436,
+      3.595467936574358,
+      74
+    ],
+    "G-LO": [
+      2.274926372926028,
+      1.786399441448505,
+      88
+    ]
+  },
+  "near_band_hi_mach_larger": {
+    "C": "14 of 14",
+    "G": "63 of 66"
+  },
+  "fixed_lobe_free_set_mach_over_primary": {
+    "C-LO": {
+      "heads": 20,
+      "1": 1.0,
+      "2": 1.0127932131386634,
+      "3": 1.0207914911505196,
+      "4": 1.0257143521966468,
+      "5": 1.0320359547044213,
+      "6": 1.0388914055105583,
+      "8": 1.058619829175439
+    },
+    "G-HI": {
+      "heads": 26,
+      "1": 1.0,
+      "2": 1.0986775603127992,
+      "3": 1.122247925926894,
+      "4": 1.1322405578194874,
+      "5": 1.097888433960067,
+      "6": 1.091207418280963,
+      "8": 1.066626635614222
+    }
+  },
+  "steepest_drop_location": {
+    "C-HI": {
+      "not_pinned": {
+        "band_in_front_of_drop": 0,
+        "downstream_band_straddles_drop": 0,
+        "drop_between_bands": 19
+      },
+      "pinned": {
+        "band_in_front_of_drop": 28,
+        "downstream_band_straddles_drop": 3,
+        "drop_between_bands": 6
+      }
+    },
+    "C-LO": {
+      "not_pinned": {
+        "band_in_front_of_drop": 7,
+        "downstream_band_straddles_drop": 0,
+        "drop_between_bands": 34
+      },
+      "pinned": {
+        "band_in_front_of_drop": 0,
+        "downstream_band_straddles_drop": 4,
+        "drop_between_bands": 4
+      }
+    },
+    "G-HI": {
+      "not_pinned": {
+        "band_in_front_of_drop": 0,
+        "downstream_band_straddles_drop": 0,
+        "drop_between_bands": 45
+      },
+      "pinned": {
+        "band_in_front_of_drop": 4,
+        "downstream_band_straddles_drop": 15,
+        "drop_between_bands": 10
+      }
+    },
+    "G-LO": {
+      "not_pinned": {
+        "band_in_front_of_drop": 0,
+        "downstream_band_straddles_drop": 0,
+        "drop_between_bands": 7
+      },
+      "pinned": {
+        "band_in_front_of_drop": 3,
+        "downstream_band_straddles_drop": 14,
+        "drop_between_bands": 64
+      }
+    }
+  },
+  "steepest_drop_at_or_inside_tracer_face": {
+    "C-HI": 28,
+    "C-LO": 3,
+    "G-HI": 4,
+    "G-LO": 3
+  },
+  "mach_by_steepest_class_median": {
+    "C-HI/band_in_front_of_drop": [
+      1.2406528410198279,
+      28
+    ],
+    "C-HI/downstream_band_straddles_drop": [
+      2.143394765008584,
+      3
+    ],
+    "C-HI/drop_between_bands": [
+      3.7535851137741503,
+      25
+    ],
+    "C-LO/band_in_front_of_drop": [
+      1.0937306308860724,
+      7
+    ],
+    "C-LO/downstream_band_straddles_drop": [
+      1.1966691758672483,
+      4
+    ],
+    "C-LO/drop_between_bands": [
+      1.1478468975579101,
+      38
+    ],
+    "G-HI/band_in_front_of_drop": [
+      1.8081587786538162,
+      4
+    ],
+    "G-HI/downstream_band_straddles_drop": [
+      3.159669842292934,
+      15
+    ],
+    "G-HI/drop_between_bands": [
+      8.025479711130027,
+      55
+    ],
+    "G-LO/band_in_front_of_drop": [
+      1.2834147510636016,
+      3
+    ],
+    "G-LO/downstream_band_straddles_drop": [
+      1.795183100910084,
+      14
+    ],
+    "G-LO/drop_between_bands": [
+      2.308332318762982,
+      71
+    ]
+  },
   "downstream_offset_median_jp_over_primary": {
     "C-HI": {
       "1": [
@@ -409,9 +563,9 @@
     ]
   },
   "tables": {
-    "sides.csv": "c56882f94797e1b9f23ff95b5c06cea0776bf2efcd935a7c239a163c6a96e6b5",
+    "sides.csv": "7c1072881b6c36035f23eb6fc9b9d1b5071c4888981ac0ebad83431c2c09bfd8",
     "hi_lo_pairs.csv": "a2b11b8d4c838d5152d9f9dfda9422644c6c63d73dd93c38ac42eb06851eb979",
-    "near_band.csv": "652f96085bf178f81da2e4e70e23e78ca628e0975242b995c8a373c6044da6a9",
-    "downstream_offsets.csv": "e10e7b0143a1f92adcd177901b467e895ff1f19e1458e9e4c0a06c1bf5f0f92c"
+    "near_band.csv": "89cf4a3f6cb3b6d4c3917c80e3034f4def2ac16e1f1b826124127fe62ef732fb",
+    "downstream_offsets.csv": "854675a6039a343bc5cd9be824e04c50b78322fdea2b1c8752f981973fbdc63c"
   }
 }
