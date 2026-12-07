@@ -7,6 +7,10 @@ Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
 
+## Patrick's paper-scope response, 7 December
+
+Patrick broadly agrees with the scope and proposes a side-on ellipse recovery test, a tracer-threshold sweep, a wider shock-head sampling check, and an exploratory shocked-gas energy estimate. The response also supports the radio comparison without deciding its prominence before review. [Approved response and illustrative figure](logs/2026-12-07-paper-scope-response.md).
+
 ## Supervisor request: radio-power relation bias, 7 December
 
 Add a brief main-paper discussion comparing cavity-inferred Q versus radio
