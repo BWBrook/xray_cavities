@@ -1,0 +1,95 @@
+{
+  "baselines_on_72_sides": {
+    "radial": {
+      "sides": 72.0,
+      "within_factor_two": 26.0,
+      "median_volume_ratio": 0.4681,
+      "median_bounded_error": 0.397,
+      "median_completeness": 0.4126,
+      "median_iou": 0.3764,
+      "nondetections": 12.0,
+      "target_inside_aperture_below_1": 24.0,
+      "target_inside_aperture_below_0p75": 12.0
+    },
+    "seed_grow": {
+      "sides": 72.0,
+      "within_factor_two": 19.0,
+      "median_volume_ratio": 0.0834,
+      "median_bounded_error": 0.8462,
+      "median_completeness": 0.1621,
+      "median_iou": 0.1621,
+      "nondetections": 22.0,
+      "target_inside_aperture_below_1": 24.0,
+      "target_inside_aperture_below_0p75": 12.0
+    }
+  },
+  "sides_within_factor_two_for_either_baseline": 30,
+  "sides_with_target_partly_outside_aperture": 24,
+  "sides_with_target_below_75pc_inside_aperture": 12,
+  "uniform_overestimate_against_rule": {
+    "1.5": {
+      "bounded_error": 0.2,
+      "extra_within_factor_two_vs_seed_grow": 53,
+      "extra_within_factor_two_vs_radial": 46,
+      "median_paired_error_reduction_vs_seed_grow": 0.646179196084833,
+      "median_paired_error_reduction_vs_radial": 0.19700365326535615
+    },
+    "1.76": {
+      "bounded_error": 0.2753623188405797,
+      "extra_within_factor_two_vs_seed_grow": 53,
+      "extra_within_factor_two_vs_radial": 46,
+      "median_paired_error_reduction_vs_seed_grow": 0.5708168772442532,
+      "median_paired_error_reduction_vs_radial": 0.12164133442477645
+    }
+  },
+  "archived_cut_decreases": {
+    "C-HI": {
+      "sides": 10,
+      "volume_min": 0.1196,
+      "volume_max": 0.1431,
+      "enthalpy_min": 0.1441,
+      "enthalpy_max": 0.1702,
+      "half_decade_volume_min": 0.0784,
+      "half_decade_volume_max": 0.0918
+    },
+    "C-LO": {
+      "sides": 10,
+      "volume_min": 0.1465,
+      "volume_max": 0.2029,
+      "enthalpy_min": 0.1551,
+      "enthalpy_max": 0.2253,
+      "half_decade_volume_min": 0.0978,
+      "half_decade_volume_max": 0.1282
+    },
+    "G-HI": {
+      "sides": 8,
+      "volume_min": 0.114,
+      "volume_max": 0.1409,
+      "enthalpy_min": 0.1737,
+      "enthalpy_max": 0.1889,
+      "half_decade_volume_min": 0.0739,
+      "half_decade_volume_max": 0.0917
+    },
+    "G-LO": {
+      "sides": 10,
+      "volume_min": 0.1092,
+      "volume_max": 0.1415,
+      "enthalpy_min": 0.1155,
+      "enthalpy_max": 0.1473,
+      "half_decade_volume_min": 0.0684,
+      "half_decade_volume_max": 0.0906
+    }
+  },
+  "archived_vs_clock_at_1e-3": {
+    "max_abs_volume_rel_diff": 7.060997714902761e-05,
+    "max_abs_enthalpy_rel_diff": 7.044368495323639e-05,
+    "max_abs_cell_difference": 0.0
+  },
+  "sides_failing_decade_volume_test_1e-3_to_1e-2": 38,
+  "archived_sides": 38,
+  "tables": {
+    "baseline_sides.csv": "3ae9e89ac8762d542b708be5e7b7a9a83772b92b7a55c97376fb7d6d8ad4e3ae",
+    "baseline_by_run_age.csv": "512ba8a584000b258646ed1ea88f464ea519de5828576aa51d58b94b12ebdc4c",
+    "archived_tracer_cuts.csv": "6a724c8186e9470043c2b875978849f743c615fc2c4e16c4ab6d2527f78f6804"
+  }
+}
