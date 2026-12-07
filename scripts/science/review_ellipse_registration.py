@@ -9,9 +9,15 @@ Before any ellipse is fitted, this measures what the frozen adoption rule
   count within [0.5, 2], the bounded error |V-V0|/(V+V0) with an empty
   outline counted as 1, completeness, intersection over union,
   nondetections and the share of the target inside the search aperture;
-- the volume ratio an outline would need to beat both baselines on each
-  side, and how a uniform overestimate of 1.5 or 1.76 times native volume
-  would score against the rule;
+- the same scoring on all 108 DET-05 science sides, which must return the
+  published median volume ratios of 0.164 and 0.508;
+- how often the three azimuths of one lobe side agree on the factor-of-two
+  flag, and the factor-of-two counts inside and outside the search
+  aperture;
+- the signed log volume ratio and its 16-84 per cent width for each
+  baseline, as the descriptive report the rule could add;
+- how a uniform overestimate of 1.5 or 1.76 times native volume would
+  score against the two volume conditions alone (no areas are modelled);
 - the archived Q-029 side volumes and enthalpies at tracer cuts 0.001,
   0.005 and 0.01 against the protocol's table and against the native
   clock receipts at 0.001.
@@ -62,6 +68,30 @@ def main():
         rows.append(s)
     base = pd.concat(rows, ignore_index=True)
     base['within_factor_two'] = base['volume_ratio'].between(0.5, 2.0)
+
+    published = {}
+    for name, key in KEYS.items():
+        p = scores[(scores['key'] == key) & (scores['kind'] == 'science')]
+        v0 = np.array([native[(c, i, h)] for c, i, h in zip(p['case'], p['snapshot_index'], p['hemisphere'])])
+        published[name] = float(np.median(np.where(p['nondetection'], 0.0, p['revolution_volume_kpc3']) / v0))
+    if not (round(published['seed_grow'], 3) == 0.164 and round(published['radial'], 3) == 0.508):
+        raise ValueError(f'Scoring does not reproduce the published DET-05 medians: {published}')
+
+    base['lobe_side'] = base['case'] + '/' + base['snapshot_index'].astype(str) + '/' + base['hemisphere']
+    agreement = {name: g.groupby('lobe_side')['within_factor_two'].sum().value_counts().sort_index().to_dict()
+                 for name, g in base.groupby('baseline')}
+    base['clipped'] = base['truth_fraction_inside_candidate_aperture'] < 1
+    aperture_split = {name: {'clipped_sides': int(g['clipped'].sum()),
+                             'within_factor_two_clipped': int((g['within_factor_two'] & g['clipped']).sum()),
+                             'unclipped_sides': int((~g['clipped']).sum()),
+                             'within_factor_two_unclipped': int((g['within_factor_two'] & ~g['clipped']).sum())}
+                      for name, g in base.groupby('baseline')}
+    signed = {}
+    for name, g in base.groupby('baseline'):
+        det = g[g['volume_ratio'] > 0]
+        lr = np.log10(det['volume_ratio'])
+        signed[name] = {'detected_sides': len(det), 'median_log10_ratio': float(lr.median()),
+                        'width_16_84_dex': float(np.diff(np.percentile(lr, [16, 84]))[0])}
 
     def summarise(g):
         return pd.Series({'sides': len(g), 'within_factor_two': int(g['within_factor_two'].sum()),
@@ -123,11 +153,16 @@ def main():
         half_decade_volume_max=('volume_decrease_1e-3_to_5e-3', 'max'))
 
     summary = {
+        'published_det05_medians_reproduced_on_108_sides': published,
         'baselines_on_72_sides': overall.round(4).to_dict(orient='index'),
+        'factor_two_flags_per_lobe_side_over_three_azimuths': {
+            k: {f'{int(n)}_of_3': int(c) for n, c in v.items()} for k, v in agreement.items()},
+        'factor_two_by_aperture': aperture_split,
+        'signed_log_volume_ratio_detected': signed,
         'sides_within_factor_two_for_either_baseline': int(either.sum()),
         'sides_with_target_partly_outside_aperture': int((aperture < 1).sum()),
         'sides_with_target_below_75pc_inside_aperture': int((aperture < 0.75).sum()),
-        'uniform_overestimate_against_rule': uniform,
+        'uniform_overestimate_against_volume_conditions_only': uniform,
         'archived_cut_decreases': decreases.round(4).to_dict(orient='index'),
         'archived_vs_clock_at_1e-3': {
             'max_abs_volume_rel_diff': float(hist['volume_rel_diff_vs_clock'].abs().max()),

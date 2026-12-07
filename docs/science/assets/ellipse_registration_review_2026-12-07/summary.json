@@ -1,4 +1,8 @@
 {
+  "published_det05_medians_reproduced_on_108_sides": {
+    "seed_grow": 0.16393715578604717,
+    "radial": 0.507819585758903
+  },
   "baselines_on_72_sides": {
     "radial": {
       "sides": 72.0,
@@ -23,10 +27,49 @@
       "target_inside_aperture_below_0p75": 12.0
     }
   },
+  "factor_two_flags_per_lobe_side_over_three_azimuths": {
+    "radial": {
+      "0_of_3": 12,
+      "1_of_3": 2,
+      "2_of_3": 6,
+      "3_of_3": 4
+    },
+    "seed_grow": {
+      "0_of_3": 16,
+      "2_of_3": 5,
+      "3_of_3": 3
+    }
+  },
+  "factor_two_by_aperture": {
+    "radial": {
+      "clipped_sides": 24,
+      "within_factor_two_clipped": 20,
+      "unclipped_sides": 48,
+      "within_factor_two_unclipped": 6
+    },
+    "seed_grow": {
+      "clipped_sides": 24,
+      "within_factor_two_clipped": 13,
+      "unclipped_sides": 48,
+      "within_factor_two_unclipped": 6
+    }
+  },
+  "signed_log_volume_ratio_detected": {
+    "radial": {
+      "detected_sides": 60,
+      "median_log10_ratio": -0.2742310579447529,
+      "width_16_84_dex": 0.5388511477340678
+    },
+    "seed_grow": {
+      "detected_sides": 50,
+      "median_log10_ratio": -0.5390170651360955,
+      "width_16_84_dex": 1.1064583891875577
+    }
+  },
   "sides_within_factor_two_for_either_baseline": 30,
   "sides_with_target_partly_outside_aperture": 24,
   "sides_with_target_below_75pc_inside_aperture": 12,
-  "uniform_overestimate_against_rule": {
+  "uniform_overestimate_against_volume_conditions_only": {
     "1.5": {
       "bounded_error": 0.2,
       "extra_within_factor_two_vs_seed_grow": 53,
@@ -88,7 +131,7 @@
   "sides_failing_decade_volume_test_1e-3_to_1e-2": 38,
   "archived_sides": 38,
   "tables": {
-    "baseline_sides.csv": "3ae9e89ac8762d542b708be5e7b7a9a83772b92b7a55c97376fb7d6d8ad4e3ae",
+    "baseline_sides.csv": "ef36d7fc40317e2cf729a2830ad9cdbd2a669daf491470846ff909eb1c19b89a",
     "baseline_by_run_age.csv": "512ba8a584000b258646ed1ea88f464ea519de5828576aa51d58b94b12ebdc4c",
     "archived_tracer_cuts.csv": "6a724c8186e9470043c2b875978849f743c615fc2c4e16c4ab6d2527f78f6804"
   }

@@ -1,0 +1,22 @@
+{
+  "brute_force": {
+    "trials": 40,
+    "seed": 20261207,
+    "max_relative_difference": {
+      "cell_count": 0.0,
+      "volume_kpc3": 5.197080226808319e-16,
+      "enthalpy_2p5pv_erg": 5.943052195385455e-16
+    },
+    "footprint_pixel_mismatches": 0
+  },
+  "pinned_inputs": {
+    "clock_archive_digest_matches_reader": true,
+    "support_table_digest_matches_reader": true,
+    "outputs": 19,
+    "outputs_bound_at_three_angles": 19
+  },
+  "savez_compressed": {
+    "numpy": "2.2.6",
+    "identical_bytes_two_seconds_apart": true
+  }
+}
