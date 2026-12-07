@@ -1,0 +1,53 @@
+# Pressure jumps at the jet heads and the energy missed by cavity enthalpy
+
+The archived axial profiles yield pressure-jump Mach numbers on **267 of 394 positive-age lobe sides**, covering 148 distinct case-ages. In the high-power group, 74 of 94 sides have a measurable jump, compared with one under the earlier three-estimator strength test. At the same age and on the same side, the high-power run has the larger pressure Mach on all 17 available cluster comparisons and 61 of 66 group comparisons. It has the larger bipolar enthalpy deficit on every one. How the Mach number changes *within* a run gives a different answer in each atmosphere and power regime. The comparisons quantify an association in these four simulations. The fraction of input dissipated in shocks remains unmeasured. [Stas’s method request](../exchange/logs/2026-12-07-pressure-jump-mach-primary-request.md) · [Annual measurements and missing-data flags](assets/pressure_mach_enthalpy_2026-12-07/annual_sides.csv)
+
+| Case | Measured sides (−z, +z) | Distinct ages | Pressure Mach, median (range) | With a centred speed | Passed the old joint test |
+|---|---:|---:|---:|---:|---:|
+| C-HI | 30, 26 | 36 | 1.74 (1.13–6.30) | 39 | 9 |
+| C-LO | 22, 27 | 27 | 1.14 (1.06–1.35) | 43 | 39 |
+| G-HI | 35, 39 | 41 | 7.78 (1.63–12.35) | 60 | 1 |
+| G-LO | 44, 44 | 44 | 2.27 (1.14–3.08) | 80 | 40 |
+
+All 45 located sides without a centred speed are included. At 116 other positive-age sides the primary sampling window contains no jump passing the locator cuts, eight disagree across patches or bands, one contains two separate groups, and two at G-HI/47 lack a complete window beyond the local tracer tip. The initial references have zero cumulative delivery and the retained G-HI series ends at 47 Myr. The wider lobe enters the outer 50-kpc grid band from C-HI/44 and G-HI/40. Nine and four measured sides, respectively, carry that flag. Five C-HI and 21 G-HI faces lie behind the wider off-axis lobe tip even though both sampling bands are outside the local tracer. The location table keeps these flags and the individual candidate values for ambiguous cases. [Case counts](assets/pressure_mach_enthalpy_2026-12-07/case_summary.csv) · [Original frozen joint test](axial_head_tracks_2026-12-01.md)
+
+![Mach and signed enthalpy deficits by case, hemisphere and true age](assets/pressure_mach_enthalpy_2026-12-07/pressure_tracks.png)
+
+Circles give the deficit in the native single-fluid convention, $1-H_{2.5}/D$, and squares give $1-H_4/D$. Here $H_c=c\sum p_i V_i$ over both full tracer lobes and $D$ is net gas energy delivered by the injector by the same output. The two hemispheres share this energy measurement. Lines connect consecutive qualified annual outputs, point colour gives true age, and each case has its own Mach axis. Negative deficits retain the cases in which $4pV>D$. Switching convention transforms the deficit by $U_4=1.6U_{2.5}-0.6$ and preserves the ranks. [Native annual energy stocks](assets/four_case_energy_partition_2026-11-26/snapshots.csv)
+
+## Which associations persist?
+
+| Case | Rank correlation of pressure Mach with $U_{2.5}$, −z | +z | One entry per epoch | Rank correlation of consecutive annual changes, one entry per epoch |
+|---|---:|---:|---:|---:|
+| C-HI | −0.25 | −0.25 | −0.30 | +0.37 |
+| C-LO | +0.96 | +0.93 | +0.94 | +0.13 |
+| G-HI | +0.07 | −0.13 | −0.13 | −0.27 |
+| G-LO | −0.58 | −0.21 | −0.55 | +0.10 |
+
+The one-entry-per-epoch columns average available side strengths before comparison. The C-LO level correlation is strong because both Mach and deficit decline with age. Its annual changes show little association. G-LO tends toward stronger pressure jumps while the deficit falls. The same-side HI/LO comparisons cover 12 distinct matched cluster ages and 36 group ages. The relative order of the two middle cases also depends on age coverage. Using each case’s available epochs gives median Mach 1.14, 1.40, 2.26 and 7.46 for C-LO, C-HI, G-LO and G-HI. Restricting to the 11 epochs with a head in all four gives 1.20, 2.22, 2.03 and 7.90 in that same order. Serial correlation, changing inclusion and one run per case limit interpretation. [Age, side and sampling comparisons](assets/pressure_mach_enthalpy_2026-12-07/within_case.csv)
+
+## What enters the pressure jump?
+
+For the adiabatic $\gamma=5/3$ gas the estimate is $M_p=\sqrt{(4J_p+1)/5}$, where $J_p=\langle p_{\rm down}\rangle/\langle p_{\rm up}\rangle$ at the same output. Each band uses separate native $dx\,dy\,dz$ weights. The primary 2-kpc disk contains 5,024 transverse cells and covers 12.56 kpc². At the outward face of plane $j$, it averages $j-2,j-1$ downstream and $j+2,j+3$ upstream. The omitted planes bracket the face. This analysis re-read the native disk-averaged pressure profiles at all 201 outputs, verified their recorded hashes and energy bindings, and reconstructed both band means and the pressure Mach for every retained candidate. The annual table includes the initial pressure ratio in the same bands as a separate stratification diagnostic. Among accepted locations the initial ratio ranges from 1.002 to 1.065. A pressure ratio at or below one supplies no shock strength. [Original spatial protocol and band definitions](axial_head_protocol_2026-12-01.md) · [Native profile receipts](assets/axial_head_tracks_2026-12-01/profile_receipts.csv)
+
+![Current and initial axial pressure on the negative side nearest 30 Myr, with both bands and their current means](assets/pressure_mach_enthalpy_2026-12-07/pressure_profiles.png)
+
+The examples use the closest qualified negative-side output to 30 Myr in each case. C-HI has no qualified head on either side at 30 Myr, so its panel uses 32 Myr. At G-HI/30 the downstream band spans a steeply varying pressure field. Of the 74 G-HI strengths, 71 differ from density Mach by a factor greater than 1.5. The median density-to-pressure Mach ratio is 0.39 there, and the median propagation-to-pressure Mach ratio on its 60 timed heads is 1.40. All three estimates refer to the same selected locations and use the same simulated gas. [Example plane values](assets/pressure_mach_enthalpy_2026-12-07/profile_windows.csv)
+
+![Density and propagation diagnostics and changes in pressure strength under the four sampling variants](assets/pressure_mach_enthalpy_2026-12-07/pressure_diagnostics.png)
+
+Repeating the 1- and 4-kpc disks and the near and wide band pairs changes both the accepted locations and their strength. In G-HI, using the near bands lowers pressure Mach by a median 49.5% across 74 matched locations (10th–90th percentiles −62.6% to −1.5%). On the 15 for which the two rules select the identical native face, the median change is still −38.9%. In C-LO the near-band median is −5.6% on 30 matches. Disk and band changes are varied one at a time. The grey region in each comparison of estimators is the factor-of-1.5 interval. [Counts and strength changes for all 16 case–variant combinations](assets/pressure_mach_enthalpy_2026-12-07/sampling_summary.csv) · [Band means and per-side outcomes](assets/pressure_mach_enthalpy_2026-12-07/sampling_sides.csv.gz)
+
+## Location and the question for Patrick
+
+The inherited finder searches completely beyond the local outermost $\mathrm{tr1}>0.001$ cell face, within the larger of 5 kpc or one quarter of that tracer radius. Its upstream window ends inside the outermost cell face and excludes the last cell. Both raw and initial-gradient-corrected pressure and density jumps must exceed 1.05, and the raw density jump must be below four. The outward velocity difference must reach $0.1c_{s,\rm up}$, upstream speed in the axial direction must be below $0.5c_{s,\rm up}$ in magnitude, and upstream density and pressure must each be within 25% of their same-band initial means. The frozen choice favours the largest adjacent pressure drop in a contiguous group. A qualified position requires a unique group and agreement to within the larger of 1 kpc or two local cell widths with at least one alternate disk and one alternate band pair. Pressure strength removes the separate timing and three-estimator requirements while retaining this location rule.
+
+Of **823 individual faces** passing the pressure, flow, upstream and geometry cuts, 32 fail the inherited density-jump tests. All 32 fail the gradient-corrected lower limit, two also fail the raw lower limit, and none reaches the raw ceiling of four. These 32 faces occur on 32 sides (five C-HI, 27 G-HI). Ten sides, five in each high-power run, lose their only eligible face. For example, at C-HI/+30 the face at 149.04 kpc has a current pressure jump of 1.443, a density jump of 1.081 and a gradient-corrected density jump of 1.036. This count tests the selection and assigns no shock Mach to a rejected face. [All faces passing the other cuts, with density vetoes](assets/pressure_mach_enthalpy_2026-12-07/candidate_faces.csv.gz)
+
+![Unqualified windows showing density-vetoed faces, ambiguous groups and a patch disagreement](assets/pressure_mach_enthalpy_2026-12-07/pressure_location_review.png)
+
+Patrick can judge whether the bands straddle the same physical front, particularly on strong group heads, and whether a prospectively specified pressure-led location rule would improve the identification. The four review windows include the 30-Myr cluster veto, two eligible groups in C-LO, a strong pressure candidate in G-HI that failed agreement across sampling geometries, and a G-HI density veto after the lobe entered the outer grid band. All existing axial disks and band choices can be reviewed locally. A new off-axis or front-normal extraction, or different transverse apertures beyond the retained set, would require native fields. Patrick’s assessment and any change to the locator are pending. The original NAT-16 records remain provisional. [Review windows in native physical units](assets/pressure_mach_enthalpy_2026-12-07/review_windows.csv)
+
+## Reproduce
+
+Run `python scripts/science/pressure_mach_enthalpy.py` in the project environment to recompute the summaries and redraw all four figures from the compact tables. Add `--profiles <directory-of-201-profile-pairs>` to regenerate the band, window and face tables from the retained axial profiles; a different output directory can be supplied with `--output`. The extractor checks the retained files against their source receipts and binds each energy row by native hash and elapsed time. Recomputing the jumps from the band means reproduced all 267 primary pressure Mach values at the stored precision. The focused test runs as `python -m pytest -q tests/test_pressure_mach_enthalpy.py`. [Analysis](../../scripts/science/pressure_mach_enthalpy.py) · [Tests](../../tests/test_pressure_mach_enthalpy.py)

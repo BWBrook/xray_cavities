@@ -1,0 +1,5 @@
+case,positive_sides,located,distinct_located_epochs,timed,historical_joint,median_side_mach,minimum_mach,maximum_mach,behind_wider_tip,outer_50kpc,candidate_faces,density_veto_faces,sides_with_density_veto,sides_with_all_faces_vetoed,no_qualified_jump_in_window,no_complete_window_outside_tracer,patch_or_band_disagreement,multiple_jump_groups
+C-HI,100,56,36,39,9,1.7422111219969376,1.1331966495885395,6.2963042394369815,5,9,135,5,5,5,44,0,0,0
+C-LO,100,49,27,43,39,1.1364023704386608,1.0583279080517016,1.3473934201836686,0,0,185,0,0,0,45,0,5,1
+G-HI,94,74,41,60,1,7.784002619904436,1.6346577702918257,12.349688873791468,21,4,248,27,27,5,15,2,3,0
+G-LO,100,88,44,80,40,2.2749263729260285,1.1357604214464372,3.07604631187715,0,0,255,0,0,0,12,0,0,0
