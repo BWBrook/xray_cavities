@@ -1,0 +1,417 @@
+{
+  "counts_by_case": {
+    "C-HI": {
+      "measured": 56,
+      "no_qualified_jump_in_window": 44
+    },
+    "C-LO": {
+      "measured": 53,
+      "multiple_jump_groups": 1,
+      "no_qualified_jump_in_window": 45,
+      "patch_or_band_disagreement": 1
+    },
+    "G-HI": {
+      "measured": 74,
+      "no_complete_window_outside_tracer": 3,
+      "no_qualified_jump_in_window": 14,
+      "patch_or_band_disagreement": 3
+    },
+    "G-LO": {
+      "measured": 88,
+      "no_qualified_jump_in_window": 12
+    }
+  },
+  "measured_total": 271,
+  "status_agreement_with_published": {
+    "measured | measured": 267,
+    "measured | patch_or_band_disagreement": 4,
+    "multiple_jump_groups | multiple_jump_groups": 1,
+    "no_complete_window_outside_tracer | no_complete_window_outside_tracer": 2,
+    "no_complete_window_outside_tracer | no_qualified_jump_in_window": 1,
+    "no_qualified_jump_in_window | no_qualified_jump_in_window": 115,
+    "patch_or_band_disagreement | patch_or_band_disagreement": 4
+  },
+  "measured_by_both": 267,
+  "max_abs_face_difference_kpc": 0.0,
+  "max_rel_mach_difference": 2.220446049250313e-16,
+  "faces_passing_non_density_cuts": 823,
+  "faces_vetoed_by_density": 32,
+  "vetoed_faces_failing_corrected_floor": 32,
+  "vetoed_faces_failing_raw_floor": 2,
+  "vetoed_faces_at_raw_ceiling": 0,
+  "sides_losing_only_face_to_density": 10,
+  "sides_losing_only_face_by_case": {
+    "C-HI": 5,
+    "G-HI": 5
+  },
+  "hi_lo_same_side_pairs": {
+    "alternatives_single_group/C": {
+      "pairs": 17,
+      "hi_mach_larger": 17,
+      "hi_deficit_larger": 17,
+      "distinct_outputs": 12
+    },
+    "alternatives_single_group/G": {
+      "pairs": 66,
+      "hi_mach_larger": 61,
+      "hi_deficit_larger": 66,
+      "distinct_outputs": 36
+    },
+    "any_unique_match/C": {
+      "pairs": 19,
+      "hi_mach_larger": 19,
+      "hi_deficit_larger": 19,
+      "distinct_outputs": 14
+    },
+    "any_unique_match/G": {
+      "pairs": 66,
+      "hi_mach_larger": 61,
+      "hi_deficit_larger": 66,
+      "distinct_outputs": 36
+    }
+  },
+  "near_band_change_median": {
+    "C-HI": [
+      -0.01259893116969224,
+      56,
+      -0.3004717604618584,
+      12
+    ],
+    "C-LO": [
+      -0.05552623233244858,
+      30,
+      -0.05820564041492299,
+      24
+    ],
+    "G-HI": [
+      -0.49488985316853196,
+      74,
+      -0.38911512945071225,
+      15
+    ],
+    "G-LO": [
+      -0.22801091218428798,
+      88,
+      -0.24847293356818456,
+      47
+    ]
+  },
+  "downstream_offset_median_jp_over_primary": {
+    "C-HI": {
+      "1": [
+        1.0,
+        0,
+        56
+      ],
+      "2": [
+        3.17950387859384,
+        37,
+        56
+      ],
+      "3": [
+        6.384693091526259,
+        48,
+        56
+      ],
+      "4": [
+        7.928946403660182,
+        49,
+        56
+      ],
+      "5": [
+        7.902317053230355,
+        50,
+        56
+      ],
+      "6": [
+        7.285845968970877,
+        54,
+        56
+      ],
+      "8": [
+        5.14621126256819,
+        56,
+        56
+      ]
+    },
+    "C-LO": {
+      "1": [
+        1.0,
+        0,
+        53
+      ],
+      "2": [
+        1.0325736730294595,
+        8,
+        53
+      ],
+      "3": [
+        1.0509743666160405,
+        10,
+        53
+      ],
+      "4": [
+        1.0659372725831968,
+        12,
+        53
+      ],
+      "5": [
+        1.0829396198140082,
+        15,
+        53
+      ],
+      "6": [
+        1.0964193459753002,
+        21,
+        53
+      ],
+      "8": [
+        1.1388121171165957,
+        29,
+        53
+      ]
+    },
+    "G-HI": {
+      "1": [
+        1.0,
+        0,
+        74
+      ],
+      "2": [
+        1.3349716805360983,
+        29,
+        74
+      ],
+      "3": [
+        1.492394391591242,
+        33,
+        74
+      ],
+      "4": [
+        1.6374699919726003,
+        38,
+        74
+      ],
+      "5": [
+        1.7093449527487334,
+        43,
+        74
+      ],
+      "6": [
+        1.838586140327493,
+        44,
+        74
+      ],
+      "8": [
+        2.137188132993918,
+        48,
+        74
+      ]
+    },
+    "G-LO": {
+      "1": [
+        1.0,
+        0,
+        88
+      ],
+      "2": [
+        1.3493095035935052,
+        81,
+        88
+      ],
+      "3": [
+        1.512080747773346,
+        88,
+        88
+      ],
+      "4": [
+        1.5256030141225398,
+        88,
+        88
+      ],
+      "5": [
+        1.485156627738987,
+        88,
+        88
+      ],
+      "6": [
+        1.2761609056185845,
+        88,
+        88
+      ],
+      "8": [
+        0.980942593908083,
+        88,
+        88
+      ]
+    }
+  },
+  "ghi_downstream_offset_median_jp": {
+    "1": 75.48837634937053,
+    "2": 95.19799676426345,
+    "3": 113.63637624215269,
+    "4": 130.83190128742086,
+    "5": 141.8061269640473,
+    "6": 153.88056087688335,
+    "8": 167.97678560260135
+  },
+  "downstream_band_starts_at_tracer_face": {
+    "C-HI": "37 of 56",
+    "C-LO": "8 of 49",
+    "G-HI": "29 of 74",
+    "G-LO": "81 of 88"
+  },
+  "offset_median_jp_over_primary_outside_lobe": {
+    "C-HI": {
+      "1": [
+        1.0,
+        56
+      ],
+      "2": [
+        1.2095929069925775,
+        19
+      ],
+      "3": [
+        1.2312052236702904,
+        8
+      ],
+      "4": [
+        1.2522968613083565,
+        7
+      ],
+      "5": [
+        1.418739965244149,
+        6
+      ],
+      "6": [
+        1.2932998271098262,
+        2
+      ]
+    },
+    "C-LO": {
+      "1": [
+        1.0,
+        53
+      ],
+      "2": [
+        1.0310633180882753,
+        45
+      ],
+      "3": [
+        1.0505486488311655,
+        43
+      ],
+      "4": [
+        1.0659372725831968,
+        41
+      ],
+      "5": [
+        1.0803233918265152,
+        38
+      ],
+      "6": [
+        1.0954305475958699,
+        32
+      ],
+      "8": [
+        1.1461729776112584,
+        24
+      ]
+    },
+    "G-HI": {
+      "1": [
+        1.0,
+        74
+      ],
+      "2": [
+        1.2548883826493018,
+        45
+      ],
+      "3": [
+        1.3441163678688153,
+        41
+      ],
+      "4": [
+        1.3161100853555807,
+        36
+      ],
+      "5": [
+        1.2485661479324397,
+        31
+      ],
+      "6": [
+        1.2138595324406145,
+        30
+      ],
+      "8": [
+        1.1380942194636292,
+        26
+      ]
+    },
+    "G-LO": {
+      "1": [
+        1.0,
+        88
+      ],
+      "2": [
+        1.127772627515494,
+        7
+      ]
+    }
+  },
+  "measured_if_alternatives_must_be_single_group": 267,
+  "hi_deficit_larger_at_every_common_output": {
+    "C": "49 of 50",
+    "G": "47 of 47"
+  },
+  "within_run_spearman": {
+    "C-HI": {
+      "negative_z": -0.2525027808676307,
+      "positive_z": -0.24854700854700856,
+      "one_per_epoch": -0.2967824967824968
+    },
+    "C-LO": {
+      "negative_z": 0.9730434782608696,
+      "positive_z": 0.9428571428571426,
+      "one_per_epoch": 0.9532019704433494
+    },
+    "G-HI": {
+      "negative_z": 0.07142857142857144,
+      "positive_z": -0.1305668016194332,
+      "one_per_epoch": -0.13484320557491292
+    },
+    "G-LO": {
+      "negative_z": -0.5791402396053559,
+      "positive_z": -0.20831571529245949,
+      "one_per_epoch": -0.5451726568005637
+    }
+  },
+  "mach_range_by_case": {
+    "C-HI": [
+      1.7422111219969376,
+      1.1331966495885395,
+      6.2963042394369815
+    ],
+    "C-LO": [
+      1.1297570597381594,
+      1.0583279080517016,
+      1.3473934201836684
+    ],
+    "G-HI": [
+      7.784002619904436,
+      1.6346577702918257,
+      12.349688873791468
+    ],
+    "G-LO": [
+      2.274926372926028,
+      1.1357604214464372,
+      3.07604631187715
+    ]
+  },
+  "tables": {
+    "sides.csv": "c56882f94797e1b9f23ff95b5c06cea0776bf2efcd935a7c239a163c6a96e6b5",
+    "hi_lo_pairs.csv": "a2b11b8d4c838d5152d9f9dfda9422644c6c63d73dd93c38ac42eb06851eb979",
+    "near_band.csv": "652f96085bf178f81da2e4e70e23e78ca628e0975242b995c8a373c6044da6a9",
+    "downstream_offsets.csv": "e10e7b0143a1f92adcd177901b467e895ff1f19e1458e9e4c0a06c1bf5f0f92c"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "density_slope_35_220_kpc": {
+    "C": 0.9788741402038179,
+    "G": 1.176695164957263
+  },
+  "max_hi_lo_age_mismatch_myr": 0.0008672168331358421,
+  "hi_brighter_lossless_45deg": 9,
+  "hi_brighter_all_views_lossless": "27 of 27",
+  "hi_smaller_enthalpy_fraction": 9,
+  "flattening_at_known_age_range": [
+    0.04301875533274768,
+    0.16829916027418113
+  ],
+  "buoyant_steepens_enthalpy_slope_cluster_ages": 5,
+  "all_clocks_flatten_group_ages": 4,
+  "buoyant_exceeds_true_slope": [
+    "C/20"
+  ],
+  "buoyant_union_exceeds_true_slope": [
+    "C/20"
+  ],
+  "max_slope_change_full_vs_lossless": 0.014520751306731028,
+  "environment_offset_lossless_range_dex": [
+    0.3926337772828704,
+    0.49666503125977746
+  ],
+  "environment_delivery_offset_range_dex": [
+    -0.02034153257235624,
+    0.001366957741724301
+  ],
+  "cavagnolo_residual_range_dex": {
+    "eq1_1p4GHz": [
+      -1.8633808786141515,
+      -1.043456918485361
+    ],
+    "eq2_327MHz": [
+      -1.2201823875737108,
+      -0.4053858460646164
+    ]
+  },
+  "largest_difference_from_published": {
+    "praise2_lossless_150MHz": {
+      "m_true": 0.0,
+      "m_h": 0.0,
+      "sound_crossing": 0.0,
+      "buoyant_rise": 0.0,
+      "refill": 0.0
+    },
+    "praise2_full_150MHz": {
+      "m_true": 0.0,
+      "m_h": 0.0,
+      "sound_crossing": 0.0,
+      "buoyant_rise": 0.0,
+      "refill": 0.0
+    },
+    "eq4_relative_150MHz": {
+      "m_true": 2.701392358461785e-05,
+      "m_h": 2.407605432741544e-05
+    },
+    "environment_offsets_lossless": 0.0,
+    "cavagnolo_residual": 2.886579864025407e-15
+  },
+  "tables": {
+    "case_ages.csv": "349feaa445d8fd7c53b78099b2812d08fd977db0a6966d870bc4a8c9f34d84c0",
+    "matched_pairs.csv": "9999cd16d5b61b56bb8f4f390bfcd0bcce5e1c747376d97ff55bd301e8f76df9"
+  }
+}
