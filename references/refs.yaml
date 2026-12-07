@@ -44,4 +44,40 @@ references:
     issue: '2'
     page: '100'
     DOI: 10.1088/0004-637X/730/2/100
+  - id: willott1999JetPower
+    citation-key: willott1999JetPower
+    type: article-journal
+    title: The emission line - radio correlation for radio sources using the 7C Redshift Survey
+    author:
+      - family: Willott
+        given: Chris J.
+      - family: Rawlings
+        given: Steve
+      - family: Blundell
+        given: Katherine M.
+      - family: Lacy
+        given: Mark
+    issued:
+      - year: 1999
+    container-title: Monthly Notices of the Royal Astronomical Society
+    volume: '309'
+    page: 1017-1033
+    DOI: 10.1046/j.1365-8711.1999.02907.x
+
+  - id: godfreyShabala2013LobeEnergy
+    citation-key: godfreyShabala2013LobeEnergy
+    type: article-journal
+    title: AGN Jet Kinetic Power and the Energy Budget of Radio Galaxy Lobes
+    author:
+      - family: Godfrey
+        given: L. E. H.
+      - family: Shabala
+        given: S. S.
+    issued:
+      - year: 2013
+    container-title: The Astrophysical Journal
+    volume: '767'
+    issue: '1'
+    page: '12'
+    DOI: 10.1088/0004-637X/767/1/12
 ...

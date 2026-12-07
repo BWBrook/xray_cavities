@@ -38,6 +38,12 @@ moves from 0.918 (mean delivery) to 0.797 (enthalpy / true age) to 0.901
 [Staged figure and tables](../science/cavity_power_radio_bias_2026-12-07.md) ·
 [Luminosity definitions and inputs](../science/radio_luminosity_reference_2026-12-07.md).
 
+Stas additionally requires discussion of particle content and Willott's
+possibly power-dependent f-factor. A literature-cited paragraph is now in
+the manuscript discussion. Keep this separate from the fixed-microphysics
+simulation baseline: these runs do not measure f(Q), and tracer fraction is
+not an estimate of the energy in radiating versus non-radiating particles.
+
 ## Supervisor direction: pressure-jump Mach, 7 December
 
 Barry's agent: replot the Mach/enthalpy-underestimate comparison using one

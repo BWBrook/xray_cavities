@@ -169,6 +169,28 @@ its area outside the lobe despite an empty time-zero control.
 
 Even when the native pressure and volume are known, their product omits the kinetic and gravitational energy changes and energy stored outside the lobe. The observational comparison poses a separate problem. The C-HI outlines that reproduced the lobe volume missed most of its projected area. The held-out test confirms that these two image-only rules systematically omit lobe area. Their inferred volumes therefore provide an uncertain basis for comparing X-ray enthalpies or clocks across atmospheres. <!-- claims: NAT-02 NAT-07 DET-01 DET-02 DET-05 -->
 
+For the radio-power comparison, a uniform change from $2.5pV$ to $4pV$
+multiplies the inferred powers by 1.6, shifting their logarithmic
+normalisation by 0.204 dex without changing the slope. Age errors need not
+have this form: if $t_{\rm true}/t_{\rm est}$ varies systematically with
+jet power or radio luminosity, the inferred slope changes as well as the
+scatter. The enthalpy fraction, assumed clock and plasma composition must
+therefore be distinguished when interpreting a cavity-power relation.
+
+Radio-power calibrations introduce a further composition uncertainty. In the
+Willott formulation, $Q_{\rm jet}\propto f_{\rm W}^{3/2}L_{151}^{6/7}$;
+$f_{\rm W}$ combines particle content with filling-factor, low-energy-cutoff
+and minimum-energy assumptions [@willott1999JetPower]. If particle content
+or entrainment varies systematically with jet power, treating $f_{\rm W}$
+as constant can bias the slope as well as the normalisation and scatter.
+Differences in the inferred non-radiating content of radio lobes motivate
+considering this possibility, but do not establish a unique
+$f_{\rm W}(Q_{\rm jet})$ [@godfreyShabala2013LobeEnergy]. Our single-fluid
+simulations do not determine that function. Their fixed emission assumptions
+provide a controlled baseline for enthalpy and dynamical-age biases;
+power-dependent composition is an additional uncertainty when applying the
+comparison to observed populations, not a correction calibrated by these runs.
+
 ## Conclusions
 
 <!-- Summarise only conclusions supported across the accepted comparison surface. -->

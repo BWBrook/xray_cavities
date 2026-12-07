@@ -139,3 +139,36 @@ discussion subsection, with the luminosity prescription and input gaps stated.
 Only the native-energy precursor above is newly calculated here; radio tracks
 remain to be calculated. This is repository delivery, not a private-board
 post, recipient acknowledgement or PBS-submission claim.
+
+## Particle-content clarification, 7 December
+
+Stas stresses that particle content, represented in part by the Willott
+f-factor, is likely jet-power dependent and must be discussed in the paper.
+Do not treat it as a universal constant or solely as random normalisation
+scatter. Retain the already noted slope effects of age errors and the
+normalisation-only effect of a uniform 4pV/2.5pV switch.
+
+The Willott ansatz has Q proportional to f_W^(3/2) L_151^(6/7). If f_W varies
+systematically along the power-luminosity relation, it changes the effective
+slope. Composition and entrainment may depend on power, atmosphere and age;
+the sign and magnitude are not measured by this four-run comparison. Also
+f_W aggregates more than particle content, including filling and minimum-
+energy assumptions. Do not identify it with the tracer, with H/E_inj, or
+directly with the non-radiating/radiating particle energy ratio. Avoid double
+counting mechanical effects already subsumed in a fitted aggregate f_W.
+
+Keep the fixed-microphysics comparison as the controlled test of dynamical
+bias. Discuss composition-driven radiative efficiency separately, with any
+illustrative f(Q) sensitivity labelled as an assumption rather than a result.
+Do not fit separate arbitrary composition corrections that force agreement
+with the observations. Our single-fluid runs cannot establish a unique
+physical particle-content dependence on Q or turn the tracer into one.
+
+A short passage and verified references have been added directly to the
+manuscript discussion, including the distinct effects of a uniform enthalpy
+conversion and systematic age errors. The scope outline carries this requirement.
+The [Willott discussion](https://arxiv.org/pdf/astro-ph/9905388) and
+[Godfrey & Shabala (2013)](https://arxiv.org/abs/1301.3499) provide context;
+the latter discusses how composition, environment and shocks can have
+competing effects rather than proving a monotonic f(Q). No composition
+measurement, revised radio tracks or new simulation is claimed here.

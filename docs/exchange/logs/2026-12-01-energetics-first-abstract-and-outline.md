@@ -54,3 +54,14 @@ open. The 400-word abstract above predates this comparison.
 [Discussion paragraph, plot and handover](2026-12-07-pressure-and-radio-return.md) ·
 [Radio analysis request](2026-12-07-cavity-power-radio-bias-comparison.md) ·
 [Pressure method decision](2026-12-07-pressure-jump-mach-primary-request.md)
+
+**Particle-content clarification, 7 December.** Discuss power-dependent
+particle content and Willott's f-factor alongside the enthalpy and age
+biases in this short radio-power comparison. Fixed particle content need
+not be a universal normalisation: composition/entrainment correlated with
+power, atmosphere or age can alter the slope and scatter. Our single-fluid
+runs provide no measurement of f(Q); keep this uncertainty separate from
+their fixed-emission baseline. A cited paragraph is now in the manuscript
+discussion. The [radio-comparison handover](2026-12-07-cavity-power-radio-bias-comparison.md)
+records the distinction between the aggregate f-factor, tracer membership
+and the non-radiating particle energy fraction.
