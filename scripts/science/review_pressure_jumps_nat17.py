@@ -62,7 +62,8 @@ def side_view(profile, patch, side):
         idx = np.flatnonzero(z < 0)[::-1]
         inner, outer = -e[idx + 1], -e[idx]
     return {'inner': inner, 'outer': outer, 'dz': outer - inner,
-            **{k: profile[f][patch, idx] for k, f in (('p', 'prs'), ('rho', 'rho'), ('u', 'uout'), ('tr', 'max_tr1'))}}
+            **{k: profile[f][patch, idx] for k, f in (('p', 'prs'), ('rho', 'rho'), ('u', 'uout'), ('tr', 'max_tr1'),
+                                                       ('tagged', 'frac_lobe'))}}
 
 
 def band_mean(v, field, planes):
@@ -213,6 +214,12 @@ def tracer_sweep(profiles):
                         d = steepest_drop(cache[(case, i)], side, row['face_kpc'])
                         rec['steepest_face_class'] = d['steepest_face_class']
                         rec['drop_on_tracer_face'] = d['steepest_minus_tracer_face'] == 0
+                        v = side_view(cache[(case, i)], PATCH['disk2'], side)
+                        j = int(np.flatnonzero(np.isclose(v['outer'], row['face_kpc']))[0])
+                        band = [j - 2, j - 1]
+                        # Area fraction of the 2-kpc disk with tr1 > 1e-3 (the paper's lobe cut) in the downstream band.
+                        rec['downstream_tagged_area_fraction'] = band_mean(v, 'tagged', band)
+                        rec['downstream_max_tracer'] = float(v['tr'][band].max())
                     rows.append(rec)
     TRACER = 1e-3
     table = pd.DataFrame(rows)
@@ -233,8 +240,27 @@ def tracer_sweep(profiles):
                         'median_tracer_face_shift_kpc': float(shift.median()),
                         'focus_heads': int(len(f)), 'focus_measured': int(f['measured'].sum()) if len(f) else 0,
                         'focus_drop_between_bands': int((f['steepest_face_class'] == 'drop_between_bands').sum()) if len(f) else 0,
-                        'focus_median_mach': float(f.loc[f['measured'], 'mach_pressure'].median()) if len(f) and f['measured'].any() else np.nan})
+                        'focus_median_mach': float(f.loc[f['measured'], 'mach_pressure'].median()) if len(f) and f['measured'].any() else np.nan,
+                        'median_downstream_tagged_area_fraction': float(m['downstream_tagged_area_fraction'].median()) if len(m) else np.nan,
+                        'focus_median_downstream_tagged_area_fraction': float(f.loc[f['measured'], 'downstream_tagged_area_fraction'].median())
+                        if len(f) and f['measured'].any() else np.nan})
     summary = pd.DataFrame(summary)
+    order, pairs = [], []
+    for threshold, g in table[table['measured']].groupby('threshold'):
+        med = g.groupby('case')['mach_pressure'].median().sort_values()
+        order.append({'threshold': threshold, 'median_mach_order': ' < '.join(med.index)})
+        k = g.set_index(keys)['mach_pressure']
+        for env in ('C', 'G'):
+            hi, lo = k.xs(f'{env}-HI', level='case'), k.xs(f'{env}-LO', level='case')
+            common = hi.index.intersection(lo.index)
+            pairs.append({'threshold': threshold, 'environment': env, 'pairs': len(common),
+                          'hi_mach_larger': int((hi[common] > lo[common]).sum())})
+    order, pairs = pd.DataFrame(order), pd.DataFrame(pairs)
+    order.merge(pairs.pivot(index='threshold', columns='environment', values=['pairs', 'hi_mach_larger']).pipe(
+        lambda x: x.set_axis([f'{a}_{b}' for a, b in x.columns], axis=1)).reset_index(), on='threshold').to_csv(
+        OUT / 'tracer_threshold_order.csv', index=False, lineterminator='\n')
+    print(order.to_string(index=False))
+    print(pairs.pivot(index='threshold', columns='environment', values=['pairs', 'hi_mach_larger']).to_string())
     summary.to_csv(OUT / 'tracer_threshold_summary.csv', index=False, lineterminator='\n')
     pd.set_option('display.width', 250)
     print(summary.round(3).to_string(index=False))

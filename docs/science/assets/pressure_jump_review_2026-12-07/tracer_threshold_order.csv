@@ -1,0 +1,12 @@
+threshold,median_mach_order,pairs_C,pairs_G,hi_mach_larger_C,hi_mach_larger_G
+1e-06,C-LO < G-LO < C-HI < G-HI,1,0,1,0
+3.16e-06,C-LO < G-LO < C-HI < G-HI,2,1,2,1
+1e-05,C-LO < G-LO < C-HI < G-HI,3,12,3,12
+3.16e-05,C-LO < G-LO < C-HI < G-HI,5,23,3,23
+0.0001,C-LO < G-LO < C-HI < G-HI,8,40,6,39
+0.000316,C-LO < G-LO < C-HI < G-HI,11,58,10,54
+0.001,C-LO < C-HI < G-LO < G-HI,17,66,17,61
+0.00316,C-LO < C-HI < G-LO < G-HI,24,75,24,68
+0.01,C-LO < C-HI < G-LO < G-HI,30,80,30,78
+0.0316,C-LO < G-LO < C-HI < G-HI,39,85,39,85
+0.1,C-LO < G-LO < C-HI < G-HI,51,83,51,83
