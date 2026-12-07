@@ -6,6 +6,10 @@ Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
 
+## Patrick's ellipse peak-selection response, 8 December
+
+Patrick confirmed the registered relative-improvement criteria for adoption; the absolute median volume-bias limit is a target, not a gate. Before sealing the method, compare the outermost-peak rule with two inner-peak variants on G-HI/20 and check exterior contamination and true tracer-volume coverage separately. [Approved handover](logs/2026-12-08-q032-ellipse-peak-selection.md).
+
 ## Patrick's paper-scope response, 7 December
 
 The two-cut X-ray ellipses are developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick’s confirmation of the adoption rule is pending before the method is sealed for the 36 comparison images and 12 controls. The registered report now includes signed bias, scatter, and the 48 sides inside the aperture. [Development figure, results and question for Patrick](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
