@@ -43,10 +43,14 @@ offsets at matched power/age and changes along each age track. Distinguish
 clock-induced slope changes from scatter; keep spectral-age inference out.
 This remains a compact interpretation of the energetics, not a replacement
 for the energetics-first structure or a universal four-simulation calibration.
-The [analysis request](2026-12-07-cavity-power-radio-bias-comparison.md) records
-the factorisation, literature conventions and a native-energy precursor;
-the radio tracks are not yet calculated. Use the new
-[pressure-jump-primary method](2026-12-07-pressure-jump-mach-primary-request.md)
-for the shock association, with the older three-way qualification preserved
-as a diagnostic rather than the new primary gate. The 400-word abstract above
-has not been rewritten by this addendum.
+The resulting section 6 discussion paragraph, staged plot and matched table
+are ready for scope review. Enthalpy reduces the high/low power contrast at
+all nine matched ages and environments, but the clock can reverse the slope
+bias. Six pairs also have measurable pressure jumps on matching hemispheres.
+The signed energy deficits and the pressure data constrain the comparison;
+the fraction of the deficit due to shocks is still unmeasured. Patrick’s
+assessment of the density-based head selection and averaging bands remains
+open. The 400-word abstract above predates this comparison.
+[Discussion paragraph, plot and handover](2026-12-07-pressure-and-radio-return.md) ·
+[Radio analysis request](2026-12-07-cavity-power-radio-bias-comparison.md) ·
+[Pressure method decision](2026-12-07-pressure-jump-mach-primary-request.md)

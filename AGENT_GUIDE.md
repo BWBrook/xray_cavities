@@ -28,6 +28,18 @@ Barry holds the revised abstract and outline for scope agreement with Stas
 and Patrick.
 [Revised abstract and outline](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
 
+Stas’s 7 December follow-up uses radio luminosity to test how an error in
+cavity power changes its relation to radio output. Compare the same
+high/low pair on the same luminosity axis before and after substituting
+enthalpy and each side’s dynamical age. The lossless analytic prediction
+has a common relative normalisation. The PRAiSE2 spectra supply absolute
+luminosities. For the accompanying Mach comparison, use the current
+downstream/upstream pressure ratio on spatially qualified heads, including
+those without a timing estimate. The inherited front locator still uses
+density. The two reports and the profile examples are ready for review.
+[Measurements, limits and reproduction links](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md)
+<!-- claims: NAT-17 RAD-02 -->
+
 Supervisor decision, 25 November 2026: radio spectral-age inference is
 outside this analysis and paper. Use all three standard cavity-age
 prescriptions, sound crossing, buoyant rise and refill, to convert enthalpy

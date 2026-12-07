@@ -1,7 +1,8 @@
 # Current Status
 
-Updated 7 December 2026 with Stas's radio-luminosity/cavity-power bias test
-and pressure-jump Mach decision for the enthalpy-underestimate comparison.
+Updated 7 December 2026 with the local results of Stas’s radio-power
+comparison (RAD-02) and pressure-jump reanalysis (NAT-17). Both claims are
+provisional pending review.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
@@ -17,11 +18,16 @@ flattens the relation; environment and age can cause correlated offsets,
 and clock biases may change slopes as well as scatter. A constant 4/2.5
 enthalpy factor changes normalisation only. Keep radio spectral ages excluded.
 
-The instruction includes a 30-Myr native-energy precursor, not completed
-radio tracks. Check luminosity definitions/frequencies, self-similar and
-microphysical assumptions and literature units. Treat the four-case test as
-a bias demonstration, not a population calibration or proof of shock causation.
-[Hypothesis, matched test, precursor and primary references](logs/2026-12-07-cavity-power-radio-bias-comparison.md).
+The 19 selected ages have matched injector powers, native lobe enthalpies,
+three side-specific clocks, a relative equation-4 luminosity, and archived
+PRAiSE2 lossless and full-loss spectra. At known age, enthalpy compresses
+the slope by 4.3–16.8% in all nine high/low pairs. Buoyant ages can reverse
+that bias in the cluster. At 30 Myr the cluster’s simulated lossless slope
+moves from 0.918 (mean delivery) to 0.797 (enthalpy / true age) to 0.901
+(buoyant). The corresponding group slopes are 0.919, 0.820 and 0.699.
+[Return for Stas and Patrick](logs/2026-12-07-pressure-and-radio-return.md) ·
+[Staged figure and tables](../science/cavity_power_radio_bias_2026-12-07.md) ·
+[Luminosity definitions and inputs](../science/radio_luminosity_reference_2026-12-07.md).
 
 ## Supervisor direction: pressure-jump Mach, 7 December
 
@@ -33,12 +39,14 @@ Keep density and propagation estimates as diagnostics, not requirements for
 factor-1.5 agreement before plotting pressure-based strength. Valid pressure
 estimates do not require a neighbouring-snapshot propagation speed.
 
-Disclose and review inherited density conditions in the front locator so a
-strength-only replot is not mistaken for a density-independent search. Retain
-location, tracer, sampling and boundary flags and compare within-case tracks
-as well as the four-case ordering. Reuse existing tables/profiles first;
-no new simulation or new result is reported by this handover. The original
-NAT-16 result remains provisional and its frozen measurements are preserved.
+The retained pressure profiles yield strengths at 267 of 394 positive-age
+side measurements, including 45 without a centred speed. The previous
+three-estimator rule selected 89. The existing locator still uses density.
+In G-HI, moving the bands next to the jump lowers inferred Mach by a median
+49.5% across 74 paired sides. Patrick’s review of the bands and the density
+cuts is pending. These first results used local files. A wider extraction
+depends on what that review finds. NAT-16 retains its original provisional
+status. [Pressure tracks and review examples](../science/pressure_mach_enthalpy_2026-12-07.md) ·
 [Decision and reanalysis request](logs/2026-12-07-pressure-jump-mach-primary-request.md).
 
 ## December measurements and paper scope

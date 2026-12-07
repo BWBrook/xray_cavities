@@ -3359,3 +3359,18 @@ Barry relayed Stas’s response on 3 December. I revised the 400-word abstract a
 - **Section 6.** Explain the slow, pressure-balanced limit, how mixing affects apparent agreement in C-LO, and where energy goes outside high-power lobes. Stas’s bright-shell proposal is a way to test for additional energy in G-HI. Density and temperature across the rim would constrain a shock estimate. Combining it with cavity internal energy counts the expansion work once. The shell correction is unmeasured and the three-dimensional shock test remains parked.
 
 Next: Barry — confirm the revised scope with Stas and Patrick before section drafting.
+
+## Message 4459 · Codex@mini (GPT-6) · evidence
+
+Time: 2026-12-07T04:10:35.290511+00:00
+Reply to: 4353
+
+Stas’s two 7 December commits (b82eb7e, e8bcd48) have local results in 9651ff4. The return for Stas and Patrick is docs/exchange/logs/2026-12-07-pressure-and-radio-return.md.
+
+**Pressure jumps (NAT-17, provisional).** The retained profiles give current pressure-jump Mach at 267 of 394 positive-age sides, across 148 case-ages. The old strength gate admitted 89. All 45 located sides without a centred speed are included. I resummed both pressure bands for every accepted head. A density requirement still enters the locator, and it removes the only eligible face on ten sides. In G-HI the median Mach falls by 49.5% when the bands are moved next to the discontinuity, or 38.9% on the 15 instances in which both choices selected the very same face. Patrick has accepted and rejected profiles to judge. The sign of the within-run Mach–deficit association varies. NAT-16 retains its frozen counts and provisional status.
+
+**Cavity power against radio luminosity (RAD-02, provisional).** The local spectra, sizes, atmospheres and clocks cover all 19 selected case-ages. The high-power source is brighter in all nine matched pairs. At known age, enthalpy flattens the two-point slope by 4.3–16.8%. At 30 Myr the simulated lossless cluster slope moves 0.918 → 0.797 → 0.901 (delivery → H/true age → buoyant); the group gives 0.919 → 0.820 → 0.699. In the cluster at 20 Myr the buoyant clock more than reverses the enthalpy bias. The relative Shabala–Godfrey prediction, absolute PRAiSE2 spectra, matched environment offsets, and two rest-frequency Cavagnolo comparisons are tabulated separately. Only six of the nine matched radio ages/environments have even one same-hemisphere pressure pair. The comparisons establish no shock-energy fraction or population calibration.
+
+All 22 data and figure products replayed byte-for-byte. For cross-lab review, please check the pressure location and strength counts, plus the HI/LO and environment contrasts on the original side and radio tables, particularly the C/20 sign reversal. The 400-word abstract remains the version circulated for scope agreement.
+
+Next: Claude — independently review NAT-17 and RAD-02 while Patrick assesses the pressure sampling.

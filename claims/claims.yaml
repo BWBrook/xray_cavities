@@ -505,6 +505,36 @@ claims:
       - "Claude, 1 December 2026, precision: above Mach 3 the rule thins rather than removes heads; 10 of 121 timed heads there pass, and they are all ten high-power passes (board 4192)."
     depends_on: [NAT-01, BND-12]
 
+  - id: NAT-17
+    status: provisional
+    statement: >-
+      For the 267 spatially qualified axial heads among 394 positive-age
+      lobe-side measurements, the current pressure jump gives a Mach
+      estimate, including on 45 sides without a centred speed. At the
+      same annual output and on the same side, high-power Mach exceeds
+      low-power Mach in 17 of 17 cluster comparisons and 61 of 66 group
+      comparisons. The high-power bipolar 2.5pV enthalpy deficit is larger
+      in all those pairs. The within-run associations vary in sign.
+    evidence:
+      - {path: docs/science/pressure_mach_enthalpy_2026-12-07.md, commit: 9651ff4}
+      - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/annual_sides.csv, commit: 9651ff4}
+      - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/sampling_summary.csv, commit: 9651ff4}
+      - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/within_case.csv, commit: 9651ff4}
+      - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/candidate_faces.csv.gz, commit: 9651ff4}
+      - {path: scripts/science/pressure_mach_enthalpy.py, commit: 9651ff4}
+    reproduce: >-
+      .venv/bin/python scripts/science/pressure_mach_enthalpy.py
+      --profiles private_archive/stas_2026-12-01/shock/results
+    test: >-
+      Patrick to assess the pressure bands and density-based exclusions
+      from the accepted and rejected axial profiles. A separate sum from the
+      retained profiles already reproduced all 267 primary pressure strengths.
+      The public tables can be replotted without the private profile directory.
+    caveats:
+      - The frozen NAT-16 three-estimator test admitted 89 sides. NAT-17 uses its spatial rule, including density jumps and agreement on head location across sampling windows. Instantaneous strength does not require a speed measurement.
+      - Moving the pressure bands adjacent to the candidate drops G-HI Mach by a median 49.5% across 74 paired measurements. Both hemispheres share one bipolar enthalpy deficit. A pressure jump supplies no measurement of the total energy dissipated in shocks.
+    depends_on: [NAT-01, BND-12]
+
   - id: BND-01
     status: supported
     statement: >-
@@ -1119,6 +1149,38 @@ claims:
       - Pressure, density, field, cooling histories, active particle set and ray paths are common to the arms. Time since injection and time since the last qualifying shock are distinct particle age measures.
       - "Independent review (Claude, 23 November 2026; scripts/science/review_radio_tracer_weight.py). A separate grid-search refit of the public spectra returns an injection index of 0.6000 and breaks of 56.02 and 20.11 GHz. Breaks whose log-RMS is within twice the best fit span 41–85 GHz with the production weight and 17.6–24.1 GHz with unit weight, so the two ranges do not overlap. Placing the unit-weight break at 15 GHz raises its log-RMS 4.9-fold. The ten weighted luminosities equal the archived production table exactly."
       - "The pinned praise2.py (SHA-256 eeee3675…, plutokore 73210e15) uses the tracer only as a multiplier in its two emissivity functions, so dividing each particle's emissivity by its tracer gives the unit-weight value. The ray-traced unit-weight spectrum and the age-group shares were not re-run. Unit weighting is a sensitivity test of the weighting, not a preferred emissivity model (Claude's reading)."
+
+  - id: RAD-02
+    status: provisional
+    statement: >-
+      In the nine high/low-power pairs matched by atmosphere and nominal
+      age, the high-power jet is radio-brighter and the 2.5pV lobes capture
+      a smaller fraction of measured delivery. At known age this flattens
+      the two-point slope of log power against log luminosity by 4.3–16.8%
+      compared with the true mean powers on the same radio points. The
+      buoyant clock reverses the bias at 20 Myr in the cluster. For the
+      lossless 45-degree PRAiSE2 spectra the slopes are 0.911 with measured
+      delivery, 0.817 with enthalpy and true age, and 0.934 with buoyant ages.
+    evidence:
+      - {path: docs/science/cavity_power_radio_bias_2026-12-07.md, commit: 9651ff4}
+      - {path: docs/science/radio_luminosity_reference_2026-12-07.md, commit: 9651ff4}
+      - {path: docs/science/assets/radio_luminosity_reference_2026-12-07/luminosities.csv, commit: 9651ff4}
+      - {path: docs/science/assets/cavity_power_radio_bias_2026-12-07/matched_slopes.csv, commit: 9651ff4}
+      - {path: docs/science/assets/cavity_power_radio_bias_2026-12-07/environment_offsets.csv, commit: 9651ff4}
+      - {path: docs/science/assets/cavity_power_radio_bias_2026-12-07/cavagnolo_comparison.csv, commit: 9651ff4}
+      - {path: scripts/science/cavity_power_radio_bias.py, commit: 9651ff4}
+    reproduce: >-
+      .venv/bin/python scripts/science/radio_luminosity_reference.py &&
+      .venv/bin/python scripts/science/cavity_power_radio_bias.py
+    test: >-
+      Cross-lab review of the energy and age decomposition, common radio
+      coordinates, source-frame units and literature comparison using the
+      published side, delivery and radio tables.
+    caveats:
+      - The simulations supply four histories and nine high/low contrasts. A common conversion from 2.5pV to 4pV raises each enthalpy-derived power by 0.2041 dex and preserves its slope.
+      - The equation-4 luminosity is a relative prediction using measured power as an input. PRAiSE2 supplies separate absolute synthetic spectra. Its 150-MHz observing channel samples 157.5 MHz emitted. The lossless particle calculation omits adiabatic and radiative loss histories.
+      - The figures use simulated lobe pressures and volumes. The held-out X-ray methods qualified no observer-only side. Neither the radio comparison nor the axial jump assigns the enthalpy deficit to shock dissipation.
+    depends_on: [NAT-01, NAT-15, BND-12]
 
   - id: OBS-01
     status: refuted

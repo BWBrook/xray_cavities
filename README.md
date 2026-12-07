@@ -12,6 +12,12 @@ comparison isolates how cavity volume errors affect inferred enthalpy. The
 discussion asks when enthalpy traces jet input and whether measuring a bright
 shocked shell could improve the estimate for a high-power jet in a group.
 [Revised abstract and proposed sections](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
+
+The 7 December comparison measures how cavity enthalpy and the choice of
+age change the inferred jet-power–radio-luminosity slope. It also follows
+the axial pressure jump against the energy shortfall through each run.
+[Results and figures for review](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md)
+
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate
 the measured net injector gas power through the age of each measurement.
