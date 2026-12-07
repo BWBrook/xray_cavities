@@ -31,6 +31,16 @@ The following numerical choices give Patrick’s “clearly improves” a testab
 
 Eight additional sides is a preselected improvement of at least ten percentage points over the balanced cohort. Show losses alongside gains in the run-specific rows. Separately report how many sides meet the existing DET-05 standard of at least 75% coverage, at least 95% purity and no aperture contact. That standard still governs eligibility for an X-ray geometry power estimate. If only the tracer-tip version improves, report a simulation diagnostic. If neither version improves, the existing detectors remain the paper’s benchmarks. The decision applies to these side-on, noiseless images. [Published DET-05 results](heldout_xray_results_2026-11-24.md)
 
+### Reporting amendment after Claude’s review, 7 December
+
+Recorded before developing the two-cut method. The adoption conditions above measure improvement over the existing outlines. Patrick’s confirmation of their numerical margins is pending. Development uses G-HI/20. Sealing the method for the comparison waits for his decision. [Registration review and baseline arithmetic](assets/ellipse_registration_review_2026-12-07/summary.json)
+
+For each method, report the number of detections, the signed median of `log10(V_est/V_native)` among detections, its 16th and 84th percentiles and their difference in dex (linear interpolation). Positive values mean that volume and common-pressure enthalpy are overestimated. Report the median linear ratio over all sides, counting nondetections as zero. Pair completeness, intersection over union and bounded volume error on all sides. An estimator centred at 1.5 times native volume can improve on both baselines while retaining a systematic bias. Report its offset even if it clears the adoption rule.
+
+Repeat the comparisons on the **48 sides whose full reference footprint lies inside the 120-kpc aperture** at `tr1 > 0.001`. Freeze membership from the published DET-05 truth fraction of exactly one, regardless of candidate mask. Show the 24 partly outside separately. For the 48-side diagnostic use the same ten-percentage-point margin (five additional sides) and the same 24 null controls. The 72-side result retains its eight-side margin. For each case, age and hemisphere group the three azimuths and report the paired pattern across them. A side seen three ways comes from one simulated lobe.
+
+On the registered sample radial is within a factor of two on 26/72 and seed/grow on 19/72. Both attain 6/48 on fully enclosed sides. Thus the full-sample count begins at 34/72 to improve on both. Earlier results also include radial overestimates. How the methods bracket a lobe must be evaluated on matched sides.
+
 ## Native tracer sweep
 
 Use all **19** selected outputs. The cluster runs and G-LO supply 10, 20, 30, 40 and 50 Myr, and G-HI supplies 10, 20, 30 and 40 Myr. This includes the development snapshot and the late C-LO sensitivity. The archived Q-029 tables already contain side-specific volumes and enthalpies at three cuts. Raising the cut from 0.001 to 0.01 gives the following decreases across the sampled sides and ages.
