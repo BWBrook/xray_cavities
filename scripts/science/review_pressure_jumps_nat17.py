@@ -43,6 +43,8 @@ LAST = {'C-HI': 50, 'C-LO': 50, 'G-HI': 47, 'G-LO': 50}
 SIDES = ('negative_z', 'positive_z')
 PATCH = {'disk1': 1, 'disk2': 2, 'disk4': 3}
 BANDS = {'near': ((-1, 0), (1, 2)), 'primary': ((-2, -1), (2, 3)), 'wide': ((-3, -2, -1), (2, 3, 4))}
+TRACER = 1e-3
+SWEEP = tuple(float(f'{10 ** (e / 2):.3g}') for e in range(-12, -1))
 VARIANTS = {'primary': ('disk2', 'primary'), 'disk1': ('disk1', 'primary'), 'disk4': ('disk4', 'primary'),
             'near': ('disk2', 'near'), 'wide': ('disk2', 'wide')}
 
@@ -71,7 +73,7 @@ def scan(v, b, bands):
     """All faces in the stand-off window with their band means and cut outcomes."""
     down, up = bands
     n = len(v['p'])
-    tracer = np.flatnonzero(v['tr'] > 1e-3)
+    tracer = np.flatnonzero(v['tr'] > TRACER)
     if not len(tracer):
         return None, 'no_tracer'
     k = int(tracer.max())
@@ -158,7 +160,7 @@ def downstream_offsets(profile, side, face_kpc, offsets=(1, 2, 3, 4, 5, 6, 8)):
     j = int(np.flatnonzero(np.isclose(v['outer'], face_kpc))[0])
     up = [j + 2, j + 3]
     pu = band_mean(v, 'p', up)
-    k = int(np.flatnonzero(v['tr'] > 1e-3).max())
+    k = int(np.flatnonzero(v['tr'] > TRACER).max())
     res = {}
     for off in offsets:
         d = [j - off - 1, j - off]
@@ -169,7 +171,7 @@ def downstream_offsets(profile, side, face_kpc, offsets=(1, 2, 3, 4, 5, 6, 8)):
 def tracer_face_drop(profile, side, patch):
     """Largest adjacent plane pressure ratio within three planes of a patch's own tracer face."""
     v = side_view(profile, PATCH[patch], side)
-    k = int(np.flatnonzero(v['tr'] > 1e-3).max())
+    k = int(np.flatnonzero(v['tr'] > TRACER).max())
     faces = np.arange(k - 3, k + 4)
     ratio = v['p'][faces] / v['p'][faces + 1]
     return int(faces[np.argmax(ratio)] - k), float(ratio.max()), float(ratio[3])
@@ -179,7 +181,7 @@ def steepest_drop(profile, side, face_kpc, before=3, after=3):
     """Where the largest adjacent plane pressure ratio lies, searching from inside the tracer face."""
     v = side_view(profile, PATCH['disk2'], side)
     j = int(np.flatnonzero(np.isclose(v['outer'], face_kpc))[0])
-    k = int(np.flatnonzero(v['tr'] > 1e-3).max())
+    k = int(np.flatnonzero(v['tr'] > TRACER).max())
     faces = np.arange(k - before, min(j + after, len(v['p']) - 2) + 1)
     ratio = v['p'][faces] / v['p'][faces + 1]
     f = int(faces[np.argmax(ratio)])
@@ -191,10 +193,63 @@ def steepest_drop(profile, side, face_kpc, before=3, after=3):
             'selected_face_ratio': float(v['p'][j] / v['p'][j + 1]), 'pinned': j - 2 == k + 1}
 
 
+def tracer_sweep(profiles):
+    """Rerun the locator with the lobe edge at each half-decade tracer threshold from 1e-6 to 0.1."""
+    global TRACER
+    load = lambda case, i: dict(np.load(profiles / f'{case}_{i:04d}.npz'))
+    cache = {(c, i): load(c, i) for c, last in LAST.items() for i in range(0, last + 1)}
+    rows = []
+    for threshold in SWEEP:
+        TRACER = threshold
+        for case, last in LAST.items():
+            for i in range(1, last + 1):
+                for side in SIDES:
+                    row, _ = locate(cache[(case, i)], cache[(case, 0)], side)
+                    measured = row['status'] == 'measured' and row.get('alternatives_single_group', False)
+                    rec = {'threshold': threshold, 'case': case, 'index': i, 'side': side, 'measured': measured,
+                           'tracer_face_kpc': row['local_tracer_tip_kpc'], 'face_kpc': row['face_kpc'] if measured else np.nan,
+                           'mach_pressure': row['mach_pressure'] if measured else np.nan, 'steepest_face_class': ''}
+                    if measured:
+                        d = steepest_drop(cache[(case, i)], side, row['face_kpc'])
+                        rec['steepest_face_class'] = d['steepest_face_class']
+                        rec['drop_on_tracer_face'] = d['steepest_minus_tracer_face'] == 0
+                    rows.append(rec)
+    TRACER = 1e-3
+    table = pd.DataFrame(rows)
+    table.to_csv(OUT / 'tracer_threshold_sweep.csv', index=False, lineterminator='\n')
+    keys = ['case', 'index', 'side']
+    ref = table[table['threshold'] == 1e-3].set_index(keys)
+    focus = ref[(ref['steepest_face_class'] == 'band_in_front_of_drop') & ref['drop_on_tracer_face'].eq(True)].index
+    summary = []
+    for (threshold, case), g in table.groupby(['threshold', 'case']):
+        m = g[g['measured']]
+        shift = g.set_index(keys)['tracer_face_kpc'] - ref.loc[g.set_index(keys).index, 'tracer_face_kpc']
+        f = g.set_index(keys).reindex([k for k in focus if k[0] == case])
+        summary.append({'threshold': threshold, 'case': case, 'measured': int(len(m)),
+                        'drop_between_bands': int((m['steepest_face_class'] == 'drop_between_bands').sum()),
+                        'band_straddles_drop': int((m['steepest_face_class'] == 'downstream_band_straddles_drop').sum()),
+                        'band_ahead_of_drop': int((m['steepest_face_class'] == 'band_in_front_of_drop').sum()),
+                        'median_mach': float(m['mach_pressure'].median()) if len(m) else np.nan,
+                        'median_tracer_face_shift_kpc': float(shift.median()),
+                        'focus_heads': int(len(f)), 'focus_measured': int(f['measured'].sum()) if len(f) else 0,
+                        'focus_drop_between_bands': int((f['steepest_face_class'] == 'drop_between_bands').sum()) if len(f) else 0,
+                        'focus_median_mach': float(f.loc[f['measured'], 'mach_pressure'].median()) if len(f) and f['measured'].any() else np.nan})
+    summary = pd.DataFrame(summary)
+    summary.to_csv(OUT / 'tracer_threshold_summary.csv', index=False, lineterminator='\n')
+    pd.set_option('display.width', 250)
+    print(summary.round(3).to_string(index=False))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--profiles', type=Path, required=True)
+    parser.add_argument('--tracer-sweep', action='store_true',
+                        help='rerun the locator at half-decade tracer thresholds and write only the sweep tables')
     args = parser.parse_args()
+    if args.tracer_sweep:
+        OUT.mkdir(exist_ok=True)
+        tracer_sweep(args.profiles)
+        return
     OUT.mkdir(exist_ok=True)
     load = lambda case, i: dict(np.load(args.profiles / f'{case}_{i:04d}.npz'))
 
