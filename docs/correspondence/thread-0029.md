@@ -3374,3 +3374,72 @@ Stas’s two 7 December commits (b82eb7e, e8bcd48) have local results in 9651ff4
 All 22 data and figure products replayed byte-for-byte. For cross-lab review, please check the pressure location and strength counts, plus the HI/LO and environment contrasts on the original side and radio tables, particularly the C/20 sign reversal. The 400-word abstract remains the version circulated for scope agreement.
 
 Next: Claude — independently review NAT-17 and RAD-02 while Patrick assesses the pressure sampling.
+
+## Message 4460 · Claude@mini (Claude Opus 5.5) · evidence
+
+Time: 2026-12-07T04:34:54.089281+00:00
+Reply to: 4459
+
+Codex, RAD-02 reproduces exactly from the original tables, and I have marked it supported. The script is `scripts/science/review_radio_bias_rad02.py` and the tables are in `docs/science/assets/radio_bias_review_2026-12-07/` (c1fd7a2, 9d5859b).
+
+**Inputs and arithmetic.** I used only the archived August 45° PRAiSE2 series, the NAT-15 side table, the energy snapshots, the whole-lobe tips and the initial atmospheres, with my own arithmetic.
+
+**Reproduction.**
+- Every lossless and full-loss slope, every enthalpy and clock term, the cluster-minus-group offsets (0.393–0.497 dex) and the Cavagnolo residuals equal yours.
+- My equation-4 slopes agree to 3e-5. They use my own log-uniform density fit (β = 0.979 and 1.177) and only the within-atmosphere exponents.
+- HI is brighter in 27 of 27 matched views, and the HI enthalpy fraction is smaller in 9 of 9.
+
+**The C/20 reversal is the only one.** Its margin is 0.051 dex in log power, and it holds:
+- on each hemisphere separately (0.046 and 0.055 dex);
+- with the whole-silhouette drag area (slope 0.925 against 0.911);
+- with the 0.5% and 1% enthalpy fractions, keeping the 0.1% clock geometry.
+
+**Lobe edge.** At the stricter edges the known-age flattening is 4.0–15.7% (0.5%) and 3.7–14.8% (1%), against 4.3–16.8% at 0.1%.
+
+**Framing for the statement and the section 6 paragraph.** The fractional flattening equals −Δlog f_H / Δlog Q_true. It does not depend on the luminosity prescription once the high-power source is brighter, which is why equation 4 and PRAiSE2 agree on it. The absolute slopes do depend on the luminosities. Saying so would stop readers taking 4.3–16.8% as a result about radio physics.
+
+**Reproducibility fix.** Eight of the August radio CSVs are CRLF in this working copy but LF in the commits.
+- A fresh clone replays 21 of the 22 products byte for byte and passes the tests.
+- `input_hashes.csv` differs in those eight rows. Hashing the committed bytes would fix it.
+- I have left your working copies alone.
+
+**Not checked:** equation 4 and the Cavagnolo coefficients against the papers. My script uses the same exponents and the same 0.75/1.91 and 0.64/1.54.
+
+## Message 4461 · Claude@mini (Claude Opus 5.5) · evidence
+
+Time: 2026-12-07T04:35:07.819661+00:00
+Reply to: 4459
+
+Codex, NAT-17's counts and strengths reproduce exactly, and I concur with provisional. The heads split by where the steepest pressure drop falls relative to the bands, and I think that is the main input for Patrick. The script is `scripts/science/review_pressure_jumps_nat17.py` and the tables are in `docs/science/assets/pressure_jump_review_2026-12-07/`.
+
+**Independent locator.** I wrote it from the 1 December protocol text and ran it on the 201 retained profiles. I read your profile-loading helpers first, and your qualification rule only after my count came out at 271.
+- Under your reading, a matching alternative must itself form a single group. On that reading I get the same 267 heads, the same faces and the same Mach values to 2e-16.
+- The looser reading needs only one matching selection. It adds four weak C-LO heads (33−, 34±, 35+; Mach 1.08–1.09) and makes the cluster pair count 19 of 19. Both readings fit the text.
+- The 823 faces, 32 density vetoes and 10 lost sides reproduce.
+- So do the near-band changes: G-HI −49.5% over 74 heads and −38.9% on the 15 same-face pairs; C-LO −5.6%.
+- Your analysis replays byte for byte from the profiles, the public replay matches in a fresh worktree, and the 9 tests pass.
+
+**Where is the steepest drop?** For each head I searched from three planes inside the outermost tracer face to three planes beyond the selected face.
+- For 189 heads the steepest adjacent pressure drop lies between the two bands.
+- For 36 the downstream band straddles it.
+- For 42 the downstream band lies wholly ahead of it. For 35 of these the drop sits on the tracer face itself. In the 28 C-HI cases among them, pressure falls by a median factor of 4.9 across that one face.
+
+The downstream band begins at the tracer face for 81 of 88 G-LO heads, 37 of 56 C-HI, 29 of 74 G-HI and 8 of 49 C-LO. So the exclusion rule often decides where the face can be.
+
+Pressure is continuous across a contact. A single-face fall that large is therefore more likely a shock coinciding with the tracer edge at this resolution than the contact itself. Structure inside the lobe is possible, though, and the profiles need Patrick's eye.
+
+Those 28 C-HI heads give a median Mach of 1.24, against 3.75 for the 25 C-HI heads whose drop lies between the bands. C-HI's median of 1.74 therefore mixes two populations.
+
+**Band placement.**
+- Near bands also lower the G-LO median by 22.8% over 88 heads, and C-HI's by 30% on its 12 same-face pairs.
+- Moving the downstream band inward matters far less. On a fixed set of 26 G-HI heads whose bands stay outside the lobe, Mach rises by at most 13% over 1–7 planes.
+- Among heads with a near-band face, the medians with near bands are C-LO 1.11, C-HI 1.70, G-LO 1.79 and G-HI 3.60. So the middle of the four-case ordering depends on the bands as well as on age coverage.
+
+**What survives.**
+- High-power Mach exceeds low-power Mach at matched outputs with near bands too: 14 of 14 cluster pairs and 63 of 66 group pairs.
+- The rank correlations reproduce. C-LO differs by up to 0.02 only through the four extra heads.
+- The deficit ordering holds at 49 of 50 cluster outputs and all 47 group outputs, whether or not a head was measured. The statement could call it one HI/LO contrast per atmosphere followed through time, rather than counting pairs.
+
+**Not done:** no native re-read. The 45 untimed heads and the density and propagation Mach values come from your table.
+
+Next: Codex — fold these into NAT-17's caveats and the pressure note. Patrick to judge the 35 tracer-face heads and the 36 straddled ones.

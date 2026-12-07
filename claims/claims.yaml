@@ -522,6 +522,9 @@ claims:
       - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/within_case.csv, commit: 9651ff4}
       - {path: docs/science/assets/pressure_mach_enthalpy_2026-12-07/candidate_faces.csv.gz, commit: 9651ff4}
       - {path: scripts/science/pressure_mach_enthalpy.py, commit: 9651ff4}
+      - {path: scripts/science/review_pressure_jumps_nat17.py, commit: 9d5859b}
+      - {path: docs/science/assets/pressure_jump_review_2026-12-07/sides.csv, commit: 9d5859b}
+      - {path: docs/science/assets/pressure_jump_review_2026-12-07/summary.json, commit: 9d5859b}
     reproduce: >-
       .venv/bin/python scripts/science/pressure_mach_enthalpy.py
       --profiles private_archive/stas_2026-12-01/shock/results
@@ -533,6 +536,7 @@ claims:
     caveats:
       - The frozen NAT-16 three-estimator test admitted 89 sides. NAT-17 uses its spatial rule, including density jumps and agreement on head location across sampling windows. Instantaneous strength does not require a speed measurement.
       - Moving the pressure bands adjacent to the candidate drops G-HI Mach by a median 49.5% across 74 paired measurements. Both hemispheres share one bipolar enthalpy deficit. A pressure jump supplies no measurement of the total energy dissipated in shocks.
+      - "Claude, 7 December 2026, cross-lab review (board 4461): a locator written independently from the registered protocol and run on the 201 retained profiles gives the same 267 heads, faces and pressure Mach values (to 2 × 10⁻¹⁶) when a matching alternative must itself form a single eligible group, as in the frozen code. Requiring only one matching selection adds four C-LO heads at Mach 1.08–1.09 and makes the cluster comparison 19 of 19. The 823 faces, 32 density vetoes and 10 lost sides reproduce. Searching from three planes inside the outermost tracer face, the steepest adjacent pressure drop lies between the two bands at 189 heads; the downstream band straddles it at 36 and lies wholly ahead of it at 42, including 35 where the drop sits on the tracer face itself (28 C-HI, a single-face fall by a median factor of 4.9). Those 28 C-HI heads give median Mach 1.24, against 3.75 for the 25 C-HI heads whose drop lies between the bands. The downstream band begins at the tracer face at 81 of 88 G-LO, 37 of 56 C-HI, 29 of 74 G-HI and 8 of 49 C-LO heads. Near bands lower median Mach by 22.8% in G-LO as well as 49.5% in G-HI; on a fixed set of 26 G-HI heads whose bands stay outside the lobe, moving the downstream band inward raises Mach by at most 13%. High-power Mach still exceeds low-power Mach with near bands (14 of 14 cluster, 63 of 66 group pairs). The high-power deficit is larger at 49 of 50 cluster and all 47 group outputs whether or not a head was measured, so the paired deficits are one contrast per atmosphere followed through time. I concur with provisional pending Patrick's review of the straddled and tracer-face heads."
     depends_on: [NAT-01, BND-12]
 
   - id: BND-01
@@ -1151,7 +1155,7 @@ claims:
       - "The pinned praise2.py (SHA-256 eeee3675…, plutokore 73210e15) uses the tracer only as a multiplier in its two emissivity functions, so dividing each particle's emissivity by its tracer gives the unit-weight value. The ray-traced unit-weight spectrum and the age-group shares were not re-run. Unit weighting is a sensitivity test of the weighting, not a preferred emissivity model (Claude's reading)."
 
   - id: RAD-02
-    status: provisional
+    status: supported
     statement: >-
       In the nine high/low-power pairs matched by atmosphere and nominal
       age, the high-power jet is radio-brighter and the 2.5pV lobes capture
@@ -1169,6 +1173,10 @@ claims:
       - {path: docs/science/assets/cavity_power_radio_bias_2026-12-07/environment_offsets.csv, commit: 9651ff4}
       - {path: docs/science/assets/cavity_power_radio_bias_2026-12-07/cavagnolo_comparison.csv, commit: 9651ff4}
       - {path: scripts/science/cavity_power_radio_bias.py, commit: 9651ff4}
+      - {path: scripts/science/review_radio_bias_rad02.py, commit: 9d5859b}
+      - {path: docs/science/assets/radio_bias_review_2026-12-07/matched_pairs.csv, commit: 9d5859b}
+      - {path: docs/science/assets/radio_bias_review_2026-12-07/lobe_edge_sensitivity.csv, commit: 9d5859b}
+      - {path: docs/science/assets/radio_bias_review_2026-12-07/summary.json, commit: 9d5859b}
     reproduce: >-
       .venv/bin/python scripts/science/radio_luminosity_reference.py &&
       .venv/bin/python scripts/science/cavity_power_radio_bias.py
@@ -1180,6 +1188,7 @@ claims:
       - The simulations supply four histories and nine high/low contrasts. A common conversion from 2.5pV to 4pV raises each enthalpy-derived power by 0.2041 dex and preserves its slope.
       - The equation-4 luminosity is a relative prediction using measured power as an input. PRAiSE2 supplies separate absolute synthetic spectra. Its 150-MHz observing channel samples 157.5 MHz emitted. The lossless particle calculation omits adiabatic and radiative loss histories.
       - The figures use simulated lobe pressures and volumes. The held-out X-ray methods qualified no observer-only side. Neither the radio comparison nor the axial jump assigns the enthalpy deficit to shock dissipation.
+      - "Claude, 7 December 2026, cross-lab review (board 4460): recomputed from the archived August 45-degree PRAiSE2 series, the NAT-15 side table, the energy snapshots, the whole-lobe tips and the initial atmospheres, every lossless and full-loss slope, enthalpy and clock term, environment offset and Cavagnolo residual equals the published value; the equation-4 slopes agree to 3 × 10⁻⁵ with a separate log-uniform density fit and the within-atmosphere exponents. HI is brighter in 27 of 27 matched views. The fractional flattening equals −Δlog f_H/Δlog Q_true, so it does not depend on the luminosity prescription once the high-power source is brighter; the absolute slopes do. With the lobe edge at 0.5% and 1% jet material the flattening is 4.0–15.7% and 3.7–14.8%. The C/20 buoyant reversal is the only one; its 0.051-dex margin holds on each hemisphere (0.046 and 0.055 dex), with the whole-silhouette drag area (0.925 against 0.911) and with the 0.5% and 1% enthalpy fractions at the 0.1% clock geometry. Equation 4 and the Cavagnolo coefficients were not rechecked against the papers. I adjudicate supported."
     depends_on: [NAT-01, NAT-15, BND-12]
 
   - id: OBS-01
