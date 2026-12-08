@@ -3,24 +3,40 @@
     "C-HI": {
       "age_bias": 1.8536987703397572,
       "buoyant_age_myr": 55.610952725401155,
-      "enthalpy_fraction": 0.47137505476880415
+      "enthalpy_fraction": 0.47137505476880415,
+      "sigma295_frontal_age_myr": 65.94744388229036,
+      "sigma295_sky_age_myr": 107.61582748719161
     },
     "C-LO": {
       "age_bias": 3.139918561284387,
       "buoyant_age_myr": 94.19493906966332,
-      "enthalpy_fraction": 0.8714439102583353
+      "enthalpy_fraction": 0.8714439102583353,
+      "sigma295_frontal_age_myr": 100.93978022961856,
+      "sigma295_sky_age_myr": 160.899387783103
     },
     "G-HI": {
       "age_bias": 3.16810610207199,
       "buoyant_age_myr": 95.04117646537208,
-      "enthalpy_fraction": 0.40432678156125496
+      "enthalpy_fraction": 0.40432678156125496,
+      "sigma295_frontal_age_myr": 90.23343083224201,
+      "sigma295_sky_age_myr": 115.53625811719836
     },
     "G-LO": {
       "age_bias": 1.7330685748016006,
       "buoyant_age_myr": 51.99143961656137,
-      "enthalpy_fraction": 0.6673194705459142
+      "enthalpy_fraction": 0.6673194705459142,
+      "sigma295_frontal_age_myr": 36.06955648620105,
+      "sigma295_sky_age_myr": 59.15782523728154
     }
   },
+  "c_hi_50_centroid_range_kpc": [
+    102.67491245041238,
+    106.64296949938793
+  ],
+  "c_lo_50_centroid_range_kpc": [
+    51.40983380073608,
+    53.156297584032515
+  ],
   "catalogue_associated": 36,
   "cavagnolo_counts": {
     "C-HI": 14,
@@ -30,8 +46,11 @@
   },
   "document": {
     "filename": "cavity_jet_power_science_brief.pdf",
-    "lowest_content_y_pt": 68.01836734693873,
-    "pages": 1
+    "lowest_content_y_pt_by_page": [
+      74.11836734693873,
+      56.69999999999989
+    ],
+    "pages": 2
   },
   "environment_counts": {
     "C": 29,
@@ -56,14 +75,48 @@
   "input_sha256": {
     "ages": "69a10ab53453b49d82bdbee192dbc14bd15e51aa72b8b466dfbedf671bd0c12d",
     "energy": "5bf2d41b2b9f59b0caff1139be222eaa3966a4e803dce51fb4ed01a8f49e5dbc",
+    "observed_sizes": "aaf18b2966d252c683065e5f618b18d69d5401ab7b99ee123bab88012824b683",
+    "parent_cavities": "cb6246c83e3316d023a59621622d3bca50022851a7915afedf6bf36eb9756486",
+    "size_comparison": "0706e76d4bb6e14e30226fe44f56429b810394bb2609a59c95e997adcddbb7fb",
     "slopes": "8b87d8df55bf2d97993c5ae27533c4298184dc202f1cb2cf3c77f0e955e393af",
     "sources": "8a0a9eead8c4bea9b6d570cc942518d565fdfdf9e174f2bed70927cb5dee379d"
   },
   "mass_convention": "M500 = 0.7 times published halo mass, for approximate matching only",
+  "observed_cluster_cavities": {
+    "count": 45,
+    "median_projected_centroid_kpc": 23.0,
+    "median_published_buoyant_age_myr": 42.0,
+    "projected_centroid_ge_50kpc": 7
+  },
+  "parent_area_replay_median": {
+    "frontal": 0.8304942014794947,
+    "sky": 1.0054918120195078
+  },
+  "parent_sigma_provenance": {
+    "assumed_parent": 13,
+    "measured_parent": 11
+  },
   "power_reference": "Nominal bipolar kinetic labels for source matching; actual cumulative net gas delivery D for energetics",
   "retained_epochs": 19,
   "scope": "Archived native geometry and full-loss radio; no X-ray recovery or spectral-age inference",
   "source_count": 44,
+  "stage_comparison": {
+    "early_native_bias_range": [
+      4.366313550508789,
+      5.505699018072774
+    ],
+    "early_true_age_myr": 10,
+    "latest_native_bias_range": [
+      1.2966668081073973,
+      2.869958797345377
+    ],
+    "latest_true_age_myr": {
+      "C-HI": 50.00000000000777,
+      "C-LO": 50.00000000000777,
+      "G-HI": 39.99911895666531,
+      "G-LO": 50.00000000000777
+    }
+  },
   "willott_f10_counts": {
     "C-HI": 6,
     "C-LO": 23,

@@ -56,3 +56,10 @@ superscripts, layout and reference links. QA rasters remain ignored under
 No new response is required from Barry or Patrick. The scientific caveat to
 retain in later writing is that enthalpy-driven flattening is consistent,
 whereas the clock contribution is environment-, stage- and method-dependent.
+
+## Subsequent revision on 8 December
+
+Stas requested a less compressed buoyancy explanation. The same PDF path
+now contains a two-page brief; the original one-page version is retained
+in commit `6861674`. The [revision handover](2026-12-08-expanded-buoyancy-brief.md)
+records the added stage, stellar-gravity and frontal/sky-area explanation.

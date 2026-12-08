@@ -1,4 +1,4 @@
-"""Build a one-page science brief from archived measurements, without new physics."""
+"""Build a two-page science brief from archived measurements, without new physics."""
 
 import argparse
 from collections import Counter
@@ -7,6 +7,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
+from statistics import median
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -17,6 +18,9 @@ INPUTS = {
     "energy": ASSETS / "cavity_power_radio_bias_2026-12-07/staged_tracks.csv",
     "ages": ASSETS / "buoyant_gravity_bias_2026-12-08/simulation_epochs.csv",
     "slopes": ASSETS / "cavity_power_radio_literature_2026-12-08/matched_slopes.csv",
+    "parent_cavities": ASSETS / "buoyant_gravity_bias_2026-12-08/observed_parent_cavities.csv",
+    "observed_sizes": ASSETS / "buoyant_gravity_bias_2026-12-08/observed_size_age_distributions.csv",
+    "size_comparison": ASSETS / "buoyant_gravity_bias_2026-12-08/native_observed_size_comparison.csv",
 }
 CASES = ("C-HI", "C-LO", "G-HI", "G-LO")
 COLORS = {"C-HI": "#2562A1", "C-LO": "#16816B", "G-HI": "#C76B1B", "G-LO": "#8C5299"}
@@ -51,7 +55,9 @@ def make_summary(inputs=INPUTS):
         if not math.isclose(float(e["buoyant_rise_effective_age_myr"]), float(a["native_effective_myr"]), rel_tol=1e-12):
             raise ValueError("Independent clock archive does not reproduce staged tracks")
         at_30[case] = dict(enthalpy_fraction=fraction, buoyant_age_myr=float(a["native_effective_myr"]),
-                           age_bias=float(a["native_over_true"]))
+                           age_bias=float(a["native_over_true"]),
+                           sigma295_frontal_age_myr=float(a["sigma295_effective_myr"]),
+                           sigma295_sky_age_myr=float(a["sigma295_sky_effective_myr"]))
     slopes = {}
     flattening = []
     for row in rows(inputs["slopes"]):
@@ -63,6 +69,15 @@ def make_summary(inputs=INPUTS):
                 ("slope_true", "slope_true_age_2p5pv", "slope_buoyant_rise_2p5pv")}
     if len(source_rows) != 44 or len(sources) != 36 or len(flattening) != 9:
         raise ValueError("Unexpected source or matched-pair coverage")
+    early = [float(ages[(case, 10)]["native_over_true"]) for case in CASES]
+    latest = [ages[max(key for key in ages if key[0] == case)] for case in CASES]
+    late = [float(row["native_over_true"]) for row in latest]
+    parent = rows(inputs["parent_cavities"])
+    if len(parent) != 49 or any(row["true_dynamical_age_myr"] for row in parent):
+        raise ValueError("Expected 49 parent cavities with no known true ages")
+    parent_sources = {row["source"]: row["sigma_status"] for row in parent}
+    observed_sizes = next(row for row in rows(inputs["observed_sizes"]) if row["sample"] == "cluster_parent")
+    sizes = keyed(rows(inputs["size_comparison"]))
     return dict(
         source_count=len(source_rows), catalogue_associated=len(sources),
         environment_counts=dict(Counter(row["environment_primary"] for row in sources)),
@@ -70,6 +85,20 @@ def make_summary(inputs=INPUTS):
         cavagnolo_counts=dict(Counter(row["closest_case_cavagnolo"] for row in sources)),
         retained_epochs=len(energy), at_30_myr=at_30, full_loss_rest1p4ghz_slopes_30_myr=slopes,
         fractional_slope_reduction_range=[min(flattening), max(flattening)],
+        stage_comparison=dict(early_true_age_myr=10, early_native_bias_range=[min(early), max(early)],
+                              latest_native_bias_range=[min(late), max(late)],
+                              latest_true_age_myr={r["case"]: float(r["true_age_myr"]) for r in latest}),
+        observed_cluster_cavities=dict(count=int(observed_sizes["cavities"]),
+            median_projected_centroid_kpc=float(observed_sizes["centroid_radius_kpc_median"]),
+            projected_centroid_ge_50kpc=int(observed_sizes["centroid_ge_50kpc_cavities"]),
+            median_published_buoyant_age_myr=float(observed_sizes["parent_published_age_myr_median"])),
+        c_hi_50_centroid_range_kpc=[float(sizes[("C-HI", 50)][key]) for key in
+                                  ("centroid_radius_min_kpc", "centroid_radius_max_kpc")],
+        c_lo_50_centroid_range_kpc=[float(sizes[("C-LO", 50)][key]) for key in
+                                  ("centroid_radius_min_kpc", "centroid_radius_max_kpc")],
+        parent_sigma_provenance=dict(Counter(parent_sources.values())),
+        parent_area_replay_median=dict(frontal=median(float(r["recomputed_over_published"]) for r in parent),
+                                      sky=median(float(r["projected_section_over_published"]) for r in parent)),
         input_sha256={key: hashlib.sha256(path.read_bytes()).hexdigest() for key, path in inputs.items()},
         scope="Archived native geometry and full-loss radio; no X-ray recovery or spectral-age inference",
         mass_convention="M500 = 0.7 times published halo mass, for approximate matching only",
@@ -137,7 +166,7 @@ def build_pdf(output, summary):
     from reportlab.lib.pagesizes import letter
     from reportlab.lib.styles import ParagraphStyle
     from reportlab.pdfgen.canvas import Canvas
-    from reportlab.platypus import Paragraph
+    from reportlab.platypus import Paragraph, Table, TableStyle
 
     target = output / (STEM + ".pdf")
     canvas = Canvas(str(target), pagesize=letter, invariant=1)
@@ -150,6 +179,8 @@ def build_pdf(output, summary):
     small = ParagraphStyle("Small", parent=body, fontSize=9.2, leading=11)
     heading = ParagraphStyle("Heading", parent=body, fontName="Helvetica-Bold", fontSize=12,
                              leading=14.2)
+    step = ParagraphStyle("Step", parent=heading, fontSize=11.2, leading=13.5)
+    bottoms = []
 
     def paragraph(text, style=body, after=5):
         nonlocal y
@@ -160,6 +191,15 @@ def build_pdf(output, summary):
         _, height = item.wrap(width, 800)
         item.drawOn(canvas, left, y - height)
         y -= height + after
+
+    def finish_page(number):
+        if y < 40:
+            raise ValueError("Page {} exceeds its content budget: bottom = {:.1f} pt".format(number, y))
+        bottoms.append(y)
+        canvas.setFont("Helvetica", 9)
+        canvas.setFillColor(colors.HexColor("#555555"))
+        canvas.drawRightString(left + width, 24, "{} / 2".format(number))
+        canvas.showPage()
 
     canvas.setFillColor(colors.black)
     canvas.setFont("Helvetica-Bold", 20)
@@ -206,17 +246,15 @@ def build_pdf(output, summary):
               "and <b>0.912 to 0.813</b> (G) at 30 Myr. "
               "All nine matched pairs flatten, by 4-17%. Using 4pV instead raises normalisation by 1.6, not the slope.", after=6)
 
-    paragraph("3 Buoyancy ages add a systematic clock bias", heading, after=3)
-    age_values = ", ".join("{:.1f}".format(values[case]["buoyant_age_myr"]) for case in CASES)
-    paragraph("The standard terminal-buoyancy age is t<sub>b</sub> = R[0.75 S/(2g<sub>0</sub>V)]<super>1/2</super>, "
-              "using initial gravity g<sub>0</sub>, centroid distance R, native volume V and frontal drag area S. "
-              "At 30 Myr the effective ages are <b>" + age_values + " Myr</b> (same case order): 1.7-3.2 times the true age. "
-              "These jets remain active, not passively buoyant. The biases multiply: "
-              "<b>Q<sub>cav</sub>/(D/t) = (H/D)(t/t<sub>eff</sub>)</b>, with t<sub>eff</sub> the enthalpy-weighted harmonic age of both lobes. "
-              "The clock steepens the cluster pairs (0.810 to 0.916 at 30 Myr) but further flattens the group pairs (0.813 to 0.694). "
-              "Gravity and area conventions can change late-time signs. Bias therefore depends on environment, power and stage, "
-              "not one universal age correction. Radio evolution and possible composition-dependent f(Q) remain additional uncertainties; "
-              "four histories do not establish a population slope. Spectral ages are excluded.", after=7)
+    paragraph("3 Understanding the buoyancy clock", heading, after=5)
+    paragraph("Step 1 What does this clock estimate", step, after=3)
+    paragraph("Treat a light bubble as rising at its current terminal speed, with buoyancy balanced by drag. "
+              "The standard estimate is <b>t<sub>b</sub> = R[0.75 S/(2gV)]<super>1/2</super></b>. "
+              "Here R is the bubble-centroid distance from the nucleus, V its volume, S the cross-section opposing its motion, "
+              "and g the gravity at R. It is a travel-time proxy based on the present bubble, "
+              "not an integration of its expansion history. Our baseline supplies the known initial gravity and native frontal area. "
+              "Even then, the clock overestimates every retained simulation age (panel c): the jets are still actively driven. "
+              "Page 2 separates evolutionary stage, inferred gravity and area convention.", after=9)
 
     paragraph("<b>References and methods.</b> "
               '<link href="https://heasarc.gsfc.nasa.gov/W3Browse/all/mcxc.html">MCXC</link>; '
@@ -227,11 +265,84 @@ def build_pdf(output, summary):
               '<link href="https://arxiv.org/abs/2511.01193">Stewart et al. (2025), Table 1</link>. '
               '<link href="https://github.com/BWBrook/xray_cavities/blob/main/docs/exchange/logs/2026-12-08-cavity-feedback-science-brief.md">'
               'Project input tables and reproduction</link>.', small, after=0)
-    if y < 30:
-        raise ValueError("One-page brief exceeds its page budget: bottom = {:.1f} pt".format(y))
-    canvas.showPage()
+    finish_page(1)
+
+    y = 754.0
+    canvas.setFillColor(colors.black)
+    canvas.setFont("Helvetica-Bold", 18)
+    canvas.drawString(left, y, "Buoyancy clock bias step by step")
+    y -= 23
+
+    paragraph("Step 2 Are the observed bubbles early or late", step, after=3)
+    paragraph("At 10 Myr our baseline t<sub>b</sub>/t<sub>true</sub> is <b>4.4-5.5</b>; at the latest valid "
+              "40-50 Myr outputs it is <b>1.3-2.9</b>. Later expansion is closer to the clock, but not unbiased. "
+              "The observed sample does not establish that most cavities belong to our latest bins. "
+              "Among 45 cluster cavities with published geometry in the B&icirc;rzan sample, the median quoted buoyant age is 42 Myr, "
+              "but the median projected centroid distance is only 23 kpc; just 7 are at least 50 kpc out. "
+              "C-HI/50 centroids are 103-107 kpc out and C-LO/50 centroids about 52 kpc out. "
+              "Typical projected sizes are therefore smaller than our latest cluster lobes, not evidence for a predominantly late-time match. "
+              "Large systems such as MS 0735 and Hydra A's outer cavities "
+              "are relevant late-time comparisons; smaller sources need joint matching in power, environment and geometry. "
+              "Projection matters, and using a quoted buoyant age to select a true-age bin would be circular.", after=8)
+
+    paragraph("Step 3 Stellar motions approximate the gravitational field", step, after=3)
+    paragraph("B&icirc;rzan et al. (2004) use <b>g<sub>&sigma;</sub> = 2&sigma;<sub>*</sub><super>2</super>/R</b>, "
+              "an isothermal-sphere approximation based on central stellar dispersion; they adopt 280 km/s when it is unavailable. "
+              "B&icirc;rzan (2008) uses Rafferty (2006) cavity properties, whose default is 295 km/s. "
+              "Of the 24 B&icirc;rzan (2008) systems, 11 have measured and 13 default dispersions. Cavagnolo (2010) follows the buoyant method, "
+              "but does not publish all new per-source inputs: <b>do not assume every value is measured or set to 295 km/s</b>. "
+              "Five poorly confined objects instead use 0.65 times the gas sound speed and are excluded from its calibration fit.", after=5)
+    paragraph("Central stellar motions need not trace the total halo gravity at the cavity radius. "
+              "At fixed geometry, t<sub>b,&sigma;</sub>/t<sub>b,g0</sub> = [Rg<sub>0</sub>/2]<super>1/2</super>/&sigma;<sub>*</sub>. "
+              "Too small a dispersion gives too weak gravity, too long an age and too low a power; too large does the reverse. "
+              "This gravity error is additional to the terminal-clock error already present with known g<sub>0</sub>.", after=8)
+
+    paragraph("Step 4 The frontal area is not the sky area", step, after=3)
+    paragraph("For a prolate lobe with long semi-axis a along its motion and transverse semi-axis b, "
+              "<b>S<sub>front</sub> = &pi;b<super>2</super></b> is the face pushing through the gas; "
+              "<b>S<sub>sky</sub> = &pi;ab</b> is its elongated side-on silhouette. Replacing the former by the latter "
+              "multiplies the age by (a/b)<super>1/2</super>: an aspect ratio of 4 doubles the age and halves H/t. "
+              "Our replay of 49 published parent ages agrees better with sky area, but this does not verify Cavagnolo's "
+              "unpublished new-source implementation. Our three map azimuths are all side-on, not an inclination test; "
+              "tilting the jet also changes its apparent centroid distance.", after=5)
+
+    paragraph("<b>Illustration at true age 30 Myr.</b> Each row holds the native lobe geometry fixed except for the stated area change. "
+              "The 295-km/s choice is a sensitivity test, not a stellar measurement in these simulations.", small, after=5)
+    header = ["Case", "Known initial gravity\nFrontal area", "Assume 295 km/s\nSame frontal area", "Also use sky area\nSame 295 km/s"]
+    table_rows = [header] + [[case] + ["{:.1f} Myr".format(values[case][key]) for key in
+                    ("buoyant_age_myr", "sigma295_frontal_age_myr", "sigma295_sky_age_myr")] for case in CASES]
+    table = Table(table_rows, colWidths=[64, 153, 157, 157])
+    table.setStyle(TableStyle([
+        ("FONTNAME", (0, 0), (-1, -1), "Helvetica"), ("FONTSIZE", (0, 0), (-1, -1), 9.5),
+        ("LEADING", (0, 0), (-1, -1), 11), ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#EDF0F2")),
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#D9D9D9")),
+        ("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+    ]))
+    _, table_height = table.wrap(width, 800)
+    table.drawOn(canvas, left, y - table_height)
+    y -= table_height + 8
+
+    paragraph("Step 5 Age bias can flatten or steepen the radio relation", step, after=3)
+    paragraph("The two factors multiply: <b>Q<sub>cav</sub>/(D/t) = (H/D)(t/t<sub>eff</sub>)</b>, "
+              "where t<sub>eff</sub> is the enthalpy-weighted harmonic age of the two lobes. "
+              "If the high-power source has the larger fractional age overestimate, its power is suppressed more and the slope flattens. "
+              "The reverse steepens it. At 30 Myr our native clock steepens the cluster slope (0.810 to 0.916) "
+              "but flattens the group slope (0.813 to 0.694). With 295 km/s plus sky area, the cluster clock also flattens at 40-50 Myr. "
+              "Thus stage and method can change the sign. Radio evolution and possible composition-dependent f(Q) add uncertainty; "
+              "four histories do not establish a population slope. Spectral ages remain excluded.", after=7)
+
+    paragraph("<b>Clock references.</b> "
+              '<link href="https://arxiv.org/abs/astro-ph/0402348">B&icirc;rzan et al. (2004), section 3</link>; '
+              '<link href="https://arxiv.org/abs/astro-ph/0605323">Rafferty et al. (2006), Table 1 and Appendix</link>; '
+              '<link href="https://arxiv.org/abs/0806.1929">B&icirc;rzan et al. (2008), section 2</link>; '
+              '<link href="https://arxiv.org/abs/1006.5699">Cavagnolo et al. (2010), sections 3.1 and 4.3</link>. '
+              '<link href="https://github.com/BWBrook/xray_cavities/blob/main/docs/science/buoyant_gravity_bias_2026-12-08.md">'
+              'Project age, size, gravity and area audit</link>.', small, after=0)
+    finish_page(2)
     canvas.save()
-    return target, y
+    return target, bottoms
 
 
 def main():
@@ -247,11 +358,11 @@ def main():
     if not args.document_only:
         plot_panels(args.output)
     if not args.plots_only:
-        target, bottom = build_pdf(args.output, summary)
+        target, bottoms = build_pdf(args.output, summary)
         from pypdf import PdfReader
-        if len(PdfReader(str(target)).pages) != 1:
-            raise ValueError("The brief must contain exactly one page")
-        summary["document"] = dict(pages=1, lowest_content_y_pt=bottom, filename=target.name)
+        if len(PdfReader(str(target)).pages) != 2:
+            raise ValueError("The expanded brief must contain exactly two pages")
+        summary["document"] = dict(pages=2, lowest_content_y_pt_by_page=bottoms, filename=target.name)
     (args.output / "summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")
     print("Built " + str(args.output))
 

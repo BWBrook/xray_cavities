@@ -1,6 +1,6 @@
 # Current Status
 
-Updated 8 December 2026 with the one-page science brief, observed-source
+Updated 8 December 2026 with the expanded two-page science brief, observed-source
 regime matching, the buoyant-age gravity/source audit, full-loss radio/
 literature overlays and Patrick's peak-selection response.
 RAD-02 is supported. NAT-17 remains provisional.
@@ -8,18 +8,26 @@ Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
 
-## One-page science brief, 8 December
+## Two-page science brief, 8 December
 
 Stas requested a standalone summary of observed parameter-space relevance,
-enthalpy bias and buoyancy-clock bias. A one-page illustrated PDF now draws
+enthalpy bias and buoyancy-clock bias. The expanded two-page PDF now draws
 three compact panels from the checked-in source, energy, age and full-loss
 radio tables. It distinguishes nominal kinetic labels for regime matching
 from actual net injector delivery for energetics. Enthalpy flattens all nine
 matched HI/LO slopes; the original buoyant clock steepens the cluster pairs
 and flattens the group pairs, rather than universally reinforcing that bias.
 No new simulation, radio evolution or X-ray volume recovery was computed.
+The buoyancy discussion now steps through terminal-clock error, early/late
+matching, measured/default stellar dispersions and frontal versus sky area.
+Observed quoted ages cannot select true-age bins; the 45-cavity cluster-parent
+subset has median projected centroid radius 23 kpc, with only seven beyond
+50 kpc. A table separates the known-gravity/frontal baseline, a 295-km/s
+gravity substitution and a further sky-area substitution. The 280-km/s B04
+default and 295-km/s R06 default are distinguished; C10's unpublished new
+inputs are not silently imputed. Eleven focused tests pass.
 [Science brief](../science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) |
-[Inputs, reproduction and checks](logs/2026-12-08-cavity-feedback-science-brief.md).
+[Expanded explanation and checks](logs/2026-12-08-expanded-buoyancy-brief.md).
 
 ## Observed source regime matching, 8 December
 
