@@ -1,0 +1,343 @@
+source,input_status,calibration,lx_unit_assumption,core_to_total,soft_band_factor,reference_m500_fraction,lx500_erg_s,m500_msun,environment
+A1795,catalogue_direct,REXCESS,not_needed,1,1,0.6,5.478067e+44,552795215977393.3,C
+A1795,catalogue_direct,REXCESS,not_needed,1,1,0.7,5.478067e+44,552795215977393.3,C
+A1795,catalogue_direct,REXCESS,not_needed,1,1,0.8,5.478067e+44,552795215977393.3,C
+A1795,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,5.478067e+44,1086705775716437.6,C
+A1795,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,5.478067e+44,1086705775716437.6,C
+A1795,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,5.478067e+44,1086705775716437.6,C
+A2052,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.442058e+44,249451756210063.47,C
+A2052,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.442058e+44,249451756210063.47,C
+A2052,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.442058e+44,249451756210063.47,C
+A2052,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.442058e+44,416007790317349.0,C
+A2052,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.442058e+44,416007790317349.0,C
+A2052,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.442058e+44,416007790317349.0,C
+A2199,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.900691e+44,296256417412176.6,C
+A2199,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.900691e+44,296256417412176.6,C
+A2199,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.900691e+44,296256417412176.6,C
+A2199,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.900691e+44,507435875691072.9,C
+A2199,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.900691e+44,507435875691072.9,C
+A2199,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.900691e+44,507435875691072.9,C
+A2597,catalogue_direct,REXCESS,not_needed,1,1,0.6,3.557935e+44,418212160022946.56,C
+A2597,catalogue_direct,REXCESS,not_needed,1,1,0.7,3.557935e+44,418212160022946.56,C
+A2597,catalogue_direct,REXCESS,not_needed,1,1,0.8,3.557935e+44,418212160022946.56,C
+A2597,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,3.557935e+44,796655815388090.0,C
+A2597,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,3.557935e+44,796655815388090.0,C
+A2597,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,3.557935e+44,796655815388090.0,C
+A262,catalogue_direct,REXCESS,not_needed,1,1,0.6,4.19185e+43,118914583379629.62,C
+A262,catalogue_direct,REXCESS,not_needed,1,1,0.7,4.19185e+43,118914583379629.62,C
+A262,catalogue_direct,REXCESS,not_needed,1,1,0.8,4.19185e+43,118914583379629.62,C
+A262,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,4.19185e+43,171031005369104.75,C
+A262,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,4.19185e+43,171031005369104.75,C
+A262,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,4.19185e+43,171031005369104.75,C
+A4059,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.629622e+44,266578869123549.6,C
+A4059,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.629622e+44,266578869123549.6,C
+A4059,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.629622e+44,266578869123549.6,C
+A4059,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.629622e+44,454261455959915.5,C
+A4059,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.629622e+44,454261455959915.5,C
+A4059,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.629622e+44,454261455959915.5,C
+Centaurus,catalogue_direct,REXCESS,not_needed,1,1,0.6,6.93664e+43,162180352911126.4,C
+Centaurus,catalogue_direct,REXCESS,not_needed,1,1,0.7,6.93664e+43,162180352911126.4,C
+Centaurus,catalogue_direct,REXCESS,not_needed,1,1,0.8,6.93664e+43,162180352911126.4,C
+Centaurus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,6.93664e+43,245722099426112.4,C
+Centaurus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,6.93664e+43,245722099426112.4,C
+Centaurus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,6.93664e+43,245722099426112.4,C
+Hydra A,catalogue_direct,REXCESS,not_needed,1,1,0.6,2.716018e+44,362428978710092.56,C
+Hydra A,catalogue_direct,REXCESS,not_needed,1,1,0.7,2.716018e+44,362428978710092.56,C
+Hydra A,catalogue_direct,REXCESS,not_needed,1,1,0.8,2.716018e+44,362428978710092.56,C
+Hydra A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,2.716018e+44,656005013055002.1,C
+Hydra A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,2.716018e+44,656005013055002.1,C
+Hydra A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,2.716018e+44,656005013055002.1,C
+M84,catalogue_parent,REXCESS,not_needed,1,1,0.6,4.25069e+43,120919400132244.9,C
+M84,catalogue_parent,REXCESS,not_needed,1,1,0.7,4.25069e+43,120919400132244.9,C
+M84,catalogue_parent,REXCESS,not_needed,1,1,0.8,4.25069e+43,120919400132244.9,C
+M84,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.6,4.25069e+43,172754762288962.3,C
+M84,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.7,4.25069e+43,172754762288962.3,C
+M84,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.8,4.25069e+43,172754762288962.3,C
+M87,catalogue_direct,REXCESS,not_needed,1,1,0.6,4.25069e+43,120919400132244.9,C
+M87,catalogue_direct,REXCESS,not_needed,1,1,0.7,4.25069e+43,120919400132244.9,C
+M87,catalogue_direct,REXCESS,not_needed,1,1,0.8,4.25069e+43,120919400132244.9,C
+M87,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,4.25069e+43,172754762288962.3,C
+M87,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,4.25069e+43,172754762288962.3,C
+M87,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,4.25069e+43,172754762288962.3,C
+Perseus,catalogue_direct,REXCESS,not_needed,1,1,0.6,6.217359e+44,615075531466482.4,C
+Perseus,catalogue_direct,REXCESS,not_needed,1,1,0.7,6.217359e+44,615075531466482.4,C
+Perseus,catalogue_direct,REXCESS,not_needed,1,1,0.8,6.217359e+44,615075531466482.4,C
+Perseus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,6.217359e+44,1190323283454716.2,C
+Perseus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,6.217359e+44,1190323283454716.2,C
+Perseus,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,6.217359e+44,1190323283454716.2,C
+2A 0335+096,catalogue_direct,REXCESS,not_needed,1,1,0.6,2.452387e+44,344963559111681.5,C
+2A 0335+096,catalogue_direct,REXCESS,not_needed,1,1,0.7,2.452387e+44,344963559111681.5,C
+2A 0335+096,catalogue_direct,REXCESS,not_needed,1,1,0.8,2.452387e+44,344963559111681.5,C
+2A 0335+096,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,2.452387e+44,609544279661274.1,C
+2A 0335+096,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,2.452387e+44,609544279661274.1,C
+2A 0335+096,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,2.452387e+44,609544279661274.1,C
+A133,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.460216e+44,247743070024526.34,C
+A133,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.460216e+44,247743070024526.34,C
+A133,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.460216e+44,247743070024526.34,C
+A133,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.460216e+44,419769698605029.2,C
+A133,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.460216e+44,419769698605029.2,C
+A133,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.460216e+44,419769698605029.2,C
+A1835,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.9721872e+45,1049559075245093.0,C
+A1835,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.9721872e+45,1049559075245093.0,C
+A1835,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.9721872e+45,1049559075245093.0,C
+A478,catalogue_direct,REXCESS,not_needed,1,1,0.6,7.217588e+44,642395079738660.9,C
+A478,catalogue_direct,REXCESS,not_needed,1,1,0.7,7.217588e+44,642395079738660.9,C
+A478,catalogue_direct,REXCESS,not_needed,1,1,0.8,7.217588e+44,642395079738660.9,C
+A478,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,7.217588e+44,1325176313334016.0,C
+A478,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,7.217588e+44,1325176313334016.0,C
+A478,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,7.217588e+44,1325176313334016.0,C
+Cygnus A,catalogue_direct,REXCESS,not_needed,1,1,0.6,3.492455e+44,421852018537571.2,C
+Cygnus A,catalogue_direct,REXCESS,not_needed,1,1,0.7,3.492455e+44,421852018537571.2,C
+Cygnus A,catalogue_direct,REXCESS,not_needed,1,1,0.8,3.492455e+44,421852018537571.2,C
+Cygnus A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,3.492455e+44,786080451802218.6,C
+Cygnus A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,3.492455e+44,786080451802218.6,C
+Cygnus A,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,3.492455e+44,786080451802218.6,C
+HCG 62,catalogue_direct,REXCESS,not_needed,1,1,0.6,3.7214e+42,27191654488859.85,G
+HCG 62,catalogue_direct,REXCESS,not_needed,1,1,0.7,3.7214e+42,27191654488859.85,G
+HCG 62,catalogue_direct,REXCESS,not_needed,1,1,0.8,3.7214e+42,27191654488859.85,G
+HCG 62,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,3.7214e+42,29954121665188.62,G
+HCG 62,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,3.7214e+42,29954121665188.62,G
+HCG 62,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,3.7214e+42,29954121665188.62,G
+MACS J1423.8+2404,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.3056778e+45,643398779656930.1,C
+MACS J1423.8+2404,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.3056778e+45,643398779656930.1,C
+MACS J1423.8+2404,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.3056778e+45,643398779656930.1,C
+MKW 3S,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.482131e+44,252153903040001.34,C
+MKW 3S,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.482131e+44,252153903040001.34,C
+MKW 3S,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.482131e+44,252153903040001.34,C
+MKW 3S,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.482131e+44,424292537623254.0,C
+MKW 3S,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.482131e+44,424292537623254.0,C
+MKW 3S,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.482131e+44,424292537623254.0,C
+MS 0735.6+7421,catalogue_direct,REXCESS,not_needed,1,1,0.6,4.868103e+44,460492188475251.0,C
+MS 0735.6+7421,catalogue_direct,REXCESS,not_needed,1,1,0.7,4.868103e+44,460492188475251.0,C
+MS 0735.6+7421,catalogue_direct,REXCESS,not_needed,1,1,0.8,4.868103e+44,460492188475251.0,C
+RBS 797,catalogue_direct,REXCESS,not_needed,1,1,0.6,2e+45,983712972202081.2,C
+RBS 797,catalogue_direct,REXCESS,not_needed,1,1,0.7,2e+45,983712972202081.2,C
+RBS 797,catalogue_direct,REXCESS,not_needed,1,1,0.8,2e+45,983712972202081.2,C
+Sersic 159/03,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.811143e+44,282606875616967.0,C
+Sersic 159/03,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.811143e+44,282606875616967.0,C
+Sersic 159/03,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.811143e+44,282606875616967.0,C
+Sersic 159/03,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.811143e+44,490120549801753.8,C
+Sersic 159/03,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.811143e+44,490120549801753.8,C
+Sersic 159/03,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.811143e+44,490120549801753.8,C
+Zw 2701,catalogue_direct,REXCESS,not_needed,1,1,0.6,6.070044e+44,527174933958447.06,C
+Zw 2701,catalogue_direct,REXCESS,not_needed,1,1,0.7,6.070044e+44,527174933958447.06,C
+Zw 2701,catalogue_direct,REXCESS,not_needed,1,1,0.8,6.070044e+44,527174933958447.06,C
+Zw 3146,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.8098963e+45,971151767272648.4,C
+Zw 3146,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.8098963e+45,971151767272648.4,C
+Zw 3146,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.8098963e+45,971151767272648.4,C
+IC 4296,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.074e+42,12764325982880.447,G
+IC 4296,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.074e+42,12764325982880.447,G
+IC 4296,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.074e+42,12764325982880.447,G
+IC 4296,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.074e+42,12251287105313.895,G
+IC 4296,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.074e+42,12251287105313.895,G
+IC 4296,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.074e+42,12251287105313.895,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,2.88e+40,1400718805708.5217,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,4.3199999999999996e+40,1793592083408.0847,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,5.76e+40,2137498579703.4563,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,8.639999999999999e+40,2737023673293.872,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,1.296e+41,3504703422638.2407,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,1.7279999999999998e+41,4176701412473.08,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,2.88e+41,5703048395523.65,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,4.32e+41,7302638053988.518,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,5.76e+41,8702858700640.999,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,2.88e+41,5703048395523.65,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,4.32e+41,7302638053988.518,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,5.76e+41,8702858700640.999,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,8.64e+41,11143834440484.447,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,1.2960000000000001e+42,14269454475663.336,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,1.728e+42,17005504739359.303,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,2.88e+42,23220050212171.582,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,4.3200000000000006e+42,29732804376694.887,G
+NGC 315,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,5.76e+42,35433824509876.6,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,7.57e+39,624063352166.6803,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,1.1354999999999998e+40,799100492853.8025,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,1.514e+40,952321424874.7925,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,2.2709999999999997e+40,1219428311774.0706,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,3.4064999999999995e+40,1561453274824.3748,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,4.541999999999999e+40,1860849068238.7942,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,7.57e+40,2540883641152.3906,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,1.1355e+41,3253550080900.6606,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,1.514e+41,3877391487870.9478,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,7.570000000000001e+40,2540883641152.391,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,1.1355000000000001e+41,3253550080900.6606,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,1.5140000000000001e+41,3877391487870.948,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,2.2710000000000003e+41,4964921330803.061,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,3.4065000000000006e+41,6357481285594.568,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,4.5420000000000006e+41,7576475913424.207,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,7.570000000000001e+41,10345247250076.438,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,1.1355000000000001e+42,13246879739899.44,G
+NGC 4261,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,1.5140000000000002e+42,15786859727733.959,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,1.39e+40,899181589727.0618,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,2.0849999999999999e+40,1151383828294.4834,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,2.78e+40,1372152185794.9858,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,4.1699999999999998e+40,1757013104730.97,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,6.255e+40,2249819722735.629,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,8.3399999999999995e+40,2681204107903.0977,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,1.39e+41,3661031822859.9814,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,2.085e+41,4687877158374.603,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,2.78e+41,5586738958397.892,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,1.39e+41,3661031822859.9814,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,2.085e+41,4687877158374.603,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,2.78e+41,5586738958397.892,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,4.17e+41,7153706173582.378,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,6.2550000000000005e+41,9160175980842.002,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,8.34e+41,10916564212125.043,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,1.39e+42,14905947987727.238,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,2.085e+42,19086764736450.34,G
+NGC 4782,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,2.78e+42,22746494530559.387,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,1.15e+40,802889627066.1787,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,1.725e+40,1028083918833.3363,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,2.3e+40,1225210535132.7144,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,3.45e+40,1568857294816.3213,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,5.175e+40,2008890015977.3574,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,6.9e+40,2394078116007.7573,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,1.15e+41,3268977599759.011,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,1.7249999999999999e+41,4185859659962.481,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,2.3e+41,4988463743108.57,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,1.1500000000000001e+41,3268977599759.011,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,1.725e+41,4185859659962.481,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,2.3000000000000002e+41,4988463743108.572,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,3.45e+41,6387626868107.924,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,5.1750000000000006e+41,8179226933851.288,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,6.9e+41,9747526271948.629,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,1.1500000000000002e+42,13309693122795.031,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,1.7250000000000003e+42,17042792686402.902,G
+NGC 7626,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,2.3000000000000003e+42,20310607689651.695,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,5.93e+39,538562568415.0058,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,8.895e+39,689618469597.4507,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,1.186e+40,821847126187.6317,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,1.779e+40,1052358612802.5197,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,2.6685e+40,1347523906394.7336,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,3.558e+40,1605900506965.9714,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,5.93e+40,2192765870759.2441,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,8.895e+40,2807792321008.951,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,1.186e+41,3346163352179.2173,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,5.93e+40,2192765870759.2441,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,8.895e+40,2807792321008.951,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,1.186e+41,3346163352179.2173,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,1.779e+41,4284694453875.847,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,2.6685e+41,5486464535904.454,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,3.558e+41,6538448882315.296,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,5.930000000000001e+41,8927880335458.86,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,8.895000000000001e+41,11431970089952.44,G
+NGC 1316,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,1.1860000000000001e+42,13623956113841.748,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,1.7199999999999999e+41,4199370844914.0693,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,2.5799999999999998e+41,5377209381380.958,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,3.4399999999999998e+41,6408244952570.295,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,5.1599999999999995e+41,8205627973743.118,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,7.74e+41,10507140557489.014,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,1.0319999999999999e+42,12521798142475.068,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,1.7199999999999998e+42,17097803686002.355,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,2.5799999999999997e+42,21893391600013.145,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,3.4399999999999996e+42,26091268958434.75,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,1.72e+42,17097803686002.357,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,2.58e+42,21893391600013.145,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,3.44e+42,26091268958434.754,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,5.16e+42,33409341874473.11,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,7.739999999999999e+42,42779986142628.13,G
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,1.032e+43,50982695823371.29,C
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,1.7200000000000002e+43,69613973540614.445,C
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,2.58e+43,89139284293301.7,C
+NGC 1553,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,3.4400000000000003e+43,106231007225829.58,C
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,1.1599999999999999e+40,806369134313.1594,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,1.7399999999999998e+40,1032539357445.9342,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,2.3199999999999998e+40,1230520267370.319,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,3.4799999999999996e+40,1575656299489.9019,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,5.219999999999999e+40,2017596003865.783,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,6.959999999999999e+40,2404453405304.901,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,1.1599999999999999e+41,3283144467613.74,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,1.7399999999999998e+41,4204000047545.896,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,2.3199999999999998e+41,5010082400468.578,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,1.16e+41,3283144467613.7407,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,1.74e+41,4204000047545.896,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,2.32e+41,5010082400468.578,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,3.48e+41,6415309121345.901,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,5.22e+41,8214673498897.882,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,6.96e+41,9789769423634.766,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,1.1600000000000001e+42,13367373745529.045,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,1.74e+42,17116651556491.707,G
+NGC 1600,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,2.3200000000000002e+42,20398628389215.3,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,1,1.0,0.7,4.57e+40,1858898084782.9954,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,1,1.5,0.7,6.855e+40,2380281377776.4263,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,1,2.0,0.7,9.14e+40,2836680709821.182,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,3,1.0,0.7,1.371e+41,3632312241084.0522,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,3,1.5,0.7,2.0565e+41,4651102315128.287,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,3,2.0,0.7,2.742e+41,5542912842117.0625,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,10,1.0,0.7,4.5700000000000006e+41,7568532453950.44,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,10,1.5,0.7,6.855000000000001e+41,9691352637730.982,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+39,10,2.0,0.7,9.140000000000001e+41,11549589614152.033,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,1,1.0,0.7,4.5700000000000006e+41,7568532453950.44,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,1,1.5,0.7,6.855000000000001e+41,9691352637730.982,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,1,2.0,0.7,9.140000000000001e+41,11549589614152.033,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,3,1.0,0.7,1.3710000000000002e+42,14789015764000.527,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,3,1.5,0.7,2.0565000000000003e+42,18937035390405.44,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,3,2.0,0.7,2.7420000000000004e+42,22568055816722.75,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,10,1.0,0.7,4.5700000000000006e+42,30815397560210.062,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,10,1.5,0.7,6.855000000000001e+42,39458492943634.305,G
+NGC 193,conditional_unit_and_aperture,REXCESS,1e+40,10,2.0,0.7,9.140000000000001e+42,47024333684610.31,C
+NGC 3608,catalogue_parent,REXCESS,not_needed,1,1,0.6,2.15e+40,1182602341057.2922,G
+NGC 3608,catalogue_parent,REXCESS,not_needed,1,1,0.7,2.15e+40,1182602341057.2922,G
+NGC 3608,catalogue_parent,REXCESS,not_needed,1,1,0.8,2.15e+40,1182602341057.2922,G
+NGC 3608,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.6,2.15e+40,734838526998.5137,G
+NGC 3608,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.7,2.15e+40,734838526998.5137,G
+NGC 3608,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.8,2.15e+40,734838526998.5137,G
+NGC 4472,catalogue_parent,REXCESS,not_needed,1,1,0.6,4.25069e+43,120919400132244.9,C
+NGC 4472,catalogue_parent,REXCESS,not_needed,1,1,0.7,4.25069e+43,120919400132244.9,C
+NGC 4472,catalogue_parent,REXCESS,not_needed,1,1,0.8,4.25069e+43,120919400132244.9,C
+NGC 4472,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.6,4.25069e+43,172754762288962.3,C
+NGC 4472,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.7,4.25069e+43,172754762288962.3,C
+NGC 4472,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.8,4.25069e+43,172754762288962.3,C
+NGC 4552,catalogue_parent,REXCESS,not_needed,1,1,0.6,4.25069e+43,120919400132244.9,C
+NGC 4552,catalogue_parent,REXCESS,not_needed,1,1,0.7,4.25069e+43,120919400132244.9,C
+NGC 4552,catalogue_parent,REXCESS,not_needed,1,1,0.8,4.25069e+43,120919400132244.9,C
+NGC 4552,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.6,4.25069e+43,172754762288962.3,C
+NGC 4552,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.7,4.25069e+43,172754762288962.3,C
+NGC 4552,catalogue_parent,Lovisari15_all_lowz,not_needed,1,1,0.8,4.25069e+43,172754762288962.3,C
+NGC 4636,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.0027e+42,12313640966462.977,G
+NGC 4636,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.0027e+42,12313640966462.977,G
+NGC 4636,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.0027e+42,12313640966462.977,G
+NGC 4636,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.0027e+42,11660547326333.738,G
+NGC 4636,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.0027e+42,11660547326333.738,G
+NGC 4636,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.0027e+42,11660547326333.738,G
+NGC 5044,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.0521e+43,51441164959321.45,C
+NGC 5044,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.0521e+43,51441164959321.45,C
+NGC 5044,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.0521e+43,51441164959321.45,C
+NGC 5044,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.0521e+43,63265843067506.89,C
+NGC 5044,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.0521e+43,63265843067506.89,C
+NGC 5044,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.0521e+43,63265843067506.89,C
+NGC 507,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.40515e+43,61061284808989.16,C
+NGC 507,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.40515e+43,61061284808989.16,C
+NGC 507,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.40515e+43,61061284808989.16,C
+NGC 507,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.40515e+43,77906959350913.4,C
+NGC 507,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.40515e+43,77906959350913.4,C
+NGC 507,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.40515e+43,77906959350913.4,C
+NGC 5813,catalogue_direct,REXCESS,not_needed,1,1,0.6,3.0004e+42,23994113256133.01,G
+NGC 5813,catalogue_direct,REXCESS,not_needed,1,1,0.7,3.0004e+42,23994113256133.01,G
+NGC 5813,catalogue_direct,REXCESS,not_needed,1,1,0.8,3.0004e+42,23994113256133.01,G
+NGC 5813,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,3.0004e+42,25654930150502.82,G
+NGC 5813,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,3.0004e+42,25654930150502.82,G
+NGC 5813,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,3.0004e+42,25654930150502.82,G
+NGC 5846,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.1067e+42,13052977246080.158,G
+NGC 5846,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.1067e+42,13052977246080.158,G
+NGC 5846,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.1067e+42,13052977246080.158,G
+NGC 5846,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.1067e+42,12518510944579.223,G
+NGC 5846,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.1067e+42,12518510944579.223,G
+NGC 5846,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.1067e+42,12518510944579.223,G
+NGC 6269,catalogue_direct,REXCESS,not_needed,1,1,0.6,1.82441e+43,70790026285204.4,C
+NGC 6269,catalogue_direct,REXCESS,not_needed,1,1,0.7,1.82441e+43,70790026285204.4,C
+NGC 6269,catalogue_direct,REXCESS,not_needed,1,1,0.8,1.82441e+43,70790026285204.4,C
+NGC 6269,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,1.82441e+43,94006701183956.44,C
+NGC 6269,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,1.82441e+43,94006701183956.44,C
+NGC 6269,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,1.82441e+43,94006701183956.44,C
+NGC 6338,catalogue_direct,REXCESS,not_needed,1,1,0.6,2.53721e+43,86908395440747.67,C
+NGC 6338,catalogue_direct,REXCESS,not_needed,1,1,0.7,2.53721e+43,86908395440747.67,C
+NGC 6338,catalogue_direct,REXCESS,not_needed,1,1,0.8,2.53721e+43,86908395440747.67,C
+NGC 6338,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,2.53721e+43,119180398947893.1,C
+NGC 6338,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,2.53721e+43,119180398947893.1,C
+NGC 6338,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,2.53721e+43,119180398947893.1,C
+NGC 777,catalogue_direct,REXCESS,not_needed,1,1,0.6,4.0254e+42,28484447972327.508,G
+NGC 777,catalogue_direct,REXCESS,not_needed,1,1,0.7,4.0254e+42,28484447972327.508,G
+NGC 777,catalogue_direct,REXCESS,not_needed,1,1,0.8,4.0254e+42,28484447972327.508,G
+NGC 777,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.6,4.0254e+42,31695010358837.562,G
+NGC 777,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.7,4.0254e+42,31695010358837.562,G
+NGC 777,catalogue_direct,Lovisari15_all_lowz,not_needed,1,1,0.8,4.0254e+42,31695010358837.562,G

@@ -1,0 +1,20 @@
+{
+  "assumed_simulation_m500_msun": {
+    "C": 139999999999999.98,
+    "G": 13300000000000.0
+  },
+  "input_sha256": {
+    "buoyant_gravity_bias_2026-12-08/literature_inputs.json": "a67638cdcb25ccf8cccc79cdef8ec02549e3d6534d3be54f703221a70a709614",
+    "source_simulation_matching_2026-12-08/literature_inputs.json": "11f405dd62e9ad0b14f778b16faae85808b59b6156ad30192c6cf11849985ab4",
+    "source_simulation_matching_2026-12-08/mcxc_input_rows.csv": "a6e2b7b30f4b160ba97cfb1e756831295eed3684e3f3a66c22b269eb3143c403"
+  },
+  "nearest_mass_divider_m500_msun": 43150898020782.836,
+  "nearest_power_divider_erg_s": 2e+44,
+  "scope": "Descriptive proxy classification; unconfirmed X-ray units yield conditional ranges, not measured masses; no true ages assigned",
+  "sources": 44,
+  "xray_input_status_counts": {
+    "catalogue_direct": 32,
+    "catalogue_parent": 4,
+    "conditional_unit_and_aperture": 8
+  }
+}

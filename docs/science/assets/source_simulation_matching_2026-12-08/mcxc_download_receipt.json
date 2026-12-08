@@ -1,0 +1,7 @@
+{
+  "association_method": "Explicit inspected catalogue IDs; shared-parent associations labelled separately",
+  "full_catalogue_rows": 1743,
+  "full_download_sha256": "51e36f1f399e2d5acb4b6d3bc647188f0cb191420d7b1df1079be3aed63426b3",
+  "retained_distinct_halos": 33,
+  "url": "https://heasarc.gsfc.nasa.gov/FTP/heasarc/dbase/tdat_files/heasarc_mcxc.tdat.gz"
+}

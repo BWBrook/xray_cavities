@@ -1,11 +1,33 @@
 # Current Status
 
-Updated 8 December 2026 with the buoyant-age gravity/source audit, full-loss
-radio/literature overlays and Patrick's peak-selection response.
+Updated 8 December 2026 with observed-source regime matching, the buoyant-age
+gravity/source audit, full-loss radio/literature overlays and Patrick's
+peak-selection response.
 RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Observed source regime matching, 8 December
+
+Stas requested approximate halo masses from X-ray luminosities and jet
+powers from radio scalings, to choose the nearest of the four simulations.
+The published masses for the exact C/G halo IDs are 2e14/1.9e13 solar masses.
+Using an explicit M500 = 0.7 M_halo approximation and MCXC L500-based masses,
+29 of the 36 catalogue-associated sources lie nearer C and seven nearer G.
+Four of those associations are shared parent halos, not galaxy-corona
+measurements. Eight further objects have conditional mass ranges because
+the original C10 X-ray unit/aperture cannot be used as a verified L500 input.
+
+Willott f = 10, using measured low-frequency emission where available,
+assigns 23 C-LO, six C-HI, six G-LO and one G-HI among the 36. The 24 parent
+objects give 17 C-LO, six C-HI and one G-LO. Cavagnolo's radio calibration
+instead gives nine C-LO and 14 C-HI in that parent subset. Thus C-LO is a
+useful main reference under the f = 10 choice, not a calibration-independent
+description of the sample. Nearest labels are not true power or age
+measurements; many objects lie outside our power bracket. Sixteen new tests
+pass. [All 44 source rows, figure and assumptions](../science/source_simulation_matching_2026-12-08.md) |
+[Handover and missing global luminosities](logs/2026-12-08-observed-sources-and-simulation-regimes.md).
 
 ## Buoyant-age gravity and source audit, 8 December
 
