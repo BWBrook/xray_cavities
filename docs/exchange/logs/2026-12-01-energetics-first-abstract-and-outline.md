@@ -65,3 +65,15 @@ their fixed-emission baseline. A cited paragraph is now in the manuscript
 discussion. The [radio-comparison handover](2026-12-07-cavity-power-radio-bias-comparison.md)
 records the distinction between the aggregate f-factor, tracer membership
 and the non-radiating particle energy fraction.
+
+## 8 December approval and presentation direction
+
+Stas approves the working section order, with a concluding section after
+the discussion. He finds the detailed prose too dense for an astrophysics
+paper and requests a science-led rewrite, using first-authored papers by
+Shabala, Yates-Jones, Cavagnolo and Birzan as structural and presentation
+examples. This is approval of the outline, not the existing abstract or
+paragraphs. Keep energy -> dynamical clocks -> X-ray recovery, with the
+short radio-power comparison in the discussion. The [supervisor handover](2026-12-08-approved-outline-and-writing-direction.md)
+records six cited examples, concrete writing guidance and the requested
+next draft for Barry. Detailed numerical qualifications remain in force.

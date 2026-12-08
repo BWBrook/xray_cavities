@@ -1,12 +1,27 @@
 # Current Status
 
-Updated 8 December 2026 with the expanded two-page science brief, observed-source
-regime matching, the buoyant-age gravity/source audit, full-loss radio/
-literature overlays and Patrick's peak-selection response.
+Updated 8 December 2026 with Stas's outline approval and writing direction,
+the expanded two-page science brief, observed-source regime matching, the
+buoyant-age gravity/source audit, full-loss radio/literature overlays and
+Patrick's peak-selection response.
 RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Approved outline and writing direction, 8 December
+
+Stas approves the working sections: introduction; simulations/reference;
+native enthalpy; dynamical ages/powers; X-ray recovery; discussion; conclusions.
+The current detailed prose is too dense and should be rewritten as a
+science-led astrophysics article. Six first-author examples by Shabala,
+Yates-Jones, Cavagnolo and Birzan were reviewed for structure and presentation.
+Barry should draft around physical questions, figures, selected quantitative
+results and interpretation, moving exhaustive checks to supporting material.
+Consequential numerical and methodological limitations must remain visible.
+The order remains energy -> clocks -> projection; other authors' approval
+and a completed manuscript rewrite are not implied.
+[Supervisor update and cited writing examples](logs/2026-12-08-approved-outline-and-writing-direction.md).
 
 ## Two-page science brief, 8 December
 
@@ -105,7 +120,7 @@ Patrick confirmed the registered relative-improvement criteria for adoption; the
 
 The two-cut X-ray ellipses are developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick’s confirmation of the adoption rule is pending before the method is sealed for the 36 comparison images and 12 controls. The registered report now includes signed bias, scatter, and the 48 sides inside the aperture. [Development figure, results and question for Patrick](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
 
-The 19-output tracer sweep needs native pressure and tracer. The first possible site check is Monday 14 December after maintenance. Its staged wrapper runs the G-HI/20 reader twice to fresh paths, records site versions and checks byte identity before the other 18 reads. Claude’s axial threshold sweep is complete. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Barry, Stas and Patrick still need to agree on the paper’s lead before section drafting. [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
+The 19-output tracer sweep needs native pressure and tracer. The first possible site check is Monday 14 December after maintenance. Its staged wrapper runs the G-HI/20 reader twice to fresh paths, records site versions and checks byte identity before the other 18 reads. Claude’s axial threshold sweep is complete. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Stas has now approved the working section order and requested a clearer main-text draft; see the 8 December direction above. This records his approval, not a joint decision by all authors on every aspect of emphasis or authorship. [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
 
 ## Supervisor request: radio-power relation bias, 7 December
 

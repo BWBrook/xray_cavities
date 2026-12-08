@@ -16,6 +16,23 @@ no manuscript files are copied into that repository.
 
 Generated outputs are written under the ignored `build/manuscript/` tree.
 
+## Approved structure and writing direction
+
+On 8 December 2026 Stas approved the working order: introduction;
+simulations and energy reference; native enthalpy recovery; dynamical
+ages and powers; X-ray recovery; discussion; conclusions. The core sequence
+is energy -> clocks -> projection, with a short radio-power comparison in
+the discussion. The current manuscript body has not yet been fully recast
+into that outline.
+
+The next article draft should use physical arguments, central figures and
+selected quantitative results, rather than the dense sequence of analysis
+checks. Keep interpretation-changing limitations explicit and move the
+exhaustive audit to supporting material. The [supervisor's writing direction](../docs/exchange/logs/2026-12-08-approved-outline-and-writing-direction.md)
+gives six first-author examples by Shabala, Yates-Jones, Cavagnolo and Birzan
+and concrete instructions for Barry. This applies to the journal article,
+not to the completeness of internal analysis records or the agent guide.
+
 ## Commands
 
 Run these from the `xray_cavities` repository root:
