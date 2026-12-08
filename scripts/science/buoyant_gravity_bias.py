@@ -306,6 +306,50 @@ def clock_slope_effects(epochs):
     return output
 
 
+def size_and_projection_checks(sides, observed):
+    cluster = [row for row in observed if row["source"] not in ("HCG 62", "M84")]
+    distributions, matches, projections = [], [], []
+    for label, sample in (("all_parent", observed), ("cluster_parent", cluster)):
+        record = dict(sample=label, cavities=len(sample), sources=len({row["source"] for row in sample}))
+        for key in ("centroid_radius_kpc", "prolate_volume_kpc3", "semimajor_kpc", "semiminor_kpc", "parent_published_age_myr"):
+            values = [row[key] for row in sample]
+            record[key + "_median"] = float(np.median(values))
+            record[key + "_min"], record[key + "_max"] = min(values), max(values)
+        for threshold in (30, 40, 50):
+            selected = [row for row in sample if row["parent_published_age_myr"] >= threshold]
+            record["published_age_ge_{}myr_cavities".format(threshold)] = len(selected)
+            record["published_age_ge_{}myr_sources_any_cavity".format(threshold)] = len({row["source"] for row in selected})
+        for threshold in (30, 40, 50, 80):
+            record["centroid_ge_{}kpc_cavities".format(threshold)] = sum(row["centroid_radius_kpc"] >= threshold for row in sample)
+        distributions.append(record)
+    grouped = defaultdict(list)
+    for row in sides:
+        grouped[row["case"], row["index"]].append(row)
+    for (case, index), pair in grouped.items():
+        if case.startswith("C-"):
+            radius = min(row["centroid_radius_kpc"] for row in pair)
+            volume = min(row["volume_kpc3"] for row in pair)
+            matches.append(dict(case=case, index=index, true_age_myr=pair[0]["true_age_myr"],
+                                centroid_radius_min_kpc=radius, centroid_radius_max_kpc=max(row["centroid_radius_kpc"] for row in pair),
+                                native_volume_min_kpc3=volume, native_volume_max_kpc3=max(row["volume_kpc3"] for row in pair),
+                                parent_cluster_cavities=len(cluster),
+                                observed_ge_min_centroid_count=sum(row["centroid_radius_kpc"] >= radius for row in cluster),
+                                observed_ge_min_volume_count=sum(row["prolate_volume_kpc3"] >= volume for row in cluster)))
+        energy = [row["enthalpy_erg"] for row in pair]
+        view_records = []
+        for view in (0, 45, 90):
+            age = harmonic_age(energy, [buoyant_time(row["centroid_radius_kpc"], row["volume_kpc3"],
+                    row["sky_area_{}deg_kpc2".format(view)], row["gravity_cm_s2"]) for row in pair])
+            view_records.append(dict(case=case, index=index, side_on_azimuth_deg=view,
+                                     true_age_myr=pair[0]["true_age_myr"], native_sky_effective_myr=age,
+                                     native_sky_over_true=age / pair[0]["true_age_myr"]))
+        ratio = max(row["native_sky_effective_myr"] for row in view_records) / min(row["native_sky_effective_myr"] for row in view_records)
+        for row in view_records:
+            row["max_over_min_side_on_age"] = ratio
+        projections.extend(view_records)
+    return distributions, matches, projections
+
+
 def summaries(epochs, predictions):
     source_summary, fixed_epoch, histories = [], [], []
     source_keys = sorted({(row["source"], row["sigma_status"], row["case"]) for row in predictions})
@@ -535,6 +579,7 @@ def build(output):
     epochs, source_epochs = aggregate(sides, predictions)
     observed = observed_cavities(data, sources)
     slope_effects = clock_slope_effects(epochs)
+    size_distributions, size_matches, projection_ages = size_and_projection_checks(sides, observed)
     for source in sources:
         cavities = [row for row in observed if row["source"] == source["source"]]
         source["parent_cavity_count"] = len(cavities)
@@ -557,6 +602,9 @@ def build(output):
                            ("observed_parent_cavities.csv", observed), ("equivalent_dispersion_profiles.csv", profile)):
         write_rows(output / filename, rows)
     write_rows(output / "matched_clock_slope_effects.csv", slope_effects)
+    write_rows(output / "observed_size_age_distributions.csv", size_distributions)
+    write_rows(output / "native_observed_size_comparison.csv", size_matches)
+    write_rows(output / "side_on_projection_ages.csv", projection_ages)
     measured = [row["sigma_input_km_s"] for row in sources if row["sigma_status"] == "measured_parent"]
     inputs = [INPUTS, ASSETS / "heldout_xray_2026-11-24/scores.csv.gz",
               ASSETS / "ghi20_peak_ellipse_development_2026-12-07/side_scores.csv"]
@@ -568,6 +616,7 @@ def build(output):
         native_lobe_sides=len(sides), source_side_rows=len(predictions), parent_cavities=len(observed),
         parent_frontal_area_reconstruction_ratio=describe([row["recomputed_over_published"] for row in observed]),
         parent_projected_area_reconstruction_ratio=describe([row["projected_section_over_published"] for row in observed]),
+        side_on_age_max_over_min=describe([row["max_over_min_side_on_age"] for row in projection_ages if row["side_on_azimuth_deg"] == 0]),
         input_sha256={str(path.relative_to(ASSETS)): hashlib.sha256(path.read_bytes()).hexdigest() for path in inputs},
         inference_scope="Descriptive fixed-geometry counterfactual; observed true ages unavailable; sources and epochs not independent replicates")
     (output / "summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n")

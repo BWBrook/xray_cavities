@@ -38,6 +38,16 @@
     "p84_ratio": 1.0383828823168557,
     "std_log10_ratio": 0.02134698141156991
   },
+  "side_on_age_max_over_min": {
+    "count": 19,
+    "max_ratio": 1.0798938893853638,
+    "median_log10_ratio": 0.009911781733773358,
+    "median_ratio": 1.0230851518190187,
+    "min_ratio": 1.0066840504043877,
+    "p16_ratio": 1.0137241435681696,
+    "p84_ratio": 1.0377064428995568,
+    "std_log10_ratio": 0.006852199665954417
+  },
   "simulated_case_ages": 19,
   "source_side_rows": 1672,
   "source_status_counts": {

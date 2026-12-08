@@ -26,7 +26,14 @@ values are not confirmed updated C10 inputs. Measured source inputs give
 0.0532 dex age variation at fixed geometry; identical defaults artificially
 suppress this variation. A replay of 49 parent ages supports projected sky
 area rather than frontal area for that table, pending method review.
-All 18 focused tests pass; five figures were inspected. Frozen NAT-15 clocks
+The follow-up size check finds median projected centroid radius 23 kpc in
+45 cluster-parent cavities, with 7 at least 50 kpc out. Their median quoted
+buoyant age is 42 Myr, not a known true age; sizes do not establish that most
+belong to our 40-50 Myr bins. All three existing azimuths remain side-on;
+sky-area buoyant times vary by median 2.3%, maximum 8.0%, not a test of
+inclination toward the jet axis. Frontal area faces the motion; side-on sky
+area is the longer silhouette, not an interchangeable physical drag area.
+All 20 focused tests pass; five figures were inspected. Frozen NAT-15 clocks
 are unchanged. [Results, source tables and plots](../science/buoyant_gravity_bias_2026-12-08.md) ·
 [Review and missing-input handover](logs/2026-12-08-buoyant-gravity-bias-and-source-audit.md).
 

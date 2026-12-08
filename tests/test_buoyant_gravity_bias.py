@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts/science"))
 from buoyant_gravity_bias import (
     INPUTS, aggregate, buoyant_time, clock_slope_effects, describe, harmonic_age, literature_sources,
     native_sides, observed_cavities, sigma_equivalent, source_side_predictions,
-    stellar_gravity, summaries,
+    stellar_gravity, summaries, size_and_projection_checks,
 )
 
 
@@ -149,6 +149,25 @@ class InputProvenanceTest(unittest.TestCase):
             if row["method"] == "sigma295":
                 other = lookup[row["environment"], row["index"], row["radio_coordinate"], "sigma280"]
                 self.assertAlmostEqual(row["clock_only_slope_change"], other["clock_only_slope_change"], places=13)
+
+    def test_cluster_size_audit_keeps_cavity_and_source_counts_separate(self):
+        distributions, matches, _ = size_and_projection_checks(self.sides, observed_cavities(self.data, self.sources))
+        cluster = next(row for row in distributions if row["sample"] == "cluster_parent")
+        self.assertEqual((cluster["cavities"], cluster["sources"]), (45, 22))
+        self.assertEqual(cluster["centroid_radius_kpc_median"], 23)
+        self.assertEqual(cluster["published_age_ge_50myr_cavities"], 21)
+        self.assertEqual(cluster["published_age_ge_50myr_sources_any_cavity"], 11)
+        self.assertEqual(cluster["centroid_ge_50kpc_cavities"], 7)
+        self.assertEqual(len(matches), 10)
+
+    def test_sky_projections_are_three_side_on_azimuths_not_inclinations(self):
+        _, _, views = size_and_projection_checks(self.sides, observed_cavities(self.data, self.sources))
+        self.assertEqual(len(views), 57)
+        self.assertEqual({row["side_on_azimuth_deg"] for row in views}, {0, 45, 90})
+        zero = {(row["case"], row["index"]): row for row in views if row["side_on_azimuth_deg"] == 0}
+        for row in self.epochs:
+            self.assertAlmostEqual(zero[row["case"], row["index"]]["native_sky_effective_myr"] /
+                                   row["native_sky_effective_myr"], 1, places=12)
 
 
 if __name__ == "__main__":

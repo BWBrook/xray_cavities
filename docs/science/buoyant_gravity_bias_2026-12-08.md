@@ -244,6 +244,72 @@ paper's canonical clock convention.
 
 ![Drag-area sensitivity](assets/buoyant_gravity_bias_2026-12-08/drag_area_sensitivity.png)
 
+## Frontal area, sky area and available projections
+
+For an ideal prolate lobe with long semi-axis a parallel to its motion and
+transverse semi-axis b, the physical frontal section is pi b^2, whereas its
+side-on sky silhouette is pi a b. Keeping R, V and g fixed, replacing the
+former by the latter lengthens the buoyant time by sqrt(a/b). This is an
+area-convention substitution, not a change in the actual gravitational
+acceleration or source age. The native irregular-lobe sections are measured
+directly rather than fitted as ellipses.
+
+Projection affects the apparent geometry. If inclination i is measured
+from the line of sight, the ideal prolate silhouette is
+
+$$
+S_{\rm sky}(i)=\pi b\sqrt{a^2\sin^2 i+b^2\cos^2 i}.
+$$
+
+It is pi a b side-on and pi b^2 looking along the axis; the apparent
+centroid distance also changes, R_projected = R sin(i). The physical frontal
+area for axial motion does not change because an observer changes position.
+Using a sky silhouette directly as S is therefore not the same as inferring
+the physical frontal area from an observed ellipse and an inclination model.
+
+There are 57 retained paired tracer/X-ray projections: three azimuths at
+each of 19 case-ages. Their 0/45/90-degree labels rotate around the jet axis;
+all have the jets in the sky plane. They do not sample i toward zero.
+Using all three archived tracer sky areas with the same native R, V and g
+changes the bipolar buoyant time by median max/min = 1.0231 and maximum
+1.0799. Thus azimuthal asymmetry is a 2.3% median, 8.0% worst sensitivity
+here, not a test showing arbitrary inclinations are unimportant. The native
+frontal section and axial-union silhouette are separately available in the
+original clock archive; no rerun is needed to compare those definitions.
+[All 57 side-on ages](assets/buoyant_gravity_bias_2026-12-08/side_on_projection_ages.csv)
+
+## Do observed sizes select the late snapshots?
+
+Stas suggested that most observed bubbles may be large enough that the
+late cluster clock behaviour is more appropriate. The reconstructable
+cluster parent subset has 45 cavities in 22 systems, excluding HCG 62 and
+M84 but retaining the cluster-centre M87. Its median published buoyant age
+is 42 Myr; 24/45 have quoted ages at least 40 Myr and 21/45 at least
+50 Myr. Eleven of the 22 systems contain at least one cavity in the latter
+group. These model ages do not supply the true ages needed to choose a
+true-age simulation bin.
+
+The median projected centroid distance is 23 kpc, the median semi-major
+axis 15 kpc, and the median prolate volume 4,126 kpc^3. Only 7/45 centroids
+are at least 50 kpc from the nucleus. At 50 Myr the native C-HI lobes have
+centroid distances 103-107 kpc and volumes about 4.0e5 kpc^3 per side;
+only two parent cavities reach even the smaller of those distances or
+volumes. C-LO/50 is more comparable in volume, about 7.5e3 kpc^3 per side,
+but its centroids are still 51-53 kpc out. Nineteen observed cavities reach
+the smaller C-LO volume, while only seven reach its smaller centroid radius.
+
+The largest old systems, such as MS 0735 and Hydra A's outer cavities,
+are relevant to the late-snapshot hypothesis. The observed distribution
+does not establish that *most* cavities should be represented by our
+40-50 Myr outputs, especially C-HI. Radius, volume, jet power, atmosphere,
+inclination and detectability should be matched together. Projected
+distances are lower bounds on true distances, so these comparisons are
+descriptive rather than an age inversion. Missing original C10 input
+geometry still prevents this check for all added ellipticals.
+[Observed distributions](assets/buoyant_gravity_bias_2026-12-08/observed_size_age_distributions.csv) |
+[Size comparisons to each native cluster epoch](assets/buoyant_gravity_bias_2026-12-08/native_observed_size_comparison.csv) |
+[Published cavity definitions](https://arxiv.org/pdf/astro-ph/0605323)
+
 ## Interpretation and remaining inputs
 
 The simulations show a systematic age excess even with the initial gravity
@@ -275,7 +341,7 @@ power table.
 The script verifies the 19-epoch/38-side/114-sky-area cohort, reproduces the
 archived side and effective native buoyant clocks to 1e-12 relative, checks
 the analytic gravity identity, and reconstructs every archived native
-matched radio slope. All 18 focused tests and the eight existing radio-overlay
+matched radio slope. All 20 focused tests and the eight existing radio-overlay
 tests passed. Five PNGs were visually inspected and checked for nonblank
 pixels. Input hashes are in [summary.json](assets/buoyant_gravity_bias_2026-12-08/summary.json).
 The local modern Python ran the numerical tests; the installed Anaconda
