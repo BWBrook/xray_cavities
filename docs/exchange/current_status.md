@@ -1,10 +1,34 @@
 # Current Status
 
-Updated 8 December 2026 with the full-loss radio/literature overlays and
-Patrick's peak-selection response. RAD-02 is supported. NAT-17 remains provisional.
+Updated 8 December 2026 with the buoyant-age gravity/source audit, full-loss
+radio/literature overlays and Patrick's peak-selection response.
+RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Buoyant-age gravity and source audit, 8 December
+
+The new diagnostic separates terminal-clock error, gravity approximation
+and drag-area convention on the retained 19 native case-ages. At 30 Myr,
+native effective buoyant ages are 55.6/94.2 Myr for C-HI/C-LO and 95.0/52.0
+for G-HI/G-LO. A 295-km/s stellar-gravity substitution changes these to
+65.9/100.9 and 90.2/36.1 Myr. These are not stellar dispersions measured
+in the simulations. The original clock steepens all five cluster high/low
+radio-power slopes but flattens all four group slopes. The cluster sign
+changes at late times under some gravity/area conventions; do not assume
+that age bias universally reinforces the enthalpy-driven flattening.
+
+The 44-source named union has 11 measured and 13 default parent dispersions,
+5 scaled-sound systems and 15 unconfirmed added adoptions. The supplied C10
+power table does not contain the missing per-cavity age inputs. Parent
+values are not confirmed updated C10 inputs. Measured source inputs give
+0.0532 dex age variation at fixed geometry; identical defaults artificially
+suppress this variation. A replay of 49 parent ages supports projected sky
+area rather than frontal area for that table, pending method review.
+All 18 focused tests pass; five figures were inspected. Frozen NAT-15 clocks
+are unchanged. [Results, source tables and plots](../science/buoyant_gravity_bias_2026-12-08.md) ·
+[Review and missing-input handover](logs/2026-12-08-buoyant-gravity-bias-and-source-audit.md).
 
 ## Full-loss radio and literature overlays, 8 December
 

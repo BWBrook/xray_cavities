@@ -1,5 +1,12 @@
 # Three cavity clocks on native lobe geometry
 
+**8 December follow-up:** the [gravity and drag-area audit](buoyant_gravity_bias_2026-12-08.md)
+holds these native measurements fixed, substitutes documented measured and
+assumed stellar-gravity inputs, and tests a separate side-on sky-area
+convention. It also separates their high/low-power slope effects. The
+original numerical results below remain unchanged; the new sensitivities
+are not substituted for the frozen NAT-15 measurement.
+
 All three clocks gave ages longer than the elapsed source age on every one of 38 lobe sides. Even with the simulated pressure and volume supplied, the median bipolar powers were **20.1% of mean jet delivery for sound crossing, 25.4% for buoyant rise and 9.3% for refill**. These medians give equal weight to each of the 19 case-ages. The jets were active over the measured histories, and the four runs each provide one realisation. [All side ages and powers](assets/native_clocks_2026-11-28/side_clocks.csv) · [Bipolar powers, true-age controls and delivery](assets/native_clocks_2026-11-28/bipolar_powers.csv)
 
 | Native clock | Effective age / true age, median (range) | Bipolar power / mean delivery, median (range) |

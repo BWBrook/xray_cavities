@@ -1,0 +1,50 @@
+{
+  "inference_scope": "Descriptive fixed-geometry counterfactual; observed true ages unavailable; sources and epochs not independent replicates",
+  "input_sha256": {
+    "buoyant_gravity_bias_2026-12-08/literature_inputs.json": "a67638cdcb25ccf8cccc79cdef8ec02549e3d6534d3be54f703221a70a709614",
+    "cavity_power_radio_literature_2026-12-08/full_loss_tracks.csv": "c13aa3f4106cdd8af280aff6b350d628bb5780a1d3e2e1a7edf023061d66b478",
+    "cavity_power_radio_literature_2026-12-08/matched_slopes.csv": "8b87d8df55bf2d97993c5ae27533c4298184dc202f1cb2cf3c77f0e955e393af",
+    "ghi20_peak_ellipse_development_2026-12-07/side_scores.csv": "a6c51cbf1fcf2b61e3f5072b356216390ee4c0ba8b23c2c07cc755a3517220bf",
+    "heldout_xray_2026-11-24/scores.csv.gz": "20d7211cad3ce6e88a13d1502de790d1fa5b4dae37acef54ef3b97c294e8cc7e",
+    "native_clocks_2026-11-28/bipolar_powers.csv": "0fa1fc1510ffcd6771182bc4f99b1c23d777e425bc482b03de706ddd9de72f35",
+    "native_clocks_2026-11-28/initial_atmospheres.csv": "898b7ab09d82b1513689ed8224d580b470f93247cbb0598fa87dccdb15f0c887",
+    "native_clocks_2026-11-28/side_clocks.csv": "466e4101cebc4816d80aa97066a597a3bde5cef399ecfd25647e7d9b7201ccb1"
+  },
+  "measured_input_std_log10_sigma": 0.05320753246742166,
+  "measured_sigma_range_km_s": [
+    222.0,
+    341.0
+  ],
+  "named_source_entries": 45,
+  "native_lobe_sides": 38,
+  "parent_cavities": 49,
+  "parent_frontal_area_reconstruction_ratio": {
+    "count": 49,
+    "max_ratio": 1.0498712407607473,
+    "median_log10_ratio": -0.08066339545129823,
+    "median_ratio": 0.8304942014794947,
+    "min_ratio": 0.6387864884232891,
+    "p16_ratio": 0.7225233186221995,
+    "p84_ratio": 0.9418116474153244,
+    "std_log10_ratio": 0.05613951359189645
+  },
+  "parent_projected_area_reconstruction_ratio": {
+    "count": 49,
+    "max_ratio": 1.177140127094907,
+    "median_log10_ratio": 0.0023785383746062335,
+    "median_ratio": 1.0054918120195078,
+    "min_ratio": 0.8482685256897093,
+    "p16_ratio": 0.9669176095526363,
+    "p84_ratio": 1.0383828823168557,
+    "std_log10_ratio": 0.02134698141156991
+  },
+  "simulated_case_ages": 19,
+  "source_side_rows": 1672,
+  "source_status_counts": {
+    "assumed_parent": 13,
+    "measured_parent": 11,
+    "scaled_sound": 5,
+    "undocumented": 15
+  },
+  "unique_named_sources": 44
+}

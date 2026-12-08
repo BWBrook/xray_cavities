@@ -1,0 +1,45 @@
+source,alias,in_b08_parent,in_c10_table,sigma_status,sigma_input_km_s,sigma_error_km_s,input_provenance,c10_fm,c10_poorly_confined,c10_new_fit_excluded,c10_table_pcav_1e42_erg_s,c10_updated_sigma_confirmed,observed_true_age_myr,parent_cavity_count,published_parent_age_min_myr,published_parent_age_max_myr,recomputed_sky_area_parent_age_min_myr,recomputed_sky_area_parent_age_max_myr
+A1795,,True,False,measured_parent,294.0,10.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,1,37.0,37.0,38.49414418300459,38.49414418300459
+A2052,,True,False,measured_parent,259.0,11.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,10,19.0,9.860397912653065,18.37610923751352
+A2199,,True,False,measured_parent,302.0,4.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,32.0,38.0,31.798109777506976,36.94875803906471
+A2597,,True,False,measured_parent,222.0,18.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,66.0,68.0,68.37344321732651,68.37344321732652
+A262,,True,False,measured_parent,255.0,8.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,16.0,17.0,17.977352544410373,20.01138216061342
+A4059,,True,False,measured_parent,296.0,49.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,35.0,42.0,33.823817516394946,43.209365479272186
+Centaurus,,True,False,measured_parent,257.0,6.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,7.0,13.0,7.385617259843947,13.535240510782149
+Hydra A,,True,False,measured_parent,322.0,20.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,4,51.0,170,51.336747266416616,171.18047645581416
+M84,NGC 4374,True,True,measured_parent,298.0,2.0,Rafferty 2006 Table 1 and its default-dispersion footnote,A,False,False,5.03,False,,2,4.0,5.0,3.3930741027588374,4.439979570041888
+M87,,True,False,measured_parent,341.0,3.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,4.0,4.0,3.9229474865845018,4.257910182223126
+Perseus,,True,False,measured_parent,247.0,10.0,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,4,11.0,100,11.347547219323173,100.27810700507234
+2A 0335+096,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,54.0,110,53.77629847392986,114.2105447292668
+A133,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,1,51.0,51.0,49.09883076519772,49.09883076519772
+A1835,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,27.0,41.0,27.973276932231904,39.57828403316831
+A478,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,18.0,18.0,18.200366587245227,18.200366587245227
+Cygnus A,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,78.0,85.0,78.23672860419755,85.0029606750758
+HCG 62,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,15.0,16.0,14.592863871023676,15.673771498907605
+MACS J1423.8+2404,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,25.0,28.0,25.94608742301044,28.416153176279586
+MKW 3S,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,1,120,120,117.45457272664689,117.45457272664689
+MS 0735.6+7421,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,260,330,269.6970385000889,318.17758722956177
+RBS 797,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,34.0,50,35.69562218586541,50.12602075539249
+Sersic 159/03,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,38.0,42.0,36.64237087241426,39.96606507221366
+Zw 2701,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,72.0,78.0,73.1156746086747,77.02904991570873
+Zw 3146,,True,False,assumed_parent,295.0,,Rafferty 2006 Table 1 and its default-dispersion footnote,,,,,False,,2,68.0,100,68.61770200421256,102.84264080804569
+IC 4296,,False,True,scaled_sound,,,Cavagnolo 2010 section 4.3: v = 0.65 cs,B,True,True,3.87,False,,0,,,,
+NGC 315,,False,True,scaled_sound,,,Cavagnolo 2010 section 4.3: v = 0.65 cs,B,True,True,6.58,False,,0,,,,
+NGC 4261,,False,True,scaled_sound,,,Cavagnolo 2010 section 4.3: v = 0.65 cs,B,True,True,0.91,False,,0,,,,
+NGC 4782,,False,True,scaled_sound,,,Cavagnolo 2010 section 4.3: v = 0.65 cs,B,True,True,2.43,False,,0,,,,
+NGC 7626,,False,True,scaled_sound,,,Cavagnolo 2010 section 4.3: v = 0.65 cs,B,True,True,0.39,False,,0,,,,
+NGC 1316,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,1.11,False,,0,,,,
+NGC 1553,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,C,False,True,0.98,False,,0,,,,
+NGC 1600,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,1.87,False,,0,,,,
+NGC 193,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,A,False,False,9.99,False,,0,,,,
+NGC 3608,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,C,False,True,0.05,False,,0,,,,
+NGC 4472,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,A,False,False,0.53,False,,0,,,,
+NGC 4552,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,A,False,False,0.53,False,,0,,,,
+NGC 4636,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,2.76,False,,0,,,,
+NGC 5044,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,4.18,False,,0,,,,
+NGC 507,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,19.9,False,,0,,,,
+NGC 5813,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,A,False,False,3.97,False,,0,,,,
+NGC 5846,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,0.88,False,,0,,,,
+NGC 6269,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,C,False,True,1.54,False,,0,,,,
+NGC 6338,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,B,False,False,11.0,False,,0,,,,
+NGC 777,,False,True,undocumented,,,Cavagnolo 2010 cites unpublished gE input analyses,C,False,True,4.08,False,,0,,,,
