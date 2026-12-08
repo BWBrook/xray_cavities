@@ -1,0 +1,93 @@
+{
+  "coverage": {
+    "C-HI": {
+      "raw_rows": 150,
+      "raw_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "retained_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    },
+    "C-LO": {
+      "raw_rows": 150,
+      "raw_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "retained_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    },
+    "G-HI": {
+      "raw_rows": 150,
+      "raw_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "retained_snapshot_indices": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "G-LO": {
+      "raw_rows": 150,
+      "raw_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "retained_snapshot_indices": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ]
+    }
+  },
+  "cross_frequency_alpha": 0.8,
+  "input_sha256": {
+    "cavity_power_radio_bias_2026-12-07/cavagnolo_comparison.csv": "860f408c23d8689988a93622971fab959bd0146abd65a3e2b6974a77ae8445cb",
+    "cavity_power_radio_bias_2026-12-07/staged_tracks.csv": "5bf2d41b2b9f59b0caff1139be222eaa3966a4e803dce51fb4ed01a8f49e5dbc",
+    "four_case_selected_age_observables_2026-08-26/completed_pair_2/G-LO-radio/radio_view_luminosity.csv": "432ac576bcf16c40c3c67802322da57c9e117acbd78983df39b12a4a281d6da1",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_final/C-LO/radio_view_luminosity.csv": "9c669a93149ff0b4ca8f2ceb6ac9c785cb55f8abca6cc6e5b633a6cc21e40dbb",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_pair_1/C-HI/radio_view_luminosity.csv": "0f6bda69f1b4d09ed6df2ab6c9027c14c9a64488ab7c119295437c7e85c04728",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_pair_1/G-HI/radio_view_luminosity.csv": "4d68dac6887936ce4b581f55d2d977bb9309e171df257fe65a07b41609454755"
+  },
+  "redshift": 0.05,
+  "retained_case_ages": 19,
+  "spectral_index_range": [
+    0.6014033382485897,
+    0.6247583861752251
+  ],
+  "view": "45deg",
+  "willott_f_range_is_confidence_interval": false,
+  "willott_f_values": [
+    1,
+    10,
+    20
+  ]
+}

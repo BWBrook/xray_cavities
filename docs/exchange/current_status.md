@@ -1,10 +1,27 @@
 # Current Status
 
-Updated 7 December 2026 after Claude’s radio and pressure reviews and Patrick’s
-scope response. RAD-02 is supported. NAT-17 remains provisional.
+Updated 8 December 2026 with the full-loss radio/literature overlays and
+Patrick's peak-selection response. RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## Full-loss radio and literature overlays, 8 December
+
+The plotted radio coordinate can use archived full-loss PRAiSE2 spectra.
+The common radio set has 19 retained case-ages at nominal 10-Myr intervals,
+not every annual fluid output; G-HI/50 remains excluded. New figures retain
+all five power estimators and overlay Cavagnolo and Willott at rest 151 MHz
+and 1.4 GHz. Cross-frequency literature curves assume alpha = 0.8; a companion
+shows only each relation at its native frequency. Willott f = 1-20 is a
+normalisation family, not an uncertainty confidence band or measured f(Q).
+
+Native 4pV/buoyant powers are 1.04-1.86 dex below the 1.4-GHz Cavagnolo mean,
+while actual mean delivery is itself 0.59-1.37 dex below it at the adopted
+radio normalisation. Do not assign that whole offset to cavity bias. The
+eight focused tests pass and the existing rest-1.4-GHz comparison is reproduced.
+[Plots, equations and assumptions](../science/full_loss_radio_literature_overlays_2026-12-08.md) ·
+[Handover](logs/2026-12-08-full-loss-radio-literature-overlays.md).
 
 ## Patrick's ellipse peak-selection response, 8 December
 

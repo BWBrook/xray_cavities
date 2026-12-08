@@ -23,6 +23,16 @@ Willott et al.’s 151-MHz relation has slope 6/7 (0.857) and an adjustable norm
 
 For Cavagnolo et al. we use native 4pV/buoyant power and the full-loss spectrum. Their reference is $\log_{10}(Q_{\rm cav}/10^{42})=a\log_{10}(\nu L_\nu/10^{40})+b$, with both powers in erg/s. We interpolated the archived spectrum linearly in log luminosity and log emitted frequency to rest-frame 1.4 GHz and 327 MHz. Across the 19 outputs the native powers lie **1.04–1.86 dex below** the 1.4-GHz fit ($a=0.75\pm0.14$, $b=1.91$), and **0.41–1.22 dex below** the 200–400 MHz fit at interpolated 327 MHz ($a=0.64\pm0.09$, $b=1.54$). These are vertical residuals at the adopted radio normalisation. The published scatters of 0.78 and 0.61 dex measure orthogonal distances. Four simulated histories with known lobe pressures and volumes cannot establish a population slope or the origin of an offset from those fits. The paper reports formal agreement of its slopes with Willott within the uncertainties. [Per-output spectrum, power and residual](assets/cavity_power_radio_bias_2026-12-07/cavagnolo_comparison.csv) · [Cavagnolo et al. (2010), equations 1–2](https://arxiv.org/pdf/1006.5699)
 
+## Full-loss overlay follow-up, 8 December
+
+The archived particle spectra also support plots with full losses rather
+than this figure's lossless coordinate. The new [literature-overlay report](full_loss_radio_literature_overlays_2026-12-08.md)
+shows all five power columns at rest 151 MHz and 1.4 GHz, with Cavagnolo and
+the Willott f-family. It records frequency, units, composition, age and
+normalisation assumptions, plus a native-frequency-only companion. The
+19 retained radio epochs are not a complete annual snapshot series. The
+figure and frozen numerical results above are unchanged.
+
 ## Energy reference, shock comparison and reproduction
 
 For each case-age $t$ we use the net gas energy $D$ through the injector and sum $H_s=2.5\sum_{i\in s} p_i V_i$ over tracer-selected native cells on each side. Each clock $j$ gives $Q_j=\sum_s H_s/\tau_{j,s}$. Dividing by $D/t$ separates $f_H=\sum_s H_s/D$ from the age factor $b_j=tQ_j/\sum_s H_s$. Differencing $\log f_H$ and $\log b_j$ between powers gives the separate energy and clock contributions in the table. The largest actual-age mismatch within a nominal HI/LO pair is 0.00087 Myr. C-HI/50 and G-HI/40 reach into the outer 50-kpc band, with 31.6 and 47.7 kpc clearance respectively. None of the 19 lobes meets a wall. G-HI/48–50 are outside the retained science range. Both image-only rules qualified zero of 108 held-out sides for an observer power. [Native clock and geometry definitions](native_cavity_clocks_2026-11-28.md) · [Delivery and tracer convention](native_delivery_restatement_2026-11-21.md) · [X-ray eligibility](heldout_xray_results_2026-11-24.md)
