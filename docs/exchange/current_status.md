@@ -1,12 +1,25 @@
 # Current Status
 
-Updated 8 December 2026 with observed-source regime matching, the buoyant-age
-gravity/source audit, full-loss radio/literature overlays and Patrick's
-peak-selection response.
+Updated 8 December 2026 with the one-page science brief, observed-source
+regime matching, the buoyant-age gravity/source audit, full-loss radio/
+literature overlays and Patrick's peak-selection response.
 RAD-02 is supported. NAT-17 remains provisional.
 Repository: `/Users/bwbrook/papers/xray_cavities`
 Primary role: scientific analysis, verification and evidence repository for
 the X-ray Cavities simulation project.
+
+## One-page science brief, 8 December
+
+Stas requested a standalone summary of observed parameter-space relevance,
+enthalpy bias and buoyancy-clock bias. A one-page illustrated PDF now draws
+three compact panels from the checked-in source, energy, age and full-loss
+radio tables. It distinguishes nominal kinetic labels for regime matching
+from actual net injector delivery for energetics. Enthalpy flattens all nine
+matched HI/LO slopes; the original buoyant clock steepens the cluster pairs
+and flattens the group pairs, rather than universally reinforcing that bias.
+No new simulation, radio evolution or X-ray volume recovery was computed.
+[Science brief](../science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) |
+[Inputs, reproduction and checks](logs/2026-12-08-cavity-feedback-science-brief.md).
 
 ## Observed source regime matching, 8 December
 
