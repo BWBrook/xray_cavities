@@ -16,6 +16,10 @@ prescriptions. NAT-17 remains provisional. Patrick’s revised peak-selection pi
 The native tracer sweep still depends on site availability after maintenance
 from 14 December.
 
+## Patrick's shock-head sampling response, 9 December
+
+Patrick endorses pressure-jump Mach and requests adaptive downstream bands and a pressure-led search anchored near the tracer tip. Test the 5 kpc transverse disk separately. [Approved handover](logs/2026-12-08-shock-head-sampling-response.md).
+
 ## Approved outline and writing direction, 8 December
 
 Stas approves the working sections: introduction; simulations/reference;
