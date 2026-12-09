@@ -41,9 +41,11 @@ enthalpy and each side’s dynamical age. The lossless analytic prediction
 has a common relative normalisation. The PRAiSE2 spectra supply absolute
 luminosities. For the accompanying Mach comparison, use the current
 downstream/upstream pressure ratio on spatially qualified heads, including
-those without a timing estimate. The inherited front locator still uses
-density. The two reports and the profile examples are ready for review.
-[Measurements, limits and reproduction links](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md)
+those without a timing estimate. The inherited front locator uses density.
+Patrick’s pressure-led comparison holds the upstream prescription fixed and
+reports how much of each peak-pressure band is classified as lobe. Consult
+those fractions before interpreting a disk-mean jump as ambient shock strength.
+[Original measurements](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md) · [Pressure-led locations and band comparison](docs/science/adaptive_head_sampling_2026-12-09.md)
 <!-- claims: NAT-17 RAD-02 -->
 
 Supervisor decision, 25 November 2026: radio spectral-age inference is

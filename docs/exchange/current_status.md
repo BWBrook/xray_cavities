@@ -18,7 +18,9 @@ from 14 December.
 
 ## Patrick's shock-head sampling response, 9 December
 
-Patrick endorses pressure-jump Mach and requests adaptive downstream bands and a pressure-led search anchored near the tracer tip. Test the 5 kpc transverse disk separately. [Approved handover](logs/2026-12-08-shock-head-sampling-response.md).
+The pressure-led search returns Patrick’s C-HI/30+ and G-HI/40− candidates at 145.28 and 200.63 kpc. At the original C-HI/32− face, moving the downstream band to the 147.15-kpc pressure crest raises Mach from 1.25 to 5.46. All three high-power peak bands sample 95–100% lobe-classified volume. The weak C-LO/30− head gives Mach 1.12–1.13 across widths in entirely ambient gas. Separate code reproduced all 3,375 band records. NAT-17 remains provisional. [Results and annotated profiles](../science/adaptive_head_sampling_2026-12-09.md) · [Patrick’s request](logs/2026-12-08-shock-head-sampling-response.md)
+
+The 2- and 4-kpc disks have been compared at identical axial windows. The staged 5-kpc and ambient-only pressure check uses 12 existing snapshots after the site reopens, expected 14 December. [Fixed-disk results, stage and verification commands](../science/assets/adaptive_head_sampling_2026-12-09/five_kpc/README.md)
 
 ## Approved outline and writing direction, 8 December
 

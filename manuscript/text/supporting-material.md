@@ -43,7 +43,7 @@ The convention-matched radio comparison sums $4p_sV_s/t_{\mathrm{buoy},s}$ over 
 
 ## Shock interpretation and figure reproduction
 
-The [axial front measurements](../../docs/science/axial_head_tracks_2026-12-01.md) and [pressure-jump comparison](../../docs/science/pressure_mach_enthalpy_2026-12-07.md) document the sensitivity to lobe contamination and sampling at the head. These diagnostics supply neither an inventory of shock energy nor a measured correction to cavity enthalpy. The article's bright-rim discussion describes an observational test.
+At the weak low-power cluster head at 30 Myr, three choices of downstream band give a pressure-jump Mach of 1.12–1.13 in ambient gas. At the selected high-power cluster and group heads, the pressure drop is well localised, but cells classified as lobe occupy 95–100% of the peak-pressure band. The strength of a shock in the surrounding gas remains uncertain there. The article’s proposed bright-rim test would require a measurement of the energy in shocked gas. [Axial front measurements](../../docs/science/axial_head_tracks_2026-12-01.md) · [Original pressure jumps](../../docs/science/pressure_mach_enthalpy_2026-12-07.md) · [Pressure bands, tracer fractions and disk widths](../../docs/science/adaptive_head_sampling_2026-12-09.md)
 
 From the repository root, the following commands regenerate the three article figures from the public measurements and development maps, then build the review PDF and DOCX.
 
