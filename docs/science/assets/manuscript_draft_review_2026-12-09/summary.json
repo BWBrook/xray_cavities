@@ -1,0 +1,412 @@
+{
+  "rad03_source_matching": {
+    "sources": 44,
+    "with_catalogue_mass": 36,
+    "direct": 32,
+    "shared_parent": 4,
+    "mass_divider_msun": 43150898020782.83,
+    "power_divider_erg_s": 1.9999999999999998e+44,
+    "nearer_cluster": 29,
+    "counts": {
+      "cavagnolo": {
+        "C-HI": 14,
+        "C-LO": 15,
+        "G-HI": 1,
+        "G-LO": 6
+      },
+      "willott_f1": {
+        "C-HI": 1,
+        "C-LO": 28,
+        "G-HI": 0,
+        "G-LO": 7
+      },
+      "willott_f5": {
+        "C-HI": 2,
+        "C-LO": 27,
+        "G-HI": 0,
+        "G-LO": 7
+      },
+      "willott_f10": {
+        "C-HI": 6,
+        "C-LO": 23,
+        "G-HI": 1,
+        "G-LO": 6
+      },
+      "willott_f15": {
+        "C-HI": 12,
+        "C-LO": 17,
+        "G-HI": 1,
+        "G-LO": 6
+      },
+      "willott_f20": {
+        "C-HI": 15,
+        "C-LO": 14,
+        "G-HI": 1,
+        "G-LO": 6
+      },
+      "willott_from1400_f10": {
+        "C-HI": 5,
+        "C-LO": 24,
+        "G-HI": 0,
+        "G-LO": 7
+      },
+      "c10_published_cavity_power": {
+        "C-HI": 0,
+        "C-LO": 7,
+        "G-HI": 0,
+        "G-LO": 6,
+        "sources_with_both": 13
+      }
+    },
+    "agreement_with_published_table": {
+      "power_dex": {
+        "cavagnolo": {
+          "max_abs_dex": 1.3265288629927276e-12,
+          "source": "RBS 797"
+        },
+        "willott_f10": {
+          "max_abs_dex": 1.5113904383315968e-12,
+          "source": "RBS 797"
+        },
+        "willott_f1": {
+          "max_abs_dex": 1.5113904383315968e-12,
+          "source": "RBS 797"
+        },
+        "willott_f20": {
+          "max_abs_dex": 1.5113904383315968e-12,
+          "source": "RBS 797"
+        }
+      },
+      "max_mass_dex": 1.9286549331065747e-16,
+      "same_case_of_36": {
+        "cavagnolo": 36,
+        "willott_f1": 36,
+        "willott_f10": 36,
+        "willott_f20": 36
+      }
+    },
+    "within_0p3_dex_of_power_divider": {
+      "cavagnolo": 8,
+      "willott_f10": 10
+    },
+    "sources_changing_case_between_cavagnolo_and_willott_f10": [
+      "A1795",
+      "A1835",
+      "A2199",
+      "M87",
+      "MACS J1423.8+2404",
+      "Perseus",
+      "RBS 797",
+      "Zw 2701"
+    ],
+    "log10_cavagnolo_over_willott_f10": {
+      "median": 0.5815385805431659,
+      "min": -0.2555957358852321,
+      "max": 1.4538802216215778
+    },
+    "proxies_applied_to_simulated_luminosities": {
+      "cavagnolo": {
+        "case_ages_assigned_their_own_label": 11,
+        "case_ages": 19,
+        "misassigned": [
+          "C-LO/10",
+          "C-LO/20",
+          "C-LO/30",
+          "C-LO/40",
+          "C-LO/50",
+          "G-LO/30",
+          "G-LO/40",
+          "G-LO/50"
+        ],
+        "log10_proxy_over_delivered": [
+          0.5942137433335821,
+          1.366442339153726
+        ]
+      },
+      "willott_f10": {
+        "case_ages_assigned_their_own_label": 19,
+        "case_ages": 19,
+        "misassigned": [],
+        "log10_proxy_over_delivered": [
+          -0.08783644376078682,
+          0.559659905501762
+        ]
+      }
+    },
+    "matching_in_luminosity": {
+      "lnu_1p4ghz": {
+        "divider_w_hz": {
+          "C": 9.272415840601458e+25,
+          "G": 3.0434095406230104e+25
+        },
+        "counts": {
+          "C-HI": 2,
+          "C-LO": 27,
+          "G-HI": 0,
+          "G-LO": 7
+        },
+        "fainter_than_every_simulated_epoch_of_its_environment": 22,
+        "brighter_than_low_power_track_maximum": 8
+      },
+      "lnu_151mhz": {
+        "divider_w_hz": {
+          "C": 3.627855507594061e+26,
+          "G": 1.1690485151322973e+26
+        },
+        "counts": {
+          "C-HI": 2,
+          "C-LO": 27,
+          "G-HI": 0,
+          "G-LO": 7
+        },
+        "fainter_than_every_simulated_epoch_of_its_environment": 19,
+        "brighter_than_low_power_track_maximum": 14
+      }
+    },
+    "recomputed_over_catalogue_m500_dex": {
+      "median": 4.27274020478124e-06,
+      "above_0p01": [
+        "MACS J1423.8+2404",
+        "RBS 797"
+      ]
+    }
+  },
+  "figure3_volume_ratios": {
+    "seed_grow": {
+      "median_volume_ratio_all_108": 0.16393715578604717,
+      "median_coverage_all_108": 0.22843775067177896,
+      "nondetections": 31,
+      "enclosed_sides": 78,
+      "median_volume_ratio_enclosed": 0.053441322771813286,
+      "median_volume_ratio_aperture_clipped": 0.5214760661572658,
+      "within_factor_two_enclosed": 12,
+      "within_factor_two_clipped": 17,
+      "overestimates": 0,
+      "detected_ratio_16_50_84": [
+        0.048420039867329595,
+        0.2999354558900145,
+        0.6399466698005363
+      ],
+      "qualifying_sides": 0
+    },
+    "radial": {
+      "median_volume_ratio_all_108": 0.507819585758903,
+      "median_coverage_all_108": 0.41568926843366283,
+      "nondetections": 15,
+      "enclosed_sides": 78,
+      "median_volume_ratio_enclosed": 0.40560932755774287,
+      "median_volume_ratio_aperture_clipped": 0.9015334206094305,
+      "within_factor_two_enclosed": 16,
+      "within_factor_two_clipped": 26,
+      "overestimates": 28,
+      "detected_ratio_16_50_84": [
+        0.3325303714230131,
+        0.586174754901598,
+        1.292340655615635
+      ],
+      "qualifying_sides": 0
+    },
+    "c_hi_radial_20_to_50": {
+      "case_age_median_volume_ratio": [
+        1.083191826585084,
+        1.2905699198693323
+      ],
+      "case_age_median_coverage": [
+        0.3562249528490735,
+        0.4221637940899825
+      ],
+      "side_volume_ratio": [
+        0.3031176550134263,
+        1.325232118091293
+      ],
+      "side_coverage": [
+        0.3246808876575299,
+        0.45689970362427235
+      ]
+    }
+  },
+  "figure3_pressure_condition": {
+    "sides": 38,
+    "initial_pressure_at_centroid_over_native_lobe_mean": {
+      "min": 0.09799297006077376,
+      "median": 0.6499314762355403,
+      "max": 1.0487544881827162,
+      "by_case": {
+        "C-HI": [
+          0.3960703576297206,
+          0.5991722006918783,
+          0.6525967762065156
+        ],
+        "C-LO": [
+          0.95394901751803,
+          0.9970232433393524,
+          1.0487544881827162
+        ],
+        "G-HI": [
+          0.09799297006077376,
+          0.14086996295252532,
+          0.1531457167567306
+        ],
+        "G-LO": [
+          0.5197166184594861,
+          0.7300047457808911,
+          0.7859157212159357
+        ]
+      },
+      "below_one": 33
+    }
+  },
+  "clocks_and_radio": {
+    "delivery_over_kinetic_label_at_30myr": [
+      1.113999297728472,
+      1.1616385353076988
+    ],
+    "delivery_over_kinetic_label_all": [
+      1.0828219841044373,
+      1.161790820109152
+    ],
+    "enthalpy_fraction_by_case": {
+      "C-HI": [
+        0.4517957590179923,
+        0.48102259847878553
+      ],
+      "C-LO": [
+        0.5826779121437101,
+        0.9863662658329491
+      ],
+      "G-HI": [
+        0.40432678156125496,
+        0.43058789045450147
+      ],
+      "G-LO": [
+        0.5416747316797813,
+        0.6817957902845571
+      ]
+    },
+    "c_lo_enthalpy_fraction_by_age": {
+      "10": 0.5826779121437101,
+      "20": 0.7796894154782228,
+      "30": 0.8714439102583353,
+      "40": 0.9297111009808571,
+      "50": 0.9863662658329491
+    },
+    "closest_clock_power_fraction": [
+      0.07820766973295704,
+      0.7212610739564193
+    ],
+    "closest_clock_age_over_true": [
+      1.2966668081073973,
+      5.505699018072774
+    ],
+    "closest_clock_by_case": {
+      "C-HI": "ssbbb",
+      "C-LO": "sssss",
+      "G-HI": "bbbb",
+      "G-LO": "sbbbb"
+    },
+    "buoyant_age_over_true_at_10myr": [
+      4.3663135505087896,
+      5.505699018072774
+    ],
+    "buoyant_age_over_true_at_last_epoch": [
+      1.2966668081073973,
+      2.869958797345377
+    ],
+    "g_hi_30": {
+      "f_h": 0.40432678156125496,
+      "buoyant_effective_age_myr": 95.04117646537206,
+      "buoyant_power_fraction": 0.12762412890679992
+    },
+    "c_lo_50": {
+      "f_h": 0.9863662658329491,
+      "sound_power_fraction": 0.7212610739564193
+    },
+    "c_hi_30_buoyant_effective_age_myr": {
+      "native": 55.61095272540116,
+      "sigma295": 65.94744388229036,
+      "sigma295_sky": 107.61582748719162,
+      "native_sky": 90.7542225701705
+    },
+    "flattening_percent": [
+      4.301875533274768,
+      16.82991602741811
+    ],
+    "slopes_at_30myr": {
+      "C": {
+        "delivered": 0.9333640085495916,
+        "enthalpy_true_age": 0.8099415413323277,
+        "buoyant_native": 0.9157928446675914
+      },
+      "G": {
+        "delivered": 0.9117577425796705,
+        "enthalpy_true_age": 0.8127468116593107,
+        "buoyant_native": 0.6935412817435668
+      }
+    },
+    "clock_term_by_prescription": {
+      "native": {
+        "C/10": 0.0075,
+        "C/20": 0.1194,
+        "C/30": 0.1059,
+        "C/40": 0.0696,
+        "C/50": 0.0336,
+        "G/10": -0.0352,
+        "G/20": -0.1047,
+        "G/30": -0.1192,
+        "G/40": -0.1378
+      },
+      "sigma295": {
+        "C/10": 0.0219,
+        "C/20": 0.1378,
+        "C/30": 0.0855,
+        "C/40": 0.0261,
+        "C/50": -0.014,
+        "G/10": -0.1395,
+        "G/20": -0.1855,
+        "G/30": -0.1812,
+        "G/40": -0.1822
+      },
+      "sigma295_sky": {
+        "C/10": 0.1872,
+        "C/20": 0.1892,
+        "C/30": 0.0808,
+        "C/40": -0.0155,
+        "C/50": -0.0739,
+        "G/10": -0.1079,
+        "G/20": -0.1203,
+        "G/30": -0.1323,
+        "G/40": -0.15
+      },
+      "native_sky": {
+        "C/10": 0.1728,
+        "C/20": 0.1709,
+        "C/30": 0.1011,
+        "C/40": 0.028,
+        "C/50": -0.0263,
+        "G/10": -0.0035,
+        "G/20": -0.0394,
+        "G/30": -0.0703,
+        "G/40": -0.1056
+      }
+    },
+    "max_abs_difference_from_published_clock_slopes": 2.1094237467877974e-15,
+    "log10_cavagnolo_over_power": {
+      "delivered": [
+        0.5942137433335821,
+        1.366442339153726
+      ],
+      "buoyant_2p5pv": [
+        1.2475769011412818,
+        2.0675008612700694
+      ],
+      "buoyant_4pv": [
+        1.043456918485357,
+        1.8633808786141448
+      ],
+      "closest_clock_2p5pv": [
+        1.2475769011412818,
+        1.8796346252284226
+      ]
+    }
+  }
+}
