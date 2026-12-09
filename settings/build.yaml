@@ -19,10 +19,11 @@ profiles:
     page_numbers: lower_right
     line_spacing: 1.25
     line_numbering: continuous
+    references_new_page: false
     review_markup:
       enabled: false
     figures:
-      placement: captions_page
+      placement: inline
       caption_position: top
       placeholder_id: figures
     margins:

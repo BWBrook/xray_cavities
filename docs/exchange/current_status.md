@@ -1,13 +1,17 @@
 # Current Status
 
-Updated 8 December 2026 with Stas's outline approval and writing direction,
-the expanded two-page science brief, observed-source regime matching, the
-buoyant-age gravity/source audit, full-loss radio/literature overlays and
-Patrick's peak-selection response.
-RAD-02 is supported. NAT-17 remains provisional.
-Repository: `/Users/bwbrook/papers/xray_cavities`
-Primary role: scientific analysis, verification and evidence repository for
-the X-ray Cavities simulation project.
+Updated 9 December 2026. Barry authorised the main-text draft in Stas’s
+section order. The [article](../../manuscript/text/main.md) and [three
+captioned figures](../../manuscript/text/figures.md) are ready for coauthor
+review. [Draft handover and checks](logs/2026-12-09-science-led-article.md) ·
+[Supporting material](../../manuscript/text/supporting-material.md).
+
+The full-loss radio calculations and conditional catalogue assignments were
+independently recomputed from archived inputs. RAD-02 covers the matched
+simulation slopes. RAD-03 records the nearest-case counts for the two radio
+prescriptions. NAT-17 remains provisional. Patrick’s revised peak-selection pilot is a separate task.
+The native tracer sweep still depends on site availability after maintenance
+from 14 December.
 
 ## Approved outline and writing direction, 8 December
 

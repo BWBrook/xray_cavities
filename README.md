@@ -11,12 +11,15 @@ and compares the sum for the two lobes with mean injector delivery. The X-ray
 comparison isolates how cavity volume errors affect inferred enthalpy. The
 discussion asks when enthalpy traces jet input and whether measuring a bright
 shocked shell could improve the estimate for a high-power jet in a group.
-[Revised abstract and proposed sections](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s framing and priorities](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
+[Article draft](manuscript/text/main.md) · [Three figures and captions](manuscript/text/figures.md) · [Supporting tables and checks](manuscript/text/supporting-material.md)
 
-The 7 December comparison measures how cavity enthalpy and the choice of
-age change the inferred jet-power–radio-luminosity slope. It also follows
-the axial pressure jump against the energy shortfall through each run.
-[Results and figures for review](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md)
+The discussion compares the radio-luminosity slopes with measured power,
+enthalpy over true age, and enthalpy over buoyant age. In the cluster the
+native buoyant clock counteracts the flattening introduced by enthalpy.
+In the group it strengthens it. The same observed cavity hosts can also
+move between the simulated low- and high-power regimes when the adopted
+radio calibration changes.
+[Stas’s two-page science brief](docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) · [Full-loss radio comparison](docs/science/full_loss_radio_literature_overlays_2026-12-08.md)
 
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate

@@ -80,4 +80,249 @@ references:
     issue: '1'
     page: '12'
     DOI: 10.1088/0004-637X/767/1/12
+
+  - id: mcNamara2012Feedback
+    type: article-journal
+    title: Mechanical feedback from active galactic nuclei in galaxies, groups and clusters
+    author:
+    - given: B R
+      family: McNamara
+    - given: P E J
+      family: Nulsen
+    issued:
+    - year: 2012
+    container-title: New Journal of Physics
+    volume: '14'
+    page: '055023'
+    DOI: 10.1088/1367-2630/14/5/055023
+
+  - id: birzan2004Cavities
+    type: article-journal
+    title: A Systematic Study of Radio-induced X-Ray Cavities in Clusters, Groups, and Galaxies
+    author:
+    - given: L.
+      family: Birzan
+    - given: D. A.
+      family: Rafferty
+    - given: B. R.
+      family: McNamara
+    - given: M. W.
+      family: Wise
+    - given: P. E. J.
+      family: Nulsen
+    issued:
+    - year: 2004
+    container-title: The Astrophysical Journal
+    volume: '607'
+    page: 800-809
+    DOI: 10.1086/383519
+
+  - id: birzan2008Radiative
+    type: article-journal
+    title: 'Radiative Efficiency and Content of Extragalactic Radio Sources: Toward a Universal Scaling Relation between Jet Power and Radio Power'
+    author:
+    - given: L.
+      family: Bîrzan
+    - given: B. R.
+      family: McNamara
+    - given: P. E. J.
+      family: Nulsen
+    - given: C. L.
+      family: Carilli
+    - given: M. W.
+      family: Wise
+    issued:
+    - year: 2008
+    container-title: The Astrophysical Journal
+    volume: '686'
+    page: 859-880
+    DOI: 10.1086/591416
+
+  - id: cavagnolo2010JetPower
+    type: article-journal
+    title: A relationship between AGN jet power and radio power
+    author:
+    - given: K. W.
+      family: Cavagnolo
+    - given: B. R.
+      family: McNamara
+    - given: P. E. J.
+      family: Nulsen
+    - given: C. L.
+      family: Carilli
+    - given: C.
+      family: Jones
+    - given: L.
+      family: Bîrzan
+    issued:
+    - year: 2010
+    container-title: The Astrophysical Journal
+    volume: '720'
+    page: 1066-1072
+    DOI: 10.1088/0004-637x/720/2/1066
+
+  - id: mignone2007PLUTO
+    type: article-journal
+    title: 'PLUTO: A Numerical Code for Computational Astrophysics'
+    author:
+    - given: A.
+      family: Mignone
+    - given: G.
+      family: Bodo
+    - given: S.
+      family: Massaglia
+    - given: T.
+      family: Matsakos
+    - given: O.
+      family: Tesileanu
+    - given: C.
+      family: Zanni
+    - given: A.
+      family: Ferrari
+    issued:
+    - year: 2007
+    container-title: The Astrophysical Journal Supplement Series
+    volume: '170'
+    page: 228-242
+    DOI: 10.1086/513316
+
+  - id: stewart2025Environments
+    type: article-journal
+    title: 'CosmoDRAGoN II: Remnant radio galaxies in group and cluster environments'
+    author:
+    - given: Georgia S.C.
+      family: Stewart
+    - given: Stanislav S.
+      family: Shabala
+    - given: Ross J.
+      family: Turner
+    - given: Patrick M.
+      family: Yates-Jones
+    - given: Martin G. H.
+      family: Krause
+    - given: O. Ivy
+      family: Wong
+    - given: Chris
+      family: Power
+    - given: Martin J.
+      family: Hardcastle
+    issued:
+    - year: 2025
+    container-title: Publications of the Astronomical Society of Australia
+    volume: '42'
+    page: e152
+    DOI: 10.1017/pasa.2025.10113
+
+  - id: rafferty2006Feedback
+    type: article-journal
+    title: The Feedback-regulated Growth of Black Holes and Bulges through Gas Accretion and Starbursts in Cluster Central Dominant Galaxies
+    author:
+    - given: D. A.
+      family: Rafferty
+    - given: B. R.
+      family: McNamara
+    - given: P. E. J.
+      family: Nulsen
+    - given: M. W.
+      family: Wise
+    issued:
+    - year: 2006
+    container-title: The Astrophysical Journal
+    volume: '652'
+    page: 216-231
+    DOI: 10.1086/507672
+
+  - id: randall2015Shocks
+    type: article-journal
+    title: 'A very deep Chandra observation of the galaxy group NGC 5813: AGN shocks, feedback, and outburst history'
+    author:
+    - given: S. W.
+      family: Randall
+    - given: P. E. J.
+      family: Nulsen
+    - given: C.
+      family: Jones
+    - given: W. R.
+      family: Forman
+    - given: E.
+      family: Bulbul
+    - given: T. E.
+      family: Clarke
+    - given: R.
+      family: Kraft
+    - given: E. L.
+      family: Blanton
+    - given: L.
+      family: David
+    - given: N.
+      family: Werner
+    - given: M.
+      family: Sun
+    - given: M.
+      family: Donahue
+    - given: S.
+      family: Giacintucci
+    - given: A.
+      family: Simionescu
+    issued:
+    - year: 2015
+    container-title: The Astrophysical Journal
+    volume: '805'
+    page: '112'
+    DOI: 10.1088/0004-637x/805/2/112
+
+  - id: yatesJones2022Praise
+    type: article-journal
+    title: 'PRAiSE: resolved spectral evolution in simulated radio sources'
+    author:
+    - given: Patrick M
+      family: Yates-Jones
+    - given: Ross J
+      family: Turner
+    - given: Stanislav S
+      family: Shabala
+    - given: Martin G H
+      family: Krause
+    issued:
+    - year: 2022
+    container-title: Monthly Notices of the Royal Astronomical Society
+    volume: '511'
+    page: 5225-5240
+    DOI: 10.1093/mnras/stac385
+
+  - id: shabala2013Size
+    type: article-journal
+    title: Size dependence of the radio luminosity–mechanical power correlation in radio galaxies
+    author:
+    - given: S. S.
+      family: Shabala
+    - given: L. E. H.
+      family: Godfrey
+    issued:
+    - year: 2013
+    container-title: The Astrophysical Journal
+    volume: '769'
+    page: '129'
+    DOI: 10.1088/0004-637x/769/2/129
+
+  - id: piffaretti2011MCXC
+    type: article-journal
+    title: 'The MCXC: a meta-catalogue of x-ray detected clusters of galaxies'
+    author:
+    - given: R.
+      family: Piffaretti
+    - given: M.
+      family: Arnaud
+    - given: G. W.
+      family: Pratt
+    - given: E.
+      family: Pointecouteau
+    - given: J.-B.
+      family: Melin
+    issued:
+    - year: 2011
+    container-title: Astronomy & Astrophysics
+    volume: '534'
+    page: A109
+    DOI: 10.1051/0004-6361/201015377
 ...

@@ -24,9 +24,13 @@ Use held-out X-ray volumes to quantify the geometry contribution at a common
 pressure for each side. Apply DET-05 eligibility to any image-only power.
 The discussion asks which regimes favour enthalpy and proposes a shell-energy
 measurement for high-power group jets. Its value in these runs is unmeasured.
-Barry holds the revised abstract and outline for scope agreement with Stas
-and Patrick.
-[Revised abstract and outline](docs/exchange/logs/2026-12-01-energetics-first-abstract-and-outline.md) · [Stas’s scope](docs/exchange/logs/2026-11-30-energetics-first-paper-scope.md)
+Barry approved drafting in Stas’s section order on 9 December. The current
+article uses full-loss radio spectra to separate enthalpy and age effects at
+matched power pairs. The observed comparison depends on the radio proxy:
+23 of 36 catalogue-associated hosts lie closest to C-LO with Willott at
+$f=10$, compared with 15 under Cavagnolo. Four associations use a shared
+parent halo. [Draft](manuscript/text/main.md) · [Supporting material](manuscript/text/supporting-material.md) · [Source comparison](docs/science/source_simulation_matching_2026-12-08.md)
+<!-- claims: RAD-02 RAD-03 -->
 
 Stas’s 7 December follow-up uses radio luminosity to test how an error in
 cavity power changes its relation to radio output. Compare the same

@@ -1,0 +1,51 @@
+# Supporting material for *How well do X-ray cavities measure the energy and power of radio jets?*
+
+## Simulations and delivered energy
+
+The production calculations contain 201 fluid snapshots saved about 1 Myr apart. The paper compares 19 epochs with measured native lobe geometry and radio emission. The initial atmospheres, finite-volume scheme, actual output times and six-face measurements are documented with the [energy partition](../../docs/science/four_case_energy_partition_2026-11-26.md). The [injector history](../../docs/science/production_injector_histories_2026-11-21.md) separates the fluxes through the jet cones and the rest of the maintained sphere, signed towards freely evolving gas. The [delivery comparison](../../docs/science/native_delivery_restatement_2026-11-21.md) gives the primary reconstruction, the alternative spatial and time rules, and the denominator for each native enthalpy.
+
+Subtracting the initial energy in the same cells gives thermal, kinetic and gravitational changes that add across regions. The shell between the two speed-defined radii in the low-power cluster retains 27.4% of delivery at 50 Myr. The associated crossing estimates vary with which radius is held fixed through an output interval. The fixed-volume stocks give the article's shell result. The [transport and mass tables](../../docs/science/four_case_aperture_transport_2026-11-26.md) include both choices and the potential convention. The [outer atmosphere comparison](../../docs/science/matched_region_drift_2026-12-01.md) measures the change from all causes in its sampled regions. Restricting this test to radii beyond twice the lobe radius excludes the central gas where most of the no-jet controls’ own change occurs.
+
+## Lobe edge and numerical energy changes
+
+The [enthalpies at three lobe edges](../../docs/science/assets/native_delivery_review_2026-11-21/threshold_and_lobe_state.csv) show where the nominal enthalpy fraction depends strongly on mixed gas, especially in the low-power cluster. The [ambient thermal-energy tables](../../docs/science/assets/aperture_partition_followup_2026-11-27/native_thermal_partition.csv) compare two full-cell assignments with weighting by tracer fraction. Only the latter shares the thermal change of a mixed cell between its two components. Neither construction separates their temperatures.
+
+The [high-power](../../docs/science/entropy_restart_result_2026-11-22.md) and [low-power paired restarts](../../docs/science/low_power_entropy_result_2026-11-23.md) give the switch-on reproduction controls, solver counters and energy balances at 0.1-Myr intervals. The [high-power lobe comparisons](../../docs/science/entropy_restart_lobes_2026-11-23.md) distinguish the enthalpy gained over the two intervention Myr from the cumulative enthalpy of lobes that share ten earlier Myr. Later exterior balances measure the net change from storage and transport. They do not give later switch-off lobe pressures.
+
+## Ages and powers
+
+The [individual lobe measurements](../../docs/science/assets/native_clocks_2026-11-28/side_clocks.csv) give the volume centroid, ambient gravity and sound speed, two drag-area definitions, pressure integral and three ages. The [57 bipolar powers](../../docs/science/assets/native_clocks_2026-11-28/bipolar_powers.csv) sum the two side powers. The [case-age comparisons](../../docs/science/dynamical_ages_by_case_2026-12-01.md) use the known elapsed time to rank the clocks.
+
+The [gravity and geometry comparison](../../docs/science/buoyant_gravity_bias_2026-12-08.md) distinguishes assumed from measured central dispersions and the frontal area from the area seen sideways. It also reconstructs the published parent-cavity ages and compares their physical sizes with the native lobes. The measured and default dispersions and areas for every member of the later extended sample are not all published. The three synthetic azimuths keep the jet in the plane of the sky.
+
+## X-ray projection and cavity volumes
+
+The [frozen protocol](../../docs/science/background_refit_blind_protocol_2026-11-11.md) records both backgrounds, thresholds, aperture and scoring rules before the test. The [side scores](../../docs/science/assets/heldout_xray_2026-11-24/scores.csv.gz) include empty outlines. The [held-out analysis](../../docs/science/heldout_xray_results_2026-11-24.md) distinguishes the volume inferred by revolving the outlines from the actual lobe volume behind the selected pixels. Only the former gives the enthalpy ratio in Figure 3 when pressure is supplied. A registered full-depth pass requires sufficient coverage and purity and no aperture contact. Neither image-only method qualified. The separate [G-HI/20 ellipse pilot](../../docs/science/ghi20_peak_ellipse_development_2026-12-07.md) measures performance on development images.
+
+The [G-HI/20 midplane calculation](../../docs/science/ghi20_midplane_slab_results_2026-11-25.md) supplies the two brightness maps in Figure 3. The [other 18 case-ages](../../docs/science/four_case_midplane_slab_results_2026-11-26.md) supply the dimming curves and the comparison between initial light, brightened ambient gas and excavated lobe outside a slab. Undisturbed slab images also test whether smoothing the background can create a spurious outline. The [velocity-based background fits](../../docs/science/slab_velocity_backgrounds_2026-12-01.md) record those controls and their failures.
+
+## Radio luminosities and observed comparison sources
+
+The [full-loss tracks and literature overlays](../../docs/science/full_loss_radio_literature_overlays_2026-12-08.md) show the 19 case-ages at rest-frame 151 MHz and 1.4 GHz. The 151-MHz values extrapolate a short distance below the lowest emitted channel. The 1.4-GHz values interpolate the spectrum at the source redshift. Particle spectra include adiabatic, synchrotron and inverse-Compton losses. The [lossless analytical and particle comparisons](../../docs/science/radio_luminosity_reference_2026-12-07.md) use separate assumptions. Slopes compare the two powers at fixed environment and age.
+
+The [source and halo matches](../../docs/science/source_simulation_matching_2026-12-08.md) list all 44 named objects and the assumptions used to associate them with the four simulation cases. Catalogue X-ray luminosity supplies an approximate halo mass. Four of the 36 usable associations refer to a shared parent halo and eight further sources have only conditional masses. Choosing $M_{500}=0.7M_{\rm halo}$ for the simulation anchors, the logarithmic boundaries between nearest cases are $4.315\times10^{13}\,M_\odot$ and $2\times10^{44}$ erg s$^{-1}$. The comparison uses nominal bipolar kinetic powers for the four labels. All energetics within a simulation still use net injector delivery.
+
+| Radio-power prescription | C-HI | C-LO | G-HI | G-LO |
+|---|---:|---:|---:|---:|
+| Willott, $f=10$ | 6 | 23 | 1 | 6 |
+| Cavagnolo, 1.4 GHz | 14 | 15 | 1 | 6 |
+
+Each row contains the same 36 catalogue-associated sources. Their assignments depend on the calibration. Membership of the named comparison sample also differs from membership of the original fitted subsample. The [two-page science brief](../../docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) illustrates the source range and the separate energy and age effects.
+
+## Shock interpretation and figure reproduction
+
+The [axial front measurements](../../docs/science/axial_head_tracks_2026-12-01.md) and [pressure-jump comparison](../../docs/science/pressure_mach_enthalpy_2026-12-07.md) document the sensitivity to lobe contamination and sampling at the head. These diagnostics supply neither an inventory of shock energy nor a measured correction to cavity enthalpy. The article's bright-rim discussion describes an observational test.
+
+From the repository root, the following commands regenerate the three article figures from the public measurements and development maps, then build the review PDF and DOCX.
+
+```sh
+.venv/bin/python scripts/science/plot_native_component_comparison.py
+.venv/bin/python scripts/science/plot_native_clock_powers.py
+.venv/bin/python scripts/science/plot_projection_and_enthalpy.py
+make manuscript-draft
+```
