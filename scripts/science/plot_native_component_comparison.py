@@ -1,4 +1,4 @@
-"""Plot current whole-cocoon enthalpy and regional stock changes per measured injector delivery."""
+"""Plot whole-lobe enthalpy and regional energy changes per measured injector delivery."""
 import argparse
 import json
 import math
@@ -71,9 +71,9 @@ def build(path):
         rows = [r for r in points if r["case"] == case]
         ages = [r["age"] for r in rows]
         for key, name, color, marker, line, width in (
-            ("primary", "Cocoon 2.5pV (primary)", colors[0], "o", "-", 2.2),
-            ("comparison", "Cocoon 4pV (comparison)", colors[1], "s", "--", 1.25),
-            ("cocoon", "Cocoon ΔE", colors[2], "^", "-", 1.55),
+            ("primary", "Lobe 2.5pV (primary)", colors[0], "o", "-", 2.2),
+            ("comparison", "Lobe 4pV (comparison)", colors[1], "s", "--", 1.25),
+            ("cocoon", "Lobe ΔE", colors[2], "^", "-", 1.55),
         ):
             ax.plot(ages, [r[key] for r in rows], color=color, marker=marker, markersize=5.2,
                     markerfacecolor="white" if key == "comparison" else color, linewidth=width, ls=line,
@@ -89,11 +89,10 @@ def build(path):
         ax.set_axisbelow(True)
         ax.spines[["top", "right"]].set_visible(False)
     handles, labels = axes[0, 0].get_legend_handles_labels()
-    fig.suptitle("Cocoon enthalpy and regional energy change", fontsize=15, y=.985)
-    fig.supylabel(r"Energy / net injector gas delivery ($D_{\rm gas}$)", x=.018, y=.58, fontsize=11)
+    fig.supylabel("Energy / net injector gas delivery $D(t)$", x=.018, y=.57, fontsize=11)
     fig.supxlabel("Actual simulation age (Myr)", y=.107, fontsize=11)
     fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(.5, .015), ncols=2, frameon=False, fontsize=9)
-    fig.subplots_adjust(left=.09, right=.985, top=.895, bottom=.185, wspace=.085, hspace=.22)
+    fig.subplots_adjust(left=.09, right=.985, top=.95, bottom=.185, wspace=.085, hspace=.22)
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, dpi=215, facecolor="white")
     plt.close(fig)

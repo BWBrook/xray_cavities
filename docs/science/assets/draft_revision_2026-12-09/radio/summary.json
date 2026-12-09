@@ -1,0 +1,161 @@
+{
+  "cavagnolo_minus_willott_f10_dex": {
+    "max": 1.4538802216215776,
+    "median": 0.5815385805431554,
+    "min": -0.2555957358852442
+  },
+  "clock_only_steepening": {
+    "native_frontal": [
+      "C/10",
+      "C/20",
+      "C/30",
+      "C/40",
+      "C/50"
+    ],
+    "native_sky": [
+      "C/10",
+      "C/20",
+      "C/30",
+      "C/40"
+    ],
+    "sigma295_frontal": [
+      "C/10",
+      "C/20",
+      "C/30",
+      "C/40"
+    ],
+    "sigma295_sky": [
+      "C/10",
+      "C/20",
+      "C/30"
+    ]
+  },
+  "cluster_low_inferred_cavagnolo_erg_s": [
+    2.99705428096531e+44,
+    5.201683888107567e+44
+  ],
+  "counts": {
+    "below_all_same_environment_tracks": 22,
+    "by_association": {
+      "direct": 32,
+      "shared": 4,
+      "unassigned": 8
+    },
+    "cluster_low_cavagnolo": 15,
+    "cluster_low_downshifted_sim_radio_dex": {
+      "0": 27,
+      "0.5": 26,
+      "1": 23,
+      "1.5": 15,
+      "2": 12
+    },
+    "cluster_low_willott_by_f": {
+      "1": 28,
+      "5": 27,
+      "10": 23,
+      "15": 17,
+      "20": 14
+    },
+    "direct_only_mass_label": {
+      "C": 26,
+      "G": 6
+    },
+    "mass_label_by_source": {
+      "C": 29,
+      "G": 7
+    },
+    "sample_with_pcav_and_mass": {
+      "C-LO": 7,
+      "G-LO": 6
+    }
+  },
+  "enthalpy_reduction_of_delivered_slope_percent": [
+    4.301875533274768,
+    16.82991602741811
+  ],
+  "epochs_with_extra_shortfall": 19,
+  "f_equal_median_log_power_ratio": 24.41700471298826,
+  "f_interval_for_same_cluster_low_count": [
+    18.38708505671723,
+    18.392892958765987
+  ],
+  "input_sha256": {
+    "buoyant_gravity_bias_2026-12-08/literature_inputs.json": "a67638cdcb25ccf8cccc79cdef8ec02549e3d6534d3be54f703221a70a709614",
+    "buoyant_gravity_bias_2026-12-08/simulation_sides.csv": "6c9ad3fe728375dd8f05cdcd7b22d260870b310e9d43838918714523c46090a6",
+    "four_case_energy_partition_2026-11-26/snapshots.csv": "71ad8882566f5e3e795448696eac3dc1f0b0c1dccae4b1144b28c77cbdab56cf",
+    "four_case_selected_age_observables_2026-08-26/completed_pair_2/G-LO-radio/radio_view_luminosity.csv": "13c76efde42c504d21b12347ecd31b68e23567a44b04aee92ad913d2c4c0d4a8",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_final/C-LO/radio_view_luminosity.csv": "2917827a17dd0710a2f667b6a9bf6e04b7bd9d52df0e06392e68743c6b7274ac",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_pair_1/C-HI/radio_view_luminosity.csv": "cedbb3238505b73f947b341a6526de32ce13a700bc9a0d0b28a58c1568880c8b",
+    "four_case_selected_age_observables_2026-08-26/completed_radio_pair_1/G-HI/radio_view_luminosity.csv": "3253bd44760b0771f30471453cfcf23322c222fa274c1009622f34f52e64717d",
+    "native_clocks_2026-11-28/side_clocks.csv": "466e4101cebc4816d80aa97066a597a3bde5cef399ecfd25647e7d9b7201ccb1",
+    "source_simulation_matching_2026-12-08/literature_inputs.json": "11f405dd62e9ad0b14f778b16faae85808b59b6156ad30192c6cf11849985ab4",
+    "source_simulation_matching_2026-12-08/mcxc_input_rows.csv": "a6e2b7b30f4b160ba97cfb1e756831295eed3684e3f3a66c22b269eb3143c403"
+  },
+  "luminosity_dividers_w_hz": {
+    "C": 9.272415840601458e+25,
+    "G": 3.0434095406230104e+25
+  },
+  "mass_divider_msun": 43150898020782.836,
+  "matched_1p4ghz_slopes": {
+    "enthalpy_over_true_age": [
+      0.7462087533175324,
+      0.8313391593311775
+    ],
+    "native_frontal": [
+      0.6897948027009556,
+      0.9507055932117106
+    ],
+    "native_sky": [
+      0.7198633911693165,
+      1.0022066617877563
+    ],
+    "sigma295_frontal": [
+      0.6315475615537991,
+      0.969109283972139
+    ],
+    "sigma295_sky": [
+      0.6723022112751439,
+      1.0205461000877707
+    ],
+    "true_power": [
+      0.8344839692617162,
+      0.937710046827271
+    ]
+  },
+  "paired_cavagnolo_residuals": {
+    "buoyant2p5_minus_cavagnolo_dex": [
+      -2.0675008612700694,
+      -1.2475769011412818
+    ],
+    "buoyant4_minus_cavagnolo_dex": [
+      -1.8633808786141448,
+      -1.043456918485357
+    ],
+    "buoyant4_minus_true_dex": [
+      -0.902630671453463,
+      -0.07505409595239189
+    ],
+    "true_minus_cavagnolo_dex": [
+      -1.3664423391537257,
+      -0.5942137433335822
+    ]
+  },
+  "power_divider_erg_s": 2e+44,
+  "power_units": "erg/s; epoch powers use the two side enthalpies divided by their own clock ages.",
+  "rule_for_direct_radio_match": "Midpoint in log luminosity between the two same-environment case means in log rest 1.4-GHz luminosity.",
+  "sign": "Residuals are log10(measured or estimated power / fitted power). Clock-only changes compare H/t_buoyant to H/t_true.",
+  "simulation_label_disagreements": {
+    "cavagnolo_class": [
+      "C-LO/10",
+      "C-LO/20",
+      "C-LO/30",
+      "C-LO/40",
+      "C-LO/50",
+      "G-LO/30",
+      "G-LO/40",
+      "G-LO/50"
+    ],
+    "willott_f10_class": []
+  },
+  "spectrum": "Full-loss 45-degree spectra at rest 1.4 GHz (interpolated) and 151 MHz (extrapolated from 157.5 MHz)."
+}

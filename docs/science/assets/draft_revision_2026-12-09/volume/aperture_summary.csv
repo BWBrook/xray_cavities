@@ -1,0 +1,7 @@
+method,aperture_group,sides,case_ages,median,minimum,maximum,empty,within_factor_two,above_unity,above_two,outlines_touching_aperture,passing_det05
+seed_grow_goal045,all,108,18,0.16393715578604717,0.0,0.8228284446232825,31,29,0,0,11,0
+seed_grow_goal045,enclosed,78,13,0.053441322771813286,0.0,0.7107434900498667,29,12,0,0,0,0
+seed_grow_goal045,extends,30,5,0.5214760661572658,0.0,0.8228284446232825,2,17,0,0,11,0
+deficit_threshold_observer_radial_0.05,all,108,18,0.507819585758903,0.0,13.900134083630023,15,42,28,12,6,0
+deficit_threshold_observer_radial_0.05,enclosed,78,13,0.40560932755774287,0.0,13.900134083630023,15,16,14,10,0,0
+deficit_threshold_observer_radial_0.05,extends,30,5,0.9015334206094305,0.3385414599358461,2.931909969305572,0,26,14,2,6,0
