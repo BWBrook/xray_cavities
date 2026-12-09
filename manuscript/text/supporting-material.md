@@ -43,7 +43,9 @@ The convention-matched radio comparison sums $4p_sV_s/t_{\mathrm{buoy},s}$ over 
 
 ## Shock interpretation and figure reproduction
 
-At the weak low-power cluster head at 30 Myr, three choices of downstream band give a pressure-jump Mach of 1.12–1.13 in ambient gas. At the selected high-power cluster and group heads, the pressure drop is well localised, but cells classified as lobe occupy 95–100% of the peak-pressure band. The strength of a shock in the surrounding gas remains uncertain there. The article’s proposed bright-rim test would require a measurement of the energy in shocked gas. [Axial front measurements](../../docs/science/axial_head_tracks_2026-12-01.md) · [Original pressure jumps](../../docs/science/pressure_mach_enthalpy_2026-12-07.md) · [Pressure bands, tracer fractions and disk widths](../../docs/science/adaptive_head_sampling_2026-12-09.md)
+At the weak low-power cluster head at 30 Myr, the pressure jump gives Mach 1.12–1.13 in ambient gas, close to the five-output estimate of the front’s advance (1.12). At the two selected high-power cluster heads the peak-pressure bands give Mach 4.75 and 5.32, compared with fitted advance Mach of 6.88 and 6.63. The high-power group example gives 14.45 against 16.88. All three bands contain tracer-marked gas. Using three outputs to fit the front speed reverses the pressure-to-speed agreement verdict for each of the four examples.
+
+On the 31 early low-power sides with a fitted speed and a face on or inside the tracer tip, every peak band passes the width test and contains tagged gas. Only three have a pressure-to-speed Mach ratio within 0.80–1.25. The proposed bright-rim test would also require the energy deposited across the front. [Pressure windows and tracer fractions](../../docs/science/adaptive_head_sampling_2026-12-09.md) · [Front-speed fits and timing sensitivity](../../docs/science/head_front_speed_check_2026-12-09.md)
 
 From the repository root, the following commands regenerate the three article figures from the public measurements and development maps, then build the review PDF and DOCX.
 
