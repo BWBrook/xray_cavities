@@ -1,0 +1,271 @@
+case,subset,clock,pressure_measure,n,median,q25,q75,within
+C-HI,all unique faces,mach_face,fixed band at pressure face,92,0.8438,0.7195,0.9065,61.0000
+C-HI,all unique faces,mach_face,"peak band, plain jump",92,0.8654,0.7412,0.9811,57.0000
+C-HI,all unique faces,mach_face,"peak band, stagnation",92,0.7865,0.6763,0.8913,42.0000
+C-HI,all unique faces,mach_face,ambient-only band,19,0.9357,0.8260,0.9503,16.0000
+C-HI,all unique faces,mach_face,7 Dec fixed band at old face,49,0.3806,0.2468,0.8485,18.0000
+C-HI,all unique faces,mach_face,peak band at old face,49,0.9572,0.9016,1.0754,46.0000
+C-HI,all unique faces,mach_tip,fixed band at pressure face,92,0.8354,0.7335,0.9123,55.0000
+C-HI,all unique faces,mach_tip,"peak band, plain jump",92,0.8858,0.7545,0.9940,60.0000
+C-HI,all unique faces,mach_tip,"peak band, stagnation",92,0.8037,0.6896,0.9040,47.0000
+C-HI,all unique faces,mach_tip,ambient-only band,19,0.9135,0.8716,0.9764,16.0000
+C-HI,all unique faces,mach_tip,7 Dec fixed band at old face,49,0.3498,0.2579,0.8551,15.0000
+C-HI,all unique faces,mach_tip,peak band at old face,49,0.9839,0.9236,1.0452,48.0000
+C-HI,all unique faces,mach_propagation,fixed band at pressure face,39,0.8686,0.7871,0.9059,28.0000
+C-HI,all unique faces,mach_propagation,"peak band, plain jump",39,0.9780,0.9193,1.0272,35.0000
+C-HI,all unique faces,mach_propagation,"peak band, stagnation",39,0.8857,0.8336,0.9337,32.0000
+C-HI,all unique faces,mach_propagation,ambient-only band,21,0.8946,0.8138,0.9724,17.0000
+C-HI,all unique faces,mach_propagation,7 Dec fixed band at old face,39,0.7223,0.3082,0.8953,17.0000
+C-HI,all unique faces,mach_propagation,peak band at old face,39,0.9803,0.9150,1.0292,36.0000
+C-HI,peak band wholly ambient,mach_face,fixed band at pressure face,4,0.8768,0.8540,0.8976,4.0000
+C-HI,peak band wholly ambient,mach_face,"peak band, plain jump",4,0.9503,0.9456,0.9562,4.0000
+C-HI,peak band wholly ambient,mach_face,"peak band, stagnation",4,0.8605,0.8568,0.8663,4.0000
+C-HI,peak band wholly ambient,mach_face,ambient-only band,4,0.9503,0.9456,0.9562,4.0000
+C-HI,peak band wholly ambient,mach_face,7 Dec fixed band at old face,4,0.8768,0.8540,0.8976,4.0000
+C-HI,peak band wholly ambient,mach_face,peak band at old face,4,0.9503,0.9456,0.9562,4.0000
+C-HI,peak band wholly ambient,mach_tip,fixed band at pressure face,4,0.8866,0.8458,0.9321,4.0000
+C-HI,peak band wholly ambient,mach_tip,"peak band, plain jump",4,0.9798,0.9137,1.0361,4.0000
+C-HI,peak band wholly ambient,mach_tip,"peak band, stagnation",4,0.8871,0.8295,0.9370,4.0000
+C-HI,peak band wholly ambient,mach_tip,ambient-only band,4,0.9798,0.9137,1.0361,4.0000
+C-HI,peak band wholly ambient,mach_tip,7 Dec fixed band at old face,4,0.8866,0.8458,0.9321,4.0000
+C-HI,peak band wholly ambient,mach_tip,peak band at old face,4,0.9798,0.9137,1.0361,4.0000
+C-HI,peak band wholly ambient,mach_propagation,fixed band at pressure face,4,0.8962,0.8860,0.8987,4.0000
+C-HI,peak band wholly ambient,mach_propagation,"peak band, plain jump",4,0.9694,0.9224,1.0149,4.0000
+C-HI,peak band wholly ambient,mach_propagation,"peak band, stagnation",4,0.8798,0.8357,0.9215,4.0000
+C-HI,peak band wholly ambient,mach_propagation,ambient-only band,4,0.9694,0.9224,1.0149,4.0000
+C-HI,peak band wholly ambient,mach_propagation,7 Dec fixed band at old face,4,0.8962,0.8860,0.8987,4.0000
+C-HI,peak band wholly ambient,mach_propagation,peak band at old face,4,0.9694,0.9224,1.0149,4.0000
+C-HI,peak band contains lobe-classified cells,mach_face,fixed band at pressure face,88,0.8394,0.7174,0.9111,57.0000
+C-HI,peak band contains lobe-classified cells,mach_face,"peak band, plain jump",88,0.8541,0.7390,0.9838,53.0000
+C-HI,peak band contains lobe-classified cells,mach_face,"peak band, stagnation",88,0.7775,0.6718,0.8941,38.0000
+C-HI,peak band contains lobe-classified cells,mach_face,ambient-only band,15,0.8740,0.8058,0.9474,12.0000
+C-HI,peak band contains lobe-classified cells,mach_face,7 Dec fixed band at old face,45,0.3281,0.2458,0.8438,14.0000
+C-HI,peak band contains lobe-classified cells,mach_face,peak band at old face,45,0.9724,0.8937,1.0762,42.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,fixed band at pressure face,88,0.8249,0.7291,0.9110,51.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,"peak band, plain jump",88,0.8693,0.7467,0.9861,56.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,"peak band, stagnation",88,0.7929,0.6824,0.8984,43.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,ambient-only band,15,0.9096,0.8644,0.9446,12.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,7 Dec fixed band at old face,45,0.3281,0.2297,0.7506,11.0000
+C-HI,peak band contains lobe-classified cells,mach_tip,peak band at old face,45,0.9839,0.9314,1.0538,44.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,fixed band at pressure face,35,0.8678,0.7824,0.9076,24.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,"peak band, plain jump",35,0.9780,0.9182,1.0421,31.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,"peak band, stagnation",35,0.8857,0.8367,0.9478,28.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,ambient-only band,17,0.8754,0.8138,0.9408,13.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,7 Dec fixed band at old face,35,0.7145,0.2986,0.8594,13.0000
+C-HI,peak band contains lobe-classified cells,mach_propagation,peak band at old face,35,0.9803,0.9128,1.0421,32.0000
+C-LO,all unique faces,mach_face,fixed band at pressure face,75,0.9579,0.8512,1.0212,58.0000
+C-LO,all unique faces,mach_face,"peak band, plain jump",75,0.9899,0.8481,1.0581,56.0000
+C-LO,all unique faces,mach_face,"peak band, stagnation",22,0.2044,0.1547,0.5631,0.0000
+C-LO,all unique faces,mach_face,ambient-only band,54,1.0262,0.9851,1.0866,52.0000
+C-LO,all unique faces,mach_face,7 Dec fixed band at old face,46,0.9869,0.9147,1.0229,43.0000
+C-LO,all unique faces,mach_face,peak band at old face,46,1.0179,0.9506,1.0618,45.0000
+C-LO,all unique faces,mach_tip,fixed band at pressure face,85,1.5639,1.3416,1.8929,4.0000
+C-LO,all unique faces,mach_tip,"peak band, plain jump",85,1.6389,1.3537,1.9701,2.0000
+C-LO,all unique faces,mach_tip,"peak band, stagnation",22,0.2102,0.1534,0.7118,5.0000
+C-LO,all unique faces,mach_tip,ambient-only band,64,1.8024,1.5498,2.0616,0.0000
+C-LO,all unique faces,mach_tip,7 Dec fixed band at old face,50,1.6115,1.4761,1.9467,4.0000
+C-LO,all unique faces,mach_tip,peak band at old face,50,1.6761,1.4947,2.0122,2.0000
+C-LO,all unique faces,mach_propagation,fixed band at pressure face,42,0.9984,0.9284,1.1175,38.0000
+C-LO,all unique faces,mach_propagation,"peak band, plain jump",42,1.0442,0.9685,1.1470,36.0000
+C-LO,all unique faces,mach_propagation,"peak band, stagnation",5,0.9615,0.8779,0.9796,5.0000
+C-LO,all unique faces,mach_propagation,ambient-only band,38,1.0164,0.9587,1.0751,34.0000
+C-LO,all unique faces,mach_propagation,7 Dec fixed band at old face,42,0.9984,0.9284,1.0630,38.0000
+C-LO,all unique faces,mach_propagation,peak band at old face,42,1.0442,0.9685,1.1470,35.0000
+C-LO,peak band wholly ambient,mach_face,fixed band at pressure face,44,0.9939,0.9490,1.0564,44.0000
+C-LO,peak band wholly ambient,mach_face,"peak band, plain jump",44,1.0307,0.9864,1.0949,42.0000
+C-LO,peak band wholly ambient,mach_face,"peak band, stagnation",0,,,,
+C-LO,peak band wholly ambient,mach_face,ambient-only band,44,1.0307,0.9864,1.0949,42.0000
+C-LO,peak band wholly ambient,mach_face,7 Dec fixed band at old face,30,0.9939,0.9539,1.0281,30.0000
+C-LO,peak band wholly ambient,mach_face,peak band at old face,30,1.0262,0.9875,1.0762,30.0000
+C-LO,peak band wholly ambient,mach_tip,fixed band at pressure face,54,1.7555,1.4832,2.0039,2.0000
+C-LO,peak band wholly ambient,mach_tip,"peak band, plain jump",54,1.8148,1.5067,2.1015,0.0000
+C-LO,peak band wholly ambient,mach_tip,"peak band, stagnation",0,,,,
+C-LO,peak band wholly ambient,mach_tip,ambient-only band,54,1.8215,1.5106,2.1015,0.0000
+C-LO,peak band wholly ambient,mach_tip,7 Dec fixed band at old face,34,1.7054,1.5213,2.1461,2.0000
+C-LO,peak band wholly ambient,mach_tip,peak band at old face,34,1.7481,1.5553,2.2229,0.0000
+C-LO,peak band wholly ambient,mach_propagation,fixed band at pressure face,28,0.9841,0.9213,1.0413,25.0000
+C-LO,peak band wholly ambient,mach_propagation,"peak band, plain jump",28,1.0142,0.9546,1.0742,25.0000
+C-LO,peak band wholly ambient,mach_propagation,"peak band, stagnation",0,,,,
+C-LO,peak band wholly ambient,mach_propagation,ambient-only band,28,1.0142,0.9546,1.0742,25.0000
+C-LO,peak band wholly ambient,mach_propagation,7 Dec fixed band at old face,28,0.9841,0.9213,1.0413,25.0000
+C-LO,peak band wholly ambient,mach_propagation,peak band at old face,28,1.0142,0.9546,1.0742,25.0000
+C-LO,peak band contains lobe-classified cells,mach_face,fixed band at pressure face,31,0.5874,0.2042,0.9501,14.0000
+C-LO,peak band contains lobe-classified cells,mach_face,"peak band, plain jump",31,0.6078,0.2114,0.9717,14.0000
+C-LO,peak band contains lobe-classified cells,mach_face,"peak band, stagnation",22,0.2044,0.1547,0.5631,0.0000
+C-LO,peak band contains lobe-classified cells,mach_face,ambient-only band,10,1.0116,0.9656,1.0408,10.0000
+C-LO,peak band contains lobe-classified cells,mach_face,7 Dec fixed band at old face,16,0.9121,0.8150,0.9963,13.0000
+C-LO,peak band contains lobe-classified cells,mach_face,peak band at old face,16,0.9854,0.9094,1.0449,15.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,fixed band at pressure face,31,0.7019,0.2025,1.5358,2.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,"peak band, plain jump",31,0.7263,0.2096,1.6430,2.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,"peak band, stagnation",22,0.2102,0.1534,0.7118,5.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,ambient-only band,10,1.7422,1.6340,1.8666,0.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,7 Dec fixed band at old face,16,1.5358,1.2803,1.7551,2.0000
+C-LO,peak band contains lobe-classified cells,mach_tip,peak band at old face,16,1.6430,1.4422,1.8416,2.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,fixed band at pressure face,14,1.1015,0.9674,1.2015,13.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,"peak band, plain jump",14,1.1499,1.0267,1.2118,11.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,"peak band, stagnation",5,0.9615,0.8779,0.9796,5.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,ambient-only band,10,1.0219,0.9841,1.1443,9.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,7 Dec fixed band at old face,14,1.0413,0.9674,1.1315,13.0000
+C-LO,peak band contains lobe-classified cells,mach_propagation,peak band at old face,14,1.1561,1.0267,1.2373,10.0000
+G-HI,all unique faces,mach_face,fixed band at pressure face,73,0.7454,0.6799,0.8128,23.0000
+G-HI,all unique faces,mach_face,"peak band, plain jump",73,0.9218,0.8562,0.9785,65.0000
+G-HI,all unique faces,mach_face,"peak band, stagnation",73,0.8488,0.7887,0.9009,52.0000
+G-HI,all unique faces,mach_face,ambient-only band,41,0.9359,0.8394,1.0212,32.0000
+G-HI,all unique faces,mach_face,7 Dec fixed band at old face,64,0.6787,0.3004,0.8135,20.0000
+G-HI,all unique faces,mach_face,peak band at old face,64,0.9201,0.8513,0.9685,60.0000
+G-HI,all unique faces,mach_tip,fixed band at pressure face,81,0.7210,0.6242,0.9033,23.0000
+G-HI,all unique faces,mach_tip,"peak band, plain jump",81,0.8867,0.8050,1.0495,55.0000
+G-HI,all unique faces,mach_tip,"peak band, stagnation",81,0.8164,0.7409,0.9650,39.0000
+G-HI,all unique faces,mach_tip,ambient-only band,49,0.9735,0.7111,1.1378,23.0000
+G-HI,all unique faces,mach_tip,7 Dec fixed band at old face,72,0.6172,0.3457,0.9472,18.0000
+G-HI,all unique faces,mach_tip,peak band at old face,72,0.8897,0.7897,1.0882,45.0000
+G-HI,all unique faces,mach_propagation,fixed band at pressure face,60,0.7292,0.6683,0.8144,21.0000
+G-HI,all unique faces,mach_propagation,"peak band, plain jump",60,0.9279,0.8572,0.9856,50.0000
+G-HI,all unique faces,mach_propagation,"peak band, stagnation",60,0.8541,0.7891,0.9062,40.0000
+G-HI,all unique faces,mach_propagation,ambient-only band,43,0.9271,0.8558,0.9765,32.0000
+G-HI,all unique faces,mach_propagation,7 Dec fixed band at old face,60,0.7126,0.4878,0.8144,20.0000
+G-HI,all unique faces,mach_propagation,peak band at old face,60,0.9271,0.8510,0.9788,46.0000
+G-HI,peak band wholly ambient,mach_face,fixed band at pressure face,26,0.8256,0.7972,0.8714,19.0000
+G-HI,peak band wholly ambient,mach_face,"peak band, plain jump",26,0.9463,0.9124,1.0167,26.0000
+G-HI,peak band wholly ambient,mach_face,"peak band, stagnation",26,0.8696,0.8386,0.9349,22.0000
+G-HI,peak band wholly ambient,mach_face,ambient-only band,26,0.9463,0.9124,1.0167,26.0000
+G-HI,peak band wholly ambient,mach_face,7 Dec fixed band at old face,26,0.8256,0.7972,0.8714,19.0000
+G-HI,peak band wholly ambient,mach_face,peak band at old face,26,0.9463,0.9124,1.0167,26.0000
+G-HI,peak band wholly ambient,mach_tip,fixed band at pressure face,34,0.9504,0.6737,1.0487,18.0000
+G-HI,peak band wholly ambient,mach_tip,"peak band, plain jump",34,1.0874,0.7898,1.2061,18.0000
+G-HI,peak band wholly ambient,mach_tip,"peak band, stagnation",34,1.0007,0.7254,1.1093,19.0000
+G-HI,peak band wholly ambient,mach_tip,ambient-only band,34,1.0874,0.7898,1.2061,18.0000
+G-HI,peak band wholly ambient,mach_tip,7 Dec fixed band at old face,34,0.9504,0.6737,1.0487,18.0000
+G-HI,peak band wholly ambient,mach_tip,peak band at old face,34,1.0874,0.7898,1.2061,18.0000
+G-HI,peak band wholly ambient,mach_propagation,fixed band at pressure face,26,0.8372,0.7906,0.8732,19.0000
+G-HI,peak band wholly ambient,mach_propagation,"peak band, plain jump",26,0.9585,0.9114,0.9908,26.0000
+G-HI,peak band wholly ambient,mach_propagation,"peak band, stagnation",26,0.8815,0.8382,0.9107,23.0000
+G-HI,peak band wholly ambient,mach_propagation,ambient-only band,26,0.9585,0.9114,0.9908,26.0000
+G-HI,peak band wholly ambient,mach_propagation,7 Dec fixed band at old face,26,0.8372,0.7906,0.8732,19.0000
+G-HI,peak band wholly ambient,mach_propagation,peak band at old face,26,0.9585,0.9114,0.9908,26.0000
+G-HI,peak band contains lobe-classified cells,mach_face,fixed band at pressure face,47,0.7056,0.6632,0.7528,4.0000
+G-HI,peak band contains lobe-classified cells,mach_face,"peak band, plain jump",47,0.8959,0.8514,0.9583,39.0000
+G-HI,peak band contains lobe-classified cells,mach_face,"peak band, stagnation",47,0.8250,0.7838,0.8824,30.0000
+G-HI,peak band contains lobe-classified cells,mach_face,ambient-only band,15,0.7375,0.6322,0.9970,6.0000
+G-HI,peak band contains lobe-classified cells,mach_face,7 Dec fixed band at old face,38,0.4092,0.2049,0.6639,1.0000
+G-HI,peak band contains lobe-classified cells,mach_face,peak band at old face,38,0.8929,0.8493,0.9500,34.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,fixed band at pressure face,47,0.6652,0.6142,0.7423,5.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,"peak band, plain jump",47,0.8507,0.8064,0.9162,37.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,"peak band, stagnation",47,0.7837,0.7423,0.8435,20.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,ambient-only band,15,0.6653,0.5783,0.8287,5.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,7 Dec fixed band at old face,38,0.3767,0.1992,0.5990,0.0000
+G-HI,peak band contains lobe-classified cells,mach_tip,peak band at old face,38,0.8470,0.7910,0.9038,27.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,fixed band at pressure face,34,0.6753,0.6223,0.7201,2.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,"peak band, plain jump",34,0.8965,0.8163,0.9692,24.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,"peak band, stagnation",34,0.8257,0.7515,0.8924,17.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,ambient-only band,17,0.7951,0.6572,0.9122,6.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,7 Dec fixed band at old face,34,0.5550,0.2574,0.6886,1.0000
+G-HI,peak band contains lobe-classified cells,mach_propagation,peak band at old face,34,0.8600,0.7849,0.9513,20.0000
+G-LO,all unique faces,mach_face,fixed band at pressure face,92,0.9092,0.8408,0.9687,77.0000
+G-LO,all unique faces,mach_face,"peak band, plain jump",92,0.9853,0.8872,1.0548,77.0000
+G-LO,all unique faces,mach_face,"peak band, stagnation",92,0.8732,0.7875,0.9373,66.0000
+G-LO,all unique faces,mach_face,ambient-only band,28,0.8515,0.7917,0.9131,20.0000
+G-LO,all unique faces,mach_face,7 Dec fixed band at old face,80,0.8395,0.7128,0.9128,51.0000
+G-LO,all unique faces,mach_face,peak band at old face,80,1.0156,0.9382,1.0824,77.0000
+G-LO,all unique faces,mach_tip,fixed band at pressure face,92,0.9493,0.8760,1.0306,78.0000
+G-LO,all unique faces,mach_tip,"peak band, plain jump",92,1.0212,0.9494,1.1078,76.0000
+G-LO,all unique faces,mach_tip,"peak band, stagnation",92,0.9015,0.8410,0.9885,77.0000
+G-LO,all unique faces,mach_tip,ambient-only band,28,0.9152,0.8222,0.9968,23.0000
+G-LO,all unique faces,mach_tip,7 Dec fixed band at old face,80,0.8660,0.7437,0.9690,52.0000
+G-LO,all unique faces,mach_tip,peak band at old face,80,1.0541,0.9935,1.1389,75.0000
+G-LO,all unique faces,mach_propagation,fixed band at pressure face,80,0.9226,0.8478,1.0426,68.0000
+G-LO,all unique faces,mach_propagation,"peak band, plain jump",80,1.0049,0.9173,1.0916,72.0000
+G-LO,all unique faces,mach_propagation,"peak band, stagnation",80,0.8913,0.8154,0.9732,63.0000
+G-LO,all unique faces,mach_propagation,ambient-only band,30,0.8811,0.7643,0.9700,16.0000
+G-LO,all unique faces,mach_propagation,7 Dec fixed band at old face,80,0.8401,0.6981,0.9457,45.0000
+G-LO,all unique faces,mach_propagation,peak band at old face,80,1.0237,0.9271,1.0998,72.0000
+G-LO,peak band wholly ambient,mach_face,fixed band at pressure face,0,,,,
+G-LO,peak band wholly ambient,mach_face,"peak band, plain jump",0,,,,
+G-LO,peak band wholly ambient,mach_face,"peak band, stagnation",0,,,,
+G-LO,peak band wholly ambient,mach_face,ambient-only band,0,,,,
+G-LO,peak band wholly ambient,mach_face,7 Dec fixed band at old face,0,,,,
+G-LO,peak band wholly ambient,mach_face,peak band at old face,0,,,,
+G-LO,peak band wholly ambient,mach_tip,fixed band at pressure face,0,,,,
+G-LO,peak band wholly ambient,mach_tip,"peak band, plain jump",0,,,,
+G-LO,peak band wholly ambient,mach_tip,"peak band, stagnation",0,,,,
+G-LO,peak band wholly ambient,mach_tip,ambient-only band,0,,,,
+G-LO,peak band wholly ambient,mach_tip,7 Dec fixed band at old face,0,,,,
+G-LO,peak band wholly ambient,mach_tip,peak band at old face,0,,,,
+G-LO,peak band wholly ambient,mach_propagation,fixed band at pressure face,0,,,,
+G-LO,peak band wholly ambient,mach_propagation,"peak band, plain jump",0,,,,
+G-LO,peak band wholly ambient,mach_propagation,"peak band, stagnation",0,,,,
+G-LO,peak band wholly ambient,mach_propagation,ambient-only band,0,,,,
+G-LO,peak band wholly ambient,mach_propagation,7 Dec fixed band at old face,0,,,,
+G-LO,peak band wholly ambient,mach_propagation,peak band at old face,0,,,,
+G-LO,peak band contains lobe-classified cells,mach_face,fixed band at pressure face,92,0.9092,0.8408,0.9687,77.0000
+G-LO,peak band contains lobe-classified cells,mach_face,"peak band, plain jump",92,0.9853,0.8872,1.0548,77.0000
+G-LO,peak band contains lobe-classified cells,mach_face,"peak band, stagnation",92,0.8732,0.7875,0.9373,66.0000
+G-LO,peak band contains lobe-classified cells,mach_face,ambient-only band,28,0.8515,0.7917,0.9131,20.0000
+G-LO,peak band contains lobe-classified cells,mach_face,7 Dec fixed band at old face,80,0.8395,0.7128,0.9128,51.0000
+G-LO,peak band contains lobe-classified cells,mach_face,peak band at old face,80,1.0156,0.9382,1.0824,77.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,fixed band at pressure face,92,0.9493,0.8760,1.0306,78.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,"peak band, plain jump",92,1.0212,0.9494,1.1078,76.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,"peak band, stagnation",92,0.9015,0.8410,0.9885,77.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,ambient-only band,28,0.9152,0.8222,0.9968,23.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,7 Dec fixed band at old face,80,0.8660,0.7437,0.9690,52.0000
+G-LO,peak band contains lobe-classified cells,mach_tip,peak band at old face,80,1.0541,0.9935,1.1389,75.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,fixed band at pressure face,80,0.9226,0.8478,1.0426,68.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,"peak band, plain jump",80,1.0049,0.9173,1.0916,72.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,"peak band, stagnation",80,0.8913,0.8154,0.9732,63.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,ambient-only band,30,0.8811,0.7643,0.9700,16.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,7 Dec fixed band at old face,80,0.8401,0.6981,0.9457,45.0000
+G-LO,peak band contains lobe-classified cells,mach_propagation,peak band at old face,80,1.0237,0.9271,1.0998,72.0000
+all,all unique faces,mach_face,fixed band at pressure face,332,0.8585,0.7187,0.9470,219.0000
+all,all unique faces,mach_face,"peak band, plain jump",332,0.9368,0.8415,1.0321,255.0000
+all,all unique faces,mach_face,"peak band, stagnation",279,0.8220,0.7222,0.9067,160.0000
+all,all unique faces,mach_face,ambient-only band,142,0.9515,0.8489,1.0309,120.0000
+all,all unique faces,mach_face,7 Dec fixed band at old face,239,0.8156,0.5948,0.9139,132.0000
+all,all unique faces,mach_face,peak band at old face,239,0.9724,0.9081,1.0586,228.0000
+all,all unique faces,mach_tip,fixed band at pressure face,350,0.9039,0.7175,1.0937,160.0000
+all,all unique faces,mach_tip,"peak band, plain jump",350,0.9882,0.8199,1.1639,193.0000
+all,all unique faces,mach_tip,"peak band, stagnation",287,0.8471,0.7170,0.9481,168.0000
+all,all unique faces,mach_tip,ambient-only band,160,1.1031,0.8848,1.6511,62.0000
+all,all unique faces,mach_tip,7 Dec fixed band at old face,251,0.8602,0.5538,1.0681,89.0000
+all,all unique faces,mach_tip,peak band at old face,251,1.0430,0.9471,1.2198,170.0000
+all,all unique faces,mach_propagation,fixed band at pressure face,221,0.8778,0.7856,0.9878,155.0000
+all,all unique faces,mach_propagation,"peak band, plain jump",221,0.9780,0.9073,1.0593,193.0000
+all,all unique faces,mach_propagation,"peak band, stagnation",184,0.8752,0.8149,0.9351,140.0000
+all,all unique faces,mach_propagation,ambient-only band,132,0.9379,0.8422,1.0149,99.0000
+all,all unique faces,mach_propagation,7 Dec fixed band at old face,221,0.8221,0.6725,0.9241,120.0000
+all,all unique faces,mach_propagation,peak band at old face,221,0.9803,0.9118,1.0738,189.0000
+all,peak band wholly ambient,mach_face,fixed band at pressure face,74,0.9326,0.8532,1.0113,67.0000
+all,peak band wholly ambient,mach_face,"peak band, plain jump",74,1.0004,0.9396,1.0583,72.0000
+all,peak band wholly ambient,mach_face,"peak band, stagnation",30,0.8645,0.8477,0.9199,26.0000
+all,peak band wholly ambient,mach_face,ambient-only band,74,1.0004,0.9396,1.0583,72.0000
+all,peak band wholly ambient,mach_face,7 Dec fixed band at old face,60,0.9095,0.8384,0.9925,53.0000
+all,peak band wholly ambient,mach_face,peak band at old face,60,0.9900,0.9358,1.0417,60.0000
+all,peak band wholly ambient,mach_tip,fixed band at pressure face,92,1.4168,0.9844,1.8369,24.0000
+all,peak band wholly ambient,mach_tip,"peak band, plain jump",92,1.4895,1.0929,1.9124,22.0000
+all,peak band wholly ambient,mach_tip,"peak band, stagnation",38,0.9532,0.7481,1.0847,23.0000
+all,peak band wholly ambient,mach_tip,ambient-only band,92,1.4895,1.0929,1.9124,22.0000
+all,peak band wholly ambient,mach_tip,7 Dec fixed band at old face,72,1.2977,0.9463,1.6493,24.0000
+all,peak band wholly ambient,mach_tip,peak band at old face,72,1.3772,1.0365,1.7316,22.0000
+all,peak band wholly ambient,mach_propagation,fixed band at pressure face,58,0.8962,0.8213,0.9764,48.0000
+all,peak band wholly ambient,mach_propagation,"peak band, plain jump",58,0.9709,0.9271,1.0286,55.0000
+all,peak band wholly ambient,mach_propagation,"peak band, stagnation",30,0.8815,0.8344,0.9139,27.0000
+all,peak band wholly ambient,mach_propagation,ambient-only band,58,0.9709,0.9271,1.0286,55.0000
+all,peak band wholly ambient,mach_propagation,7 Dec fixed band at old face,58,0.8962,0.8213,0.9764,48.0000
+all,peak band wholly ambient,mach_propagation,peak band at old face,58,0.9709,0.9271,1.0286,55.0000
+all,peak band contains lobe-classified cells,mach_face,fixed band at pressure face,258,0.8376,0.6943,0.9314,152.0000
+all,peak band contains lobe-classified cells,mach_face,"peak band, plain jump",258,0.9052,0.7874,1.0159,183.0000
+all,peak band contains lobe-classified cells,mach_face,"peak band, stagnation",249,0.8135,0.7032,0.9028,134.0000
+all,peak band contains lobe-classified cells,mach_face,ambient-only band,68,0.8637,0.7858,0.9619,48.0000
+all,peak band contains lobe-classified cells,mach_face,7 Dec fixed band at old face,179,0.7168,0.3782,0.8836,79.0000
+all,peak band contains lobe-classified cells,mach_face,peak band at old face,179,0.9713,0.8982,1.0703,168.0000
+all,peak band contains lobe-classified cells,mach_tip,fixed band at pressure face,258,0.8616,0.6675,0.9693,136.0000
+all,peak band contains lobe-classified cells,mach_tip,"peak band, plain jump",258,0.9381,0.7858,1.0461,171.0000
+all,peak band contains lobe-classified cells,mach_tip,"peak band, stagnation",249,0.8396,0.7152,0.9269,145.0000
+all,peak band contains lobe-classified cells,mach_tip,ambient-only band,68,0.9116,0.7943,1.0348,40.0000
+all,peak band contains lobe-classified cells,mach_tip,7 Dec fixed band at old face,179,0.7377,0.3614,0.9360,65.0000
+all,peak band contains lobe-classified cells,mach_tip,peak band at old face,179,1.0136,0.9302,1.1167,148.0000
+all,peak band contains lobe-classified cells,mach_propagation,fixed band at pressure face,163,0.8703,0.7626,0.9893,107.0000
+all,peak band contains lobe-classified cells,mach_propagation,"peak band, plain jump",163,0.9788,0.9059,1.0791,138.0000
+all,peak band contains lobe-classified cells,mach_propagation,"peak band, stagnation",154,0.8715,0.8058,0.9588,113.0000
+all,peak band contains lobe-classified cells,mach_propagation,ambient-only band,74,0.8947,0.7643,0.9819,44.0000
+all,peak band contains lobe-classified cells,mach_propagation,7 Dec fixed band at old face,163,0.7608,0.5912,0.9110,72.0000
+all,peak band contains lobe-classified cells,mach_propagation,peak band at old face,163,0.9818,0.9093,1.0936,134.0000

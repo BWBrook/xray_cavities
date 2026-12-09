@@ -1,0 +1,12 @@
+case,standoff,peak_band_wholly_ambient,sides,median_peak_mach,max_peak_mach,median_face_kinematic_mach,median_offset_kpc,median_age_myr
+C-HI,face at or inside tip,False,72,4.7422,7.4034,6.5249,0.0000,32.4997
+C-HI,face outside tip,False,24,4.8964,7.5903,4.4339,1.0770,8.9991
+C-HI,face outside tip,True,4,4.1661,4.2304,4.3738,2.3718,6.9992
+C-LO,face at or inside tip,False,20,1.4745,1.9060,7.0022,-0.2044,5.4995
+C-LO,face outside tip,False,15,1.2948,1.5236,1.3417,2.3569,14.9998
+C-LO,face outside tip,True,56,1.1273,1.3200,1.1160,8.1368,31.9992
+G-HI,face at or inside tip,False,19,13.7950,16.3106,15.9123,0.0000,41.9993
+G-HI,face outside tip,False,37,12.0130,16.0759,12.5847,2.2766,27.9992
+G-HI,face outside tip,True,34,9.2285,14.2574,9.4383,8.1849,12.4993
+G-LO,face at or inside tip,False,15,3.1945,4.1302,8.3958,0.0000,5.9992
+G-LO,face outside tip,False,85,2.7832,4.7602,2.7778,1.1666,28.9999

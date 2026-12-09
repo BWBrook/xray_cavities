@@ -1,0 +1,5 @@
+case,sides_with_lobe_in_peak_band,sides_with_dense_plane,median_dense_plane_density_over_initial,median_dense_plane_max_tracer,median_dense_plane_lobe_area_fraction,median_dense_plane_over_crest_pressure,dense_plane_at_least_half_crest,median_crest_density_over_initial,crest_density_at_least_initial
+C-HI,96,96,1.5338,0.1476,0.9564,1.0000,96,1.3139,70
+C-LO,35,35,1.0491,0.8283,0.1622,1.0000,35,1.0248,25
+G-HI,56,56,3.2051,0.0621,0.8160,1.0000,56,3.2051,51
+G-LO,100,100,1.6353,0.0059,0.3885,1.0000,100,1.1423,59

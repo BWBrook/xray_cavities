@@ -1,0 +1,11 @@
+atmosphere,measure,pairs,hi_larger,distinct_outputs
+C,fixed band,91,91,50
+C,peak band,91,91,50
+C,"peak band, both wholly ambient",0,0,0
+C,ambient-only band,2,2,2
+C,face kinematics,75,62,42
+G,fixed band,90,90,46
+G,peak band,90,90,46
+G,"peak band, both wholly ambient",0,0,0
+G,ambient-only band,9,9,8
+G,face kinematics,73,73,37
