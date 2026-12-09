@@ -65,6 +65,49 @@ def test_disk_means_and_ambient_pressure_match_direct_three_dimensional_integrat
         five.validate_controls({**data, **bad}, historical.profiles(v, g))
 
 
+def test_five_cut_integrals_match_cell_oracle_at_ties_and_empty_planes():
+    g = fixture_grid()
+    v = fields(g, 1)
+    iz, iy, ix = np.indices(v["prs"].shape)
+    boundary_values = [value for cut in five.TRACER_CUTS for value in (cut, np.nextafter(cut, np.inf))]
+    near_cuts = np.array([0., *boundary_values, 1.])
+    v["tr1"] = near_cuts[(ix + 3 * iy + 2 * iz) % len(near_cuts)]
+    v["tr1"][0], v["tr1"][-1] = 1., 0.
+    v["prs"] = 0.3 + ix**2 / 7 + iz / 5
+    v["rho"] = 0.1 + 0.5 * v["tr1"] + (iy + 1) / (ix + 1)
+    result = five.disk_profiles(v, g, stripe=3)
+    for disk, radius in enumerate(five.RADII):
+        for k in range(len(g.z)):
+            samples = [(g.dx[x] * g.dy[y], v["tr1"][k, y, x], v["prs"][k, y, x], v["rho"][k, y, x])
+                       for x in range(len(g.x)) for y in range(len(g.y)) if g.x[x]**2 + g.y[y]**2 <= radius**2]
+            for cut_index, cut in enumerate(five.TRACER_CUTS):
+                selected = [(area, pressure, density) for area, tracer, pressure, density in samples if tracer <= cut]
+                expected = [sum(a for a, _, _ in selected), sum(a * p for a, p, _ in selected),
+                            sum(a * rho for a, _, rho in selected)]
+                measured = [result[name][disk, cut_index, k] for name in five.CUT_FIELDS]
+                np.testing.assert_allclose(measured, expected, rtol=1e-14, atol=0)
+        positive = five.band_summary(result, disk, "positive_z", 8, 11)
+        negative = five.band_summary(result, disk, "negative_z", 8, 11)
+        for cut in five.TRACER_CUTS:
+            assert positive[f"tracer_le_{cut:g}_p_code"] == pytest.approx(positive["p_code"])
+            assert positive[f"tracer_le_{cut:g}_rho_code"] == pytest.approx(positive["rho_code"])
+            assert negative[f"tracer_le_{cut:g}_volume_fraction"] == 0.
+            assert negative[f"tracer_le_{cut:g}_p_code"] is None
+            assert negative[f"tracer_le_{cut:g}_rho_code"] is None
+            for side, sign in (("negative_z", -1), ("positive_z", 1)):
+                ids = [(k, y, x) for k, z in enumerate(g.z) for y, pos_y in enumerate(g.y)
+                       for x, pos_x in enumerate(g.x) if 1 < sign * z < 6 and pos_x**2 + pos_y**2 <= radius**2
+                       and v["tr1"][k, y, x] <= cut]
+                weights = [g.dx[x] * g.dy[y] * g.dz[k] for k, y, x in ids]
+                band = five.band_summary(result, disk, side, 1, 6)
+                assert band[f"tracer_le_{cut:g}_p_code"] == pytest.approx(np.average([v["prs"][idx] for idx in ids], weights=weights))
+                assert band[f"tracer_le_{cut:g}_rho_code"] == pytest.approx(np.average([v["rho"][idx] for idx in ids], weights=weights))
+    invalid = result["cut_density_area_code_kpc2"].copy()
+    invalid[:, 0, 0] = 1.
+    with pytest.raises(ValueError, match="integral"):
+        five.validate_cut_sums({**result, "cut_density_area_code_kpc2": invalid})
+
+
 def test_bound_extraction_and_fixed_geometry_comparison(tmp_path, monkeypatch):
     g, case = fixture_grid(), "G-HI"
     stage = tmp_path / "stage"
@@ -94,7 +137,7 @@ def test_bound_extraction_and_fixed_geometry_comparison(tmp_path, monkeypatch):
         history.append(dict(index=i, age_myr=i, shape=list(v["prs"].shape), timestep=f"Timestep_{i}",
                             time_code=i, native=native, fixed_receipt_sha256="a" * 64))
         registered.append(dict(index=i, age_myr=i, native_sha256=native["sha256"], fixed_sha256="a" * 64))
-        controls.append(dict(case=case, index=i, native_sha256=native["sha256"], fixed_receipt_sha256="a" * 64,
+        controls.append(dict(case=case, index=i, actual_age_myr=i, native_sha256=native["sha256"], fixed_receipt_sha256="a" * 64,
                              axes_sha256=axes_sha, profile_sha256=five.sha(old)))
     request = runs / "request.json"
     request.write_text(json.dumps(dict(case=case, history=history)))
@@ -136,6 +179,14 @@ def test_bound_extraction_and_fixed_geometry_comparison(tmp_path, monkeypatch):
     assert float(complete[-1]["pressure_jump"]) > 2 and float(complete[-1]["ambient_only_pressure_jump"]) == pytest.approx(2)
     assert float(complete[-1]["mach_pressure"]) == pytest.approx(five.mach(float(complete[-1]["pressure_jump"])))
     assert float(complete[-1]["ambient_only_mach_pressure"]) == pytest.approx(five.mach(2))
+    assert float(complete[-1]["tracer_le_0.1_p_code_down"]) == pytest.approx(2)
+    assert float(complete[-1]["tracer_le_0.5_rho_code_down"]) > 0
+    returned = five.load_returned_profiles(output, receipts)
+    np.testing.assert_array_equal(returned[case, 1]["tracer_cuts"], five.TRACER_CUTS)
+    receipt = output / f"{case}_0001.json"
+    receipt.write_text(json.dumps({**json.loads(receipt.read_text()), "tracer_cuts": [0.001]}))
+    with pytest.raises(ValueError, match="Unbound returned"):
+        five.load_returned_profiles(output, receipts)
     args.archived_controls, args.profiles = True, legacy
     five.compare(args)
     with args.output.open() as stream:
