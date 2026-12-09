@@ -1,0 +1,6 @@
+case,sides,old_qualified,new_unique,new_multiple,old_qualified_and_new_unique,new_unique_after_old_unqualified,search_reaches_wall,initial_false_candidates,old_paired_bands,old_median_peak_over_fixed,old_width_stable,old_clean_peaks,old_stable_clean_peaks,new_paired_bands,new_median_peak_over_fixed,new_width_stable,new_clean_peaks,new_stable_clean_peaks
+C-HI,100,56,100,0,56,44,13,0,56,2.7153267916165857,37,4,4,100,1.032465739517725,66,4,4
+C-LO,100,49,91,9,46,45,0,0,49,1.0371288507777094,49,32,32,91,1.0382494094351127,91,56,56
+G-HI,94,74,90,0,74,16,16,0,74,1.3427096882404417,67,32,31,90,1.2042765780658797,83,34,33
+G-LO,100,88,100,0,88,12,0,0,88,1.2353200488127791,85,0,0,100,1.0675421514463086,98,0,0
+all,394,267,381,9,264,117,29,0,267,1.2300155653247655,238,68,67,381,1.056202853110376,338,94,93

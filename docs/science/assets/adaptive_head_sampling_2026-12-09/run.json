@@ -1,0 +1,19 @@
+{
+  "control_groups": 0,
+  "current_sides": 394,
+  "initial_reference_snapshots": 4,
+  "pressure_status": {
+    "multiple": 9,
+    "none": 4,
+    "unique": 381
+  },
+  "previous_table_sha256": "84836c6ca41961327d990fd24b452636ab900befa73beee99f257286433e0115",
+  "protocol_sha256": "e42ee81f174182b1457054532a6832fcffb92f21a37b0aa4a1549f9fd84b1204",
+  "sha256": {
+    "case_summary.csv": "029c2b65b7e17f05806378cbe1e2f35406fc2ee70e9643e427cd10856ae89911",
+    "measurements.csv.gz": "efe2b5a5b0e47d3490476fb015850a871c99b242e71f946dace38933161011a7",
+    "review_profiles.csv.gz": "359dfe942ce44e73818f54ad964d0f893c291ac607e09f6059a5fb058d052ff8",
+    "sides.csv": "aa7c4eccaf4ec818fa64144ac5639048cdde433b15eda0463f34f533757cc2f9"
+  },
+  "snapshots": 201
+}

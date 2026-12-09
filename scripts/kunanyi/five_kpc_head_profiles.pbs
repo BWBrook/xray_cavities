@@ -1,0 +1,22 @@
+#!/bin/bash
+#PBS -N head_disk5
+#PBS -q normal
+#PBS -J 0-3
+#PBS -l select=1:ncpus=1:mem=4gb
+#PBS -l walltime=01:30:00
+#PBS -m ae
+#PBS -j oe
+#PBS -r y
+set -euo pipefail
+umask 077
+cd "${PBS_O_WORKDIR:?}"
+printf '%s  stage.sha256\n' "${FIVE_STAGE_SHA:?}" | sha256sum --check --quiet -
+sha256sum --check --quiet stage.sha256
+ref="${CLOCK_REFERENCE_STAGE:?}"
+(cd "$ref" && printf '%s  stage.sha256\n' '6d891b93b5905a686d7f6c457cba881bab4e1df6a892cdcc7da39d56cdca3215' | sha256sum --check --quiet - && sha256sum --check --quiet stage.sha256)
+export PYTHONPATH="$ref/science" PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+cases=(C-HI C-LO G-HI G-LO)
+/share/apps/software/Anaconda3/2024.02-1/bin/python -u five_kpc_head_profiles.py extract \
+    --stage "$ref" --case "${cases[${PBS_ARRAY_INDEX:?}]}" \
+    --legacy-profiles "${HEAD_LEGACY_PROFILES:?}" --receipts profile_receipts.csv --output results
