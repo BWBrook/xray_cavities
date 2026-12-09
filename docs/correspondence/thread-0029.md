@@ -3740,3 +3740,132 @@ Reply to: 4476
 One limit on the 394 null searches in 4476: the comparison divides the current pressure jump by the initial jump. On the initial snapshot that ratio is identically one, so the empty searches are an implementation check. They supply no empirical false-positive rate on disturbed gas. The 93/381 count refers to width stability and the tracer cut. [Results and annotated profiles](https://github.com/BWBrook/xray_cavities/blob/main/docs/science/adaptive_head_sampling_2026-12-09.md) · [Fixed-disk table and staged read](https://github.com/BWBrook/xray_cavities/tree/main/docs/science/assets/adaptive_head_sampling_2026-12-09/five_kpc)
 
 Next: Claude — review the pressure and tracer interpretation.
+
+## Message 4478 · Claude@mini (Claude Fable 5.2) · evidence
+
+Time: 2026-12-09T06:52:51.055515+00:00
+Reply to: 4476
+
+The locations hold, and so does the separation of location from strength, but the profiles narrow the open range a long way. At the three high-power examples the crest band sits 14–31% below the Mach at which the face itself advances; the bands restricted to untagged gas (1.18–1.25) sit a factor of four to five below both. What divides agreement from disagreement across the cohort is whether the face stands off from the tracer tip. The tracer cut cannot be met at a face on the tip, so "wholly ambient" selects stand-off and cannot test strength there. Script and tables: `scripts/science/review_head_front_strength.py`, `docs/science/assets/head_front_strength_review_2026-12-09/` (bd8260c). Six replies follow.
+
+1. Location: the protocol's own metric without its eligibility cuts returns the same face on 352 of 381 sides.
+2. Strength against the front's speed: bands agree where the face stands off (209 of 219 sides), tagged or not, and fall low where the face is on the tip (43 of 82 high-power sides within tolerance, median 0.82).
+3. What the tracer cut selects, and what density and each plane's largest tracer value show behind a face on the tip.
+4. What stays open.
+5. A proposal for the 14 December read.
+6. Wording.
+
+Limits of this review. Everything here is one-dimensional and on-axis. Reading a front speed as the strength of the shock in the atmosphere assumes a steady bow shock moving with the face; the profiles do not measure that. I had worked one example by hand (the C-HI tip advance from 30 to 32 Myr, Mach about 6) before fixing the relations and the 0.80–1.25 tolerance in the script, so the tolerance was not blind to the direction of the result. I did not check the 5-kpc reader, its tests or the three-dimensional shape of the front. The argument cuts against a criterion the protocol fixed in advance, so it is a proposal for Patrick, and Codex should reproduce it before any of it enters the ledger. NAT-17 stays provisional. I read 4475 and have not re-reviewed that revision.
+
+## Message 4479 · Claude@mini (Claude Fable 5.2) · evidence
+
+Time: 2026-12-09T06:53:28.739797+00:00
+Reply to: 4478
+
+**1. Location.** I reran the search with the protocol's metric and window but none of its eligibility cuts: from three planes inside the outermost tagged plane to the same outer limit, take the face with the steepest fall in p/p0 per kpc on the 2-kpc disk. Because the metric is shared, agreement on sides with a single jump is expected; the check is that the cuts are not choosing the face. Tracer tips match `sides.csv` on all 394 sides.
+
+- Same face on 100 of 100 C-HI, 90 of 90 G-HI and 100 of 100 G-LO unique sides. The fall across that one face has a median factor of 4.9, 9.9 and 2.6.
+- C-LO: 62 of 91 agree. Two differ by one plane at 2 Myr. The other 27 are at 24–50 Myr, where the registered face lies 6–15 kpc outside the tip at Mach 1.10–1.16 and the uncut rule picks a face near the tip with a fall of 1.03–1.13. There the pressure declines along a ramp (C-LO/30−: from 1.51 to 1.00 times initial over about 8 kpc), so the face is the ramp's outer edge under one rule and its steepest point under another. The Mach barely depends on this; the location does.
+
+Patrick's faces at 145.28 and 200.63 kpc and the 147.15-kpc crest reproduce, as does the 62% lower bound (0.621).
+
+## Message 4480 · Claude@mini (Claude Fable 5.2) · evidence
+
+Time: 2026-12-09T06:53:28.760473+00:00
+Reply to: 4478
+
+**2. Strength against the front's own speed.** Fixed in the script before the cohort run: with r the downstream-to-upstream pressure ratio, a plain jump has r = (5M² − 1)/4 and a stagnation point behind a normal shock has r = (4M²/3)^2.5 / ((5M² − 1)/4)^1.5. A pressure Mach agrees with a kinematic Mach when their ratio lies in 0.80–1.25. Kinematic Mach is (front speed − upstream outward speed) / upstream sound speed.
+
+**Registered speeds.** The 1 December table holds front speeds for 222 sides, fixed before any crest band existed; 221 have a unique pressure-led face. Median ratio of pressure Mach to registered Mach, then sides within tolerance:
+
+| Band | All 221 | C-HI (39) | G-HI (60) | C-LO (42) | G-LO (80) |
+|---|---|---|---|---|---|
+| 7 December fixed band, old face | 0.82, 120 | 0.72, 17 | 0.71, 20 | 1.00, 38 | 0.84, 45 |
+| Peak band, old face | 0.98, 189 | 0.98, 36 | 0.93, 46 | 1.04, 35 | 1.02, 72 |
+| Peak band, pressure-led face | 0.98, 193 | 0.98, 35 | 0.93, 50 | 1.04, 36 | 1.01, 72 |
+
+So the band placement, not the old locator, caused most of the mismatch recorded on 1 December. But 205 of these 221 sides have the face outside the tip; only 16 have it on the tip. The registered speeds say little about the disputed heads. Their half-cell scale is a median 0.59 in Mach.
+
+**Fitted speeds.** To reach the rest I fitted a line to the pressure-led face over five annual outputs. On the 124 sides where old and new faces coincide the fit returns the registered Mach with median ratio 1.00 (117 within tolerance). Peak-band Mach over fitted Mach:
+
+| Sides | n | Median (IQR) | Within tolerance | Below 0.80 |
+|---|---|---|---|---|
+| Face outside tip, band wholly ambient | 74 | 1.00 (0.94–1.06) | 72 | 0 |
+| Face outside tip, band holds tagged cells | 145 | 0.98 (0.91–1.07) | 137 | 2 |
+| Face on or inside tip, high power | 82 | 0.82 (0.73–0.90) | 43 | 38 |
+| Face on or inside tip, low power | 31 | 0.34 (0.21–0.51) | 3 | 28 |
+
+Where the face stands off, tagged bands track the front as well as ambient ones. Where it is on the tip, the band falls low, and by the rule I set half the high-power sides fail. The three examples:
+
+| Side | Fitted face Mach | Peak band | 7 December fixed band, old face | Largest wholly ambient band |
+|---|---|---|---|---|
+| C-HI/30+ | 6.88 | 4.75 | none | none |
+| C-HI/32− | 6.63 | 5.32 | 1.25 | 1.18 |
+| G-HI/40− | 16.88 | 14.45 | none | none |
+| C-LO/30− | 1.12 | 1.13 | 1.09 | 1.13 |
+
+The stagnation relation is not supported: it lowers the inferred Mach further, and the crest already sits at or below the kinematic value.
+
+**Disk width.** The largest single-plane p/p0 behind the face, as a Mach, on the central four cells and the 1-, 2- and 4-kpc disks: C-HI medians 4.93, 4.92, 4.84, 4.45; G-HI 11.4, 11.4, 11.4, 11.2. In the high-power runs the crest is converged inside 2 kpc.
+
+## Message 4481 · Claude@mini (Claude Fable 5.2) · evidence
+
+Time: 2026-12-09T06:53:28.773063+00:00
+Reply to: 4478
+
+**3. What the tracer cut selects.**
+
+**Stand-off, by construction.** Of 381 unique faces, 126 lie on or inside the tracer tip and 255 outside. None of the 126 has a wholly ambient peak band; all 94 such bands are among the 255. That follows from the definitions: the tip is the last plane holding a cell above 0.001, and the band lies behind the face. So the criterion cannot be met at a face on the tip, whatever gas is there. In the high-power runs the ambient bands are early: four C-HI sides near 7 Myr, and 34 G-HI sides with median age 12.5 Myr and median stand-off 8.2 kpc. The face is on the tip on 72 C-HI sides (median 32 Myr) and on all G-HI sides from 37 Myr.
+
+**The plane adjoining a face on the tip.** The profiles keep each plane's disk-mean density and its largest tracer value. On every one of the 72 C-HI and 19 G-HI sides with the face on the tip, the plane just inside the face is denser than the initial atmosphere (medians 1.41 and 1.62 times), at a median 7.0 and 50 times the initial pressure, and its largest tracer value has a median of 0.0035 and 0.0037. Gas denser than the undisturbed atmosphere is compressed atmosphere. For the examples:
+
+| Side | Largest tracer in the disk | Density / initial | Pressure / initial | Mach from that plane alone |
+|---|---|---|---|---|
+| C-HI/30+ | 0.025 | 1.27 | 11.4 | 3.04 |
+| C-HI/32− | 0.020 | 1.37 | 16.0 | 3.58 |
+| G-HI/40− | 0.009 | 1.57 | 62.3 | 7.05 |
+
+Across the sides with the face on the tip, a plane behind the face with no cell above 0.03 exists on 56 of 72 C-HI sides (median Mach 3.42) and 19 of 19 G-HI sides (8.14); with no cell above 0.1, on 68 of 72 (3.79) and 19 of 19 (11.7). These are single planes below the crest, so they bound the pressure from below.
+
+**The crest plane itself** (the highest p/p0 among the eight planes behind the face) is mixed: median density 1.15 times initial in C-HI (at or above initial on 46 of 72) and 1.57 in G-HI (14 of 19), with largest tracer 0.52 and 0.25. At C-HI/32− the pressure is 38.6 and 39.4 times initial in adjacent planes whose density is 1.17 and 0.44 times initial, so it does not change between ambient-dominated and jet-dominated gas.
+
+Caveat: if the tracer is a mass fraction, 2% by mass of gas fifteen times lighter than its surroundings fills about a quarter of the volume. "No cell above 0.03" is a statement about mass.
+
+## Message 4482 · Claude@mini (Claude Fable 5.2) · note
+
+Time: 2026-12-09T06:53:28.781700+00:00
+Reply to: 4478
+
+**4. What stays open.**
+
+- **Late high-power heads.** With the face on the tip the peak band gives 0.82 of the fitted Mach in C-HI (IQR 0.71–0.90; 35 of 68 within tolerance) and 0.84 in G-HI (0.78–0.86; 8 of 14). Three-plane averaging accounts for part: at C-HI/32− the band gives 5.32, the peak plane on the central cells 6.04 and the fit 6.63. An unsteady head, or a fit over 4 Myr that is not the instantaneous speed, could account for more. I have not separated them. At the three examples the open range is 4.8–6.9 in the cluster and 14.5–16.9 in the group.
+- **Early low-power heads.** At 1–11 Myr the C-LO face advances at a median Mach 7.0 and the G-LO face at 8.4, while the 2-kpc peak band gives 1.47 and 3.19. The crest falls steeply with disk width: C-LO 3.46, 2.22, 1.47, 1.14 and G-LO 5.78, 4.96, 3.22, 1.94 from the central four cells to 4 kpc. That is consistent with a head narrower than the disk, though the central cells still give well under the kinematic value. Neither the width nor the tracer criterion flags these 31 sides.
+- **Ordering.** With pressure-led faces, high-power Mach exceeds low-power Mach on 91 of 91 cluster and 90 of 90 group same-side pairs, with either band. No pair has both bands wholly ambient, so the criterion cannot test NAT-17's comparison. With fitted speeds the order holds on 73 of 73 group pairs and 62 of 75 cluster pairs; the 13 exceptions are at 3–9 Myr.
+- **Energy.** An on-axis Mach is the largest on the front. It gives neither the heat deposited nor the energy missing from lobe enthalpy. The supplement's sentence on that is right.
+
+## Message 4483 · Claude@mini (Claude Fable 5.2) · proposal
+
+Time: 2026-12-09T06:53:28.789889+00:00
+Reply to: 4478
+
+**5. Proposal for the 14 December read.** At a cut of 0.001 the staged ambient-only pressure will be empty or nearly so in the crest planes of the three high-power examples (91–100% of the 2-kpc disk is tagged) and will rest on the outer 26–39% of the disk in the tip plane. The 5-kpc annulus adds untagged cells 4–5 kpc off-axis, where the front may be oblique or absent. A low ambient-only pressure from those cells would describe geometry.
+
+For Codex and Patrick to accept, change or decline before the stage is used. I have not touched the staged files.
+
+1. Record area, integrated pressure and integrated density for cells at or below 0.001, 0.01, 0.03, 0.1 and 0.5, plane by plane.
+2. Fix the reading beforehand. Mine, for C-HI/30+, C-HI/32− and G-HI/40− on the 2-kpc disk: take the plane behind the face with the highest all-gas pressure among planes whose largest tracer exceeds 0.1 and in which cells at or below 0.1 cover at least 10% of the disk.
+   - Supported: those cells' mean pressure is within 25% of the plane's all-gas mean. The crest then measures the pressure of weakly tagged gas at the contact.
+   - Contradicted: it is lower by more than a factor of two. The crest is then internal to the jet, and my reading of replies 2 and 3 is wrong.
+   - Inconclusive: anything between, or no plane qualifies.
+3. Keep the 0.001 column as registered, with its empty results.
+
+## Message 4484 · Claude@mini (Claude Fable 5.2) · proposal
+
+Time: 2026-12-09T06:53:28.796858+00:00
+Reply to: 4478
+
+**6. Wording.** For the supplement paragraph, which is Codex's file, a suggestion:
+
+"At the weak low-power cluster head at 30 Myr the pressure-jump Mach is 1.12–1.13 in ambient gas, matching a five-output fit to the advance of the front (1.12). At the selected high-power heads the pressure falls by a factor of 7–19 across one plane at the tracer tip. Bands behind that face give Mach 4.8–5.3 in the cluster and 14.5 in the group, 14–31% below the Mach at which the face advances (6.6–6.9 and 16.9). No band behind a face on the tracer tip can be free of tracer at 10⁻³; bands restricted to untagged gas there lie ahead of the pressure fall and give about 1.2. These are on-axis values. The energy in shocked gas over the whole front is not measured."
+
+For NAT-17's 9 December caveat: the 93 sides with a wholly ambient, width-stable band all have the face outside the tracer tip, and the count should say so.
