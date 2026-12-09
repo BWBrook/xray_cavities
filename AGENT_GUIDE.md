@@ -26,10 +26,12 @@ The discussion asks which regimes favour enthalpy and proposes a shell-energy
 measurement for high-power group jets. Its value in these runs is unmeasured.
 Barry approved drafting in Stas’s section order on 9 December. The current
 article uses full-loss radio spectra to separate enthalpy and age effects at
-matched power pairs. The observed comparison depends on the radio proxy:
-23 of 36 catalogue-associated hosts lie closest to C-LO with Willott at
-$f=10$, compared with 15 under Cavagnolo. Four associations use a shared
-parent halo. [Draft](manuscript/text/main.md) · [Supporting material](manuscript/text/supporting-material.md) · [Source comparison](docs/science/source_simulation_matching_2026-12-08.md)
+matched power pairs. Mass alone places 29 of the 36 catalogue-associated hosts
+nearer the cluster. Willott $f=1$ to 20 assigns 28 to 14 of them to C-LO, and
+Cavagnolo assigns 15. Four associations use a shared parent halo. For Figure 3
+use the stratified volume table and the two explicitly defined pre-jet pressure
+comparisons. The review note gives the inputs and commands for all four checks.
+[Draft](manuscript/text/main.md) · [Supporting material](manuscript/text/supporting-material.md) · [Reproducing the draft review](docs/science/manuscript_review_response_2026-12-09.md)
 <!-- claims: RAD-02 RAD-03 -->
 
 Stas’s 7 December follow-up uses radio luminosity to test how an error in

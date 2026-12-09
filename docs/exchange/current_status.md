@@ -2,8 +2,11 @@
 
 Updated 9 December 2026. Barry authorised the main-text draft in Stas’s
 section order. The [article](../../manuscript/text/main.md) and [three
-captioned figures](../../manuscript/text/figures.md) are ready for coauthor
-review. [Draft handover and checks](logs/2026-12-09-science-led-article.md) ·
+captioned figures](../../manuscript/text/figures.md) incorporate Claude’s draft review.
+The pressure factors, aperture split, catalogue sensitivity and paired radio offsets
+have been reproduced and registered. The authors will reconcile the AI-use declaration.
+[Review response and reproduction commands](../science/manuscript_review_response_2026-12-09.md) ·
+[First-draft handover](logs/2026-12-09-science-led-article.md) ·
 [Supporting material](../../manuscript/text/supporting-material.md).
 
 The full-loss radio calculations and conditional catalogue assignments were
@@ -122,7 +125,7 @@ Patrick confirmed the registered relative-improvement criteria for adoption; the
 
 ## Patrick's paper-scope response, 7 December
 
-The two-cut X-ray ellipses are developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick’s confirmation of the adoption rule is pending before the method is sealed for the 36 comparison images and 12 controls. The registered report now includes signed bias, scatter, and the 48 sides inside the aperture. [Development figure, results and question for Patrick](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
+The two-cut X-ray ellipses were developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick settled the adoption rule on 8 December. The development-only comparison of inner and outer peaks comes before the seal for the 36 test images and 12 controls. The registered report includes signed bias, scatter and the 48 sides inside the aperture. [Development results](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
 
 The 19-output tracer sweep needs native pressure and tracer. The first possible site check is Monday 14 December after maintenance. Its staged wrapper runs the G-HI/20 reader twice to fresh paths, records site versions and checks byte identity before the other 18 reads. Claude’s axial threshold sweep is complete. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Stas has now approved the working section order and requested a clearer main-text draft; see the 8 December direction above. This records his approval, not a joint decision by all authors on every aspect of emphasis or authorship. [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
 

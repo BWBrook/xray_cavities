@@ -8,7 +8,8 @@ jet simulations. The current paper primarily tests native cavity enthalpy
 against actual injected energy, initially assuming perfect cavity recovery.
 It then combines each lobe’s enthalpy and dynamical age to estimate jet power
 and compares the sum for the two lobes with mean injector delivery. The X-ray
-comparison isolates how cavity volume errors affect inferred enthalpy. The
+comparison measures the effect of cavity volume errors at supplied lobe pressure,
+then tests how substituting the undisturbed atmospheric pressure changes enthalpy. The
 discussion asks when enthalpy traces jet input and whether measuring a bright
 shocked shell could improve the estimate for a high-power jet in a group.
 [Article draft](manuscript/text/main.md) · [Three figures and captions](manuscript/text/figures.md) · [Supporting tables and checks](manuscript/text/supporting-material.md)
@@ -18,8 +19,10 @@ enthalpy over true age, and enthalpy over buoyant age. In the cluster the
 native buoyant clock counteracts the flattening introduced by enthalpy.
 In the group it strengthens it. The same observed cavity hosts can also
 move between the simulated low- and high-power regimes when the adopted
-radio calibration changes.
-[Stas’s two-page science brief](docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) · [Full-loss radio comparison](docs/science/full_loss_radio_literature_overlays_2026-12-08.md)
+radio calibration changes. At all 19 epochs, applying Cavagnolo’s enthalpy
+and buoyant-age convention widens the gap between the simulated sources and
+the observed mean relation.
+[Stas’s two-page science brief](docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) · [Full-loss radio comparison](docs/science/full_loss_radio_literature_overlays_2026-12-08.md) · [December draft review and evidence](docs/science/manuscript_review_response_2026-12-09.md)
 
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate

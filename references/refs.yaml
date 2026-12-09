@@ -44,6 +44,19 @@ references:
     issue: '2'
     page: '100'
     DOI: 10.1088/0004-637X/730/2/100
+  - id: hardcastleKrause2013Lobes
+    type: article-journal
+    title: Numerical modelling of the lobes of radio galaxies in cluster environments
+    author:
+      - {family: Hardcastle, given: M. J.}
+      - {family: Krause, given: M. G. H.}
+    issued: [{year: 2013}]
+    container-title: Monthly Notices of the Royal Astronomical Society
+    volume: '430'
+    issue: '1'
+    page: 174-196
+    DOI: 10.1093/mnras/sts564
+
   - id: willott1999JetPower
     citation-key: willott1999JetPower
     type: article-journal
@@ -81,6 +94,19 @@ references:
     page: '12'
     DOI: 10.1088/0004-637X/767/1/12
 
+  - id: godfreyShabala2016Distance
+    type: article-journal
+    title: Mutual distance dependence drives the observed jet-power–radio-luminosity scaling relations in radio galaxies
+    author:
+      - {family: Godfrey, given: L. E. H.}
+      - {family: Shabala, given: S. S.}
+    issued: [{year: 2016}]
+    container-title: Monthly Notices of the Royal Astronomical Society
+    volume: '456'
+    issue: '2'
+    page: 1172-1184
+    DOI: 10.1093/mnras/stv2712
+
   - id: mcNamara2012Feedback
     type: article-journal
     title: Mechanical feedback from active galactic nuclei in galaxies, groups and clusters
@@ -101,7 +127,7 @@ references:
     title: A Systematic Study of Radio-induced X-Ray Cavities in Clusters, Groups, and Galaxies
     author:
     - given: L.
-      family: Birzan
+      family: Bîrzan
     - given: D. A.
       family: Rafferty
     - given: B. R.

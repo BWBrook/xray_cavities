@@ -13,6 +13,11 @@ claims:
       10, 20, 30, 40 and 50 Myr; G-HI stops at 40 Myr on this selected surface.
       The primary time rule is trapezoidal and the native enthalpy convention
       remains 2.5pV.
+      At fixed volume, replacing the native mean pressure with the pre-jet
+      pressure at the side centroid gives enthalpy factors of 0.40–0.65
+      (C-HI), 0.95–1.05 (C-LO), 0.10–0.15 (G-HI) and 0.52–0.79 (G-LO). In
+      C-LO the 40–50 Myr enthalpy increment is 1.210 times net delivery in
+      that interval.
     evidence:
       - {path: docs/science/assets/native_delivery_restatement_2026-11-21/primary_selected_ages.csv, commit: 58ce7e6}
       - {path: docs/science/assets/native_delivery_restatement_2026-11-21/verification.json, commit: 58ce7e6}
@@ -28,11 +33,23 @@ claims:
       - {path: docs/science/assets/native_delivery_review_2026-11-21/incremental_ratios.csv, commit: e36bf6e}
       - {path: docs/science/assets/native_delivery_review_2026-11-21/tracer_closure_limits.csv, commit: e36bf6e}
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/pressure_condition.csv, commit: 71cff17}
-    reproduce: .venv/bin/python scripts/science/restate_native_delivery.py
+      - {path: docs/science/assets/draft_revision_2026-12-09/pressure/centroid_pressures.csv, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/pressure/whole_lobes.csv, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/pressure/intervals.csv, commit: 7594fc9}
+      - {path: scripts/science/check_lobe_pressure_condition.py, commit: 7594fc9}
+    reproduce: >-
+      .venv/bin/python scripts/science/restate_native_delivery.py &&
+      .venv/bin/python scripts/science/check_lobe_pressure_condition.py
     test: >-
       Claude independently recomputed the 19 primary rows within all 228
       method and time-rule combinations from the pinned snapshot rates and
       lobe integrals. The largest relative difference was below 5e-16.
+      The 38 native clock-side integrals and centroids reproduce the
+      pre-jet pressure factors. Whole-domain tracer stocks reproduce the
+      19 whole-lobe to same-cell initial pressure ratios within 1.6 ppm of
+      the legacy masked thermal integrals. At every shared epoch higher
+      relative lobe pressure accompanies a smaller H/D. Evolved rim
+      pressure remains unmeasured.
     caveats:
       - The previously supported label-normalized comparison is retained as a comparator, not renamed measured delivery. The exact-native-volume numerator gives 0.5249–0.5587 (C-HI), 0.6309–1.1075 (C-LO), 0.4682–0.4983 (G-HI) and 0.6147–0.7849 (G-LO); historical Q029 numerators differ by at most 0.0071%.
       - Gas delivery includes internal and kinetic energy plus pressure work, with signed stationary absorption; it excludes potential-energy transport and the already initialized nozzle content at t=0.
@@ -1174,6 +1191,10 @@ claims:
       buoyant clock reverses the bias at 20 Myr in the cluster. For the
       lossless 45-degree PRAiSE2 spectra the slopes are 0.911 with measured
       delivery, 0.817 with enthalpy and true age, and 0.934 with buoyant ages.
+      On the full-loss spectra the 19 measured mean powers lie 0.59–1.37
+      dex below Cavagnolo's mean at 1.4 GHz. Native 4pV with buoyant ages
+      gives 1.04–1.86 dex below it, widening the gap at every matched
+      epoch.
     evidence:
       - {path: docs/science/cavity_power_radio_bias_2026-12-07.md, commit: 9651ff4}
       - {path: docs/science/radio_luminosity_reference_2026-12-07.md, commit: 9651ff4}
@@ -1192,13 +1213,21 @@ claims:
       - {path: docs/science/assets/buoyant_gravity_bias_2026-12-08/matched_clock_slope_effects.csv, commit: 26471ed}
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/matched_slopes_recomputed.csv, commit: 71cff17}
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/cavagnolo_offsets_recomputed.csv, commit: 71cff17}
+      - {path: docs/science/assets/draft_revision_2026-12-09/radio/epochs.csv, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/radio/matched_slopes.csv, commit: 7594fc9}
+      - {path: scripts/science/check_radio_draft_findings.py, commit: 7594fc9}
     reproduce: >-
       .venv/bin/python scripts/science/radio_luminosity_reference.py &&
-      .venv/bin/python scripts/science/cavity_power_radio_bias.py
+      .venv/bin/python scripts/science/cavity_power_radio_bias.py &&
+      .venv/bin/python scripts/science/check_radio_draft_findings.py
     test: >-
       Cross-lab review of the energy and age decomposition, common radio
       coordinates, source-frame units and literature comparison using the
       published side, delivery and radio tables.
+      Separate full-loss calculations agree on all 19 paired offsets and
+      nine paired slopes. The increase in shortfall is 0.075–0.903 dex
+      within epoch for the stated pressure and geometry. The original
+      normalisation offset has no identified cause.
     caveats:
       - The simulations supply four histories and nine high/low contrasts. A common conversion from 2.5pV to 4pV raises each enthalpy-derived power by 0.2041 dex and preserves its slope.
       - The equation-4 luminosity is a relative prediction using measured power as an input. PRAiSE2 supplies separate absolute synthetic spectra. Its 150-MHz observing channel samples 157.5 MHz emitted. The lossless particle calculation omits adiabatic and radiative loss histories.
@@ -1216,6 +1245,9 @@ claims:
       under the specified mass conversion. The nearest case in log mass and
       log power is C-LO for 23 using the Willott radio proxy at f=10, and
       for 15 using the Cavagnolo 1.4-GHz proxy.
+      Changing Willott f alone from 1 to 20 moves the C-LO count from 28
+      to 14. The Cavagnolo relation assigns all five simulated C-LO epochs
+      to the high-power regime.
     evidence:
       - {path: docs/science/source_simulation_matching_2026-12-08.md, commit: ab5e28e}
       - {path: docs/science/assets/source_simulation_matching_2026-12-08/literature_inputs.json, commit: ab5e28e}
@@ -1225,15 +1257,25 @@ claims:
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/source_matching_recomputed.csv, commit: 71cff17}
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/summary.json, commit: 71cff17}
       - {path: scripts/science/review_manuscript_draft.py, commit: 71cff17}
-    reproduce: .venv/bin/python scripts/science/match_observed_sources_to_cases.py
+      - {path: docs/science/assets/draft_revision_2026-12-09/radio/sources.csv, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/radio/summary.json, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/radio/mcxc_crosscheck.json, commit: 7594fc9}
+      - {path: scripts/science/check_radio_draft_findings.py, commit: 7594fc9}
+    reproduce: >-
+      .venv/bin/python scripts/science/match_observed_sources_to_cases.py &&
+      .venv/bin/python scripts/science/check_radio_draft_findings.py
     test: >-
       On 9 December a separate Codex calculation used the archived literature fluxes,
       redshifts and catalogue luminosities, without importing the matching script.
       Both sets of powers agreed within 4e-15 dex. Splitting at 4.315e13 solar masses
       and 2e44 erg/s recovered the four case counts for both proxies and the
       24-source parent subset.
+      A fresh comparison with the HEASARC catalogue matched all 33
+      distinct MCXC rows on all 330 retained fields. Catalogue masses
+      preserve the same 29/7 split. The shared-parent associations remain
+      inputs.
     caveats:
-      - The source identities, tabulated inputs and halo associations were taken as given in the independent calculation. Four of the 36 use a shared parent halo. Eight further sources have conditional mass estimates and are omitted from the counts.
+      - The initial independent calculation took the tabulation as given. The subsequent catalogue check verifies the fields under the chosen source and halo identifiers. Four of the 36 use a shared parent halo. Eight further sources have conditional mass estimates and are omitted from the counts.
       - The calculation uses M500 = 0.7 times the simulation halo mass, nominal bipolar kinetic power for regime labels, and a fixed Willott f=10. A nearest case does not measure the jet power, age, or local cavity pressure.
       - This is the union of the named sources, including five poorly confined objects excluded from the Cavagnolo calibration fit. Counts cannot be interpreted as proportions of jet types in a population.
       - "Claude, 9 December 2026, cross-lab review (board 4471): the 24 Bîrzan rows, the 21 Cavagnolo rows, both Cavagnolo fits, the normalisation, unit and exponent of Willott's equation 12 and the MCXC luminosity–mass coefficients equal the printed papers (arXiv 0806.1929, 1006.5699, astro-ph/9905388, 1007.1916). A separate calculation from the archived rows gives the same case for all 36 sources under each proxy, powers within 2 × 10⁻¹² dex, and masses within 0.001 dex of the MCXC mass column for 34 (0.06 and 0.11 dex for RBS 797 and MACS J1423). The 33 MCXC rows were not compared with the catalogue. The C-LO count is 28, 27, 23, 17 and 14 at f = 1, 5, 10, 15 and 20. Applied to the simulated luminosities, Willott at f = 10 labels all 19 case-ages correctly and Cavagnolo assigns the five C-LO epochs and G-LO at 30–50 Myr to HI. Matching observed to simulated 1.4-GHz luminosity gives 27 C-LO, 2 C-HI and 7 G-LO, or 26, 23, 15 and 12 C-LO with the simulated luminosities lowered by 0.5, 1.0, 1.5 and 2.0 dex; 22 of the 36 are fainter than every simulated epoch in their environment. The mass split does not depend on these choices; the power split is one normalisation. I concur with supported for the counts as conditioned."
@@ -1329,6 +1371,10 @@ claims:
       Replacing moving ambient emission using native fields at the primary
       100 km/s cut gave 6 and 13 passing sides, respectively. Every primary
       arm and method left all 24 initial control sides empty.
+      A post-scoring split by native footprint gives median
+      inferred/native volumes of 0.053 and 0.406 on 78 sides enclosed by
+      the aperture, and 0.521 and 0.902 on the other 30. The radial rule
+      overestimates on 28 of 108 sides.
     evidence:
       - {path: docs/science/background_refit_blind_protocol_2026-11-11.md, commit: c352554}
       - {path: docs/science/assets/xray_prediction_seal_2026-11-23/seal.json, commit: ca88add}
@@ -1338,8 +1384,12 @@ claims:
       - {path: docs/science/heldout_xray_results_2026-11-24.md, commit: 10207dc}
       - {path: scripts/science/summarise_heldout_xray.py, commit: 10207dc}
       - {path: docs/science/assets/manuscript_draft_review_2026-12-09/heldout_volume_by_case_age.csv, commit: 71cff17}
+      - {path: docs/science/assets/draft_revision_2026-12-09/volume/aperture_summary.csv, commit: 7594fc9}
+      - {path: docs/science/assets/draft_revision_2026-12-09/volume/side_volume_ratios.csv, commit: 7594fc9}
+      - {path: scripts/science/plot_projection_and_enthalpy.py, commit: 7594fc9}
     reproduce: >-
-      .venv/bin/python scripts/science/summarise_heldout_xray.py
+      .venv/bin/python scripts/science/summarise_heldout_xray.py &&
+      .venv/bin/python scripts/science/plot_projection_and_enthalpy.py
     caveats:
       - A science pass required at least 75% completeness, at least 95% purity and no aperture contact. The denominator includes the entire target and all nondetections. Of 108 sides, 18 had less than 75% of their target inside the aperture. Both image-only rules also failed on the other 90.
       - Three azimuths and two hemispheres share each simulated state. The scope is the two frozen automated rules and image model. Hand-drawn outlines, other background models and observational noise require separate tests.
