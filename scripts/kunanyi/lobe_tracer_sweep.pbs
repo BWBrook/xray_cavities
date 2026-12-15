@@ -1,0 +1,58 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -l select=1:ncpus=1:mem=6gb
+#PBS -l walltime=01:30:00
+#PBS -m ae
+#PBS -j oe
+#PBS -r y
+# Run once with SWEEP_MODE=repeat, then submit -J 0-17 with the passed receipt.
+set -euo pipefail
+umask 077
+cd "${PBS_O_WORKDIR:?}"
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export MPLCONFIGDIR="${TMPDIR:-/tmp}/tracer-sweep-${PBS_JOBID:?}"
+python_bin=/share/apps/software/Anaconda3/2024.02-1/bin/python
+printf '%s  stage.sha256\n' "${SWEEP_STAGE_SHA:?}" | sha256sum --check --quiet -
+sha256sum --check --quiet stage.sha256
+reader=scripts/science/measure_lobe_tracer_sweep.py
+case "${SWEEP_MODE:?}" in
+    repeat)
+        test -z "${PBS_ARRAY_INDEX:-}"
+        "$python_bin" -u scripts/science/check_tracer_sweep_rerun.py \
+            --support-root "${SUPPORT_ROOT:?}" --output-dir repeat
+        ;;
+    cohort)
+        printf '%s  %s\n' "${REPEAT_SHA:?}" "${REPEAT_RECEIPT:?}" | sha256sum --check --quiet -
+        "$python_bin" - "$REPEAT_RECEIPT" "$reader" <<'PY'
+from pathlib import Path
+import hashlib
+import json
+import sys
+
+path, reader = map(Path, sys.argv[1:])
+result = json.loads(path.read_bytes())
+digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+runs = result["runs"]
+if (result["status"] != "passed" or (result["case"], result["snapshot_index"]) != ("G-HI", 20)
+        or not all(result[k] is True for k in ("byte_identical", "arrays_identical", "provenance_identical"))
+        or result["reader_sha256"] != digest(reader) or len(runs) != 2
+        or runs[0]["sha256"] != runs[1]["sha256"] or runs[0]["native_sha256"] != runs[1]["native_sha256"]
+        or any(r["returncode"] != 0 or r["archive"] != name or digest(path.parent / name) != r["sha256"]
+               for name, r in zip(("first.npz", "second.npz"), runs))):
+    raise SystemExit("G-HI/20 lacks a verified identical pair")
+PY
+        tasks=(C-HI_0010 C-HI_0020 C-HI_0030 C-HI_0040 C-HI_0050
+               C-LO_0010 C-LO_0020 C-LO_0030 C-LO_0040 C-LO_0050
+               G-HI_0010 G-HI_0030 G-HI_0040
+               G-LO_0010 G-LO_0020 G-LO_0030 G-LO_0040 G-LO_0050)
+        slot="${PBS_ARRAY_INDEX:?}"
+        [[ "$slot" =~ ^([0-9]|1[0-7])$ ]] || exit 2
+        uid="${tasks[slot]}"
+        "$python_bin" -u "$reader" --support-root "${SUPPORT_ROOT:?}" \
+            --case "${uid%_*}" --index "$((10#${uid#*_}))" --output "results/$uid.npz"
+        sha256sum "results/$uid.npz"
+        ;;
+    *) exit 2 ;;
+esac
+sha256sum --check --quiet stage.sha256
