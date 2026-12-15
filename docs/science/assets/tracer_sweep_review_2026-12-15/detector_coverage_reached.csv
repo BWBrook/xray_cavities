@@ -1,0 +1,6 @@
+unit,side,method,cut,coverage,purity,contact,volume_ratio
+C-LO_0050_0deg,negative_z,seed_grow,0.1000,0.7616,0.7454,False,5.9776
+C-LO_0050_0deg,negative_z,radial,0.1000,0.8038,0.7382,False,5.8891
+C-LO_0050_0deg,positive_z,radial,0.1000,0.7803,0.8073,False,4.1193
+G-HI_0030_90deg,negative_z,seed_grow,0.0316,0.7517,0.9982,True,0.9221
+G-HI_0030_90deg,negative_z,seed_grow,0.1000,0.7846,0.9638,True,1.2770

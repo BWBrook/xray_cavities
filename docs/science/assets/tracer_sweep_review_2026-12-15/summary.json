@@ -144,6 +144,43 @@
       1.224217483113405
     ]
   },
+  "earlier_table_check": {
+    "values": 57,
+    "max_rel": 7.06300785335845e-05
+  },
+  "projected_proxies": {
+    "centroid_0.0001": [
+      1.003377016419401,
+      1.0139361196575851
+    ],
+    "centroid_0.01": [
+      0.9844075364898062,
+      1.024042049631893
+    ],
+    "width_0.0001": [
+      1.0177601463920618,
+      1.0626580888963506
+    ],
+    "width_0.01": [
+      0.9374999627470985,
+      0.9880974590749854
+    ],
+    "length_0.0001": [
+      1.0,
+      1.0177108416281715
+    ],
+    "length_0.01": [
+      0.9824202737793682,
+      1.0
+    ]
+  },
+  "clock_term_margin": {
+    "values": 108,
+    "sign_changes": 0,
+    "largest_shift": 0.003146647727125729,
+    "smallest_term": 0.0035206115771446622,
+    "largest_shift_over_term": 0.3480224144350837
+  },
   "detectors_primary_check": {
     "rows": 216,
     "coverage_max_abs": 0.0,
@@ -151,7 +188,10 @@
   },
   "detectors": {
     "decisions": 2376,
-    "strict_passes": 0
+    "strict_passes": 0,
+    "reach_coverage": 5,
+    "of_those_fail_purity": 3,
+    "of_those_fail_only_contact": 2
   },
   "radial_at_0.1": {
     "median_volume_ratio": 0.9589188319592561,
@@ -176,6 +216,9 @@
       "weak_over_all": 0.9550125134939577,
       "weak_over_rest": 0.9368165295845237,
       "density_weak_over_rest": 4.426396742649894,
+      "weak_density_over_initial": 1.2602502117644974,
+      "weak_pressure_over_initial": 27.54938376379282,
+      "all_gas_density_over_initial": 0.5788883421033312,
       "share_at_0.001": 0.0,
       "verdict": "supported",
       "weak_over_all_2kpc": 0.9550125134939577,
@@ -193,6 +236,9 @@
       "weak_over_all": 0.8619337235912182,
       "weak_over_rest": 0.8402553295561032,
       "density_weak_over_rest": 3.842551585606601,
+      "weak_density_over_initial": 1.1798906493598544,
+      "weak_pressure_over_initial": 33.98257086845546,
+      "all_gas_density_over_initial": 0.44448147246886854,
       "share_at_0.001": 0.0,
       "verdict": "supported",
       "weak_over_all_2kpc": 0.8619337235912182,
@@ -210,6 +256,9 @@
       "weak_over_all": 0.9013964981643486,
       "weak_over_rest": 0.7930489134624186,
       "density_weak_over_rest": 2.4653641684845797,
+      "weak_density_over_initial": 2.096014655604372,
+      "weak_pressure_over_initial": 253.4780646174143,
+      "all_gas_density_over_initial": 1.573777774532026,
       "share_at_0.001": 0.03144904562880869,
       "verdict": "supported",
       "weak_over_all_2kpc": 0.9013964981643486,

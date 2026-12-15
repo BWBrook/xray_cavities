@@ -1,4 +1,4 @@
-case,index,side,face_kpc,peak_plane_kpc,eligible_plane_is_all_gas_peak,weak_area_share,weak_over_all,weak_over_rest,density_weak_over_rest,share_at_0.001,verdict,weak_over_all_2kpc,weak_over_all_4kpc,weak_over_all_5kpc
-C-HI,30,positive_z,145.28,142.22,True,0.30155,0.95501,0.93682,4.4264,0,supported,0.95501,0.926,0.8902
-C-HI,32,negative_z,150.31,147.15,True,0.15744,0.86193,0.84026,3.8426,0,supported,0.86193,0.74991,0.71453
-G-HI,40,negative_z,200.63,196.42,True,0.58081,0.9014,0.79305,2.4654,0.031449,supported,0.9014,0.8939,0.87754
+case,index,side,face_kpc,peak_plane_kpc,eligible_plane_is_all_gas_peak,weak_area_share,weak_over_all,weak_over_rest,density_weak_over_rest,weak_density_over_initial,weak_pressure_over_initial,all_gas_density_over_initial,share_at_0.001,verdict,weak_over_all_2kpc,weak_over_all_4kpc,weak_over_all_5kpc
+C-HI,30,positive_z,145.28,142.22,True,0.30155,0.95501,0.93682,4.4264,1.2603,27.549,0.57889,0,supported,0.95501,0.926,0.8902
+C-HI,32,negative_z,150.31,147.15,True,0.15744,0.86193,0.84026,3.8426,1.1799,33.983,0.44448,0,supported,0.86193,0.74991,0.71453
+G-HI,40,negative_z,200.63,196.42,True,0.58081,0.9014,0.79305,2.4654,2.096,253.48,1.5738,0.031449,supported,0.9014,0.8939,0.87754

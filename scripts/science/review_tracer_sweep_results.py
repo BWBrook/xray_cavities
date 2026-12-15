@@ -208,6 +208,61 @@ def clock_bound(curves, summary):
                                       "power_ratio": [float(r["power_ratio_min"].min()), float(r["power_ratio_max"].max())]}
 
 
+def earlier_table_check(store, summary):
+    """My 21 November ratios at 0.001, 0.005 and 0.01 came from the clock read, not this reader."""
+    mine = pd.read_csv(ASSETS / "native_delivery_review_2026-11-21/threshold_and_lobe_state.csv")
+    delivery = pd.read_csv(ASSETS / "radio_bias_review_2026-12-07/case_ages.csv").set_index(["case", "index"])["delivery_erg"]
+    worst, n = 0.0, 0
+    for (case, index), d in store.items():
+        row = mine[(mine["case"] == case) & (mine["snapshot_index"] == index)]
+        cuts = d["cuts"]
+        for cut, column in [(1e-3, "enthalpy_over_net_gas_tr1e-3"), (5e-3, "enthalpy_over_net_gas_tr5e-3"), (1e-2, "enthalpy_over_net_gas_tr1e-2")]:
+            j = int(np.argmin(np.abs(cuts - cut)))
+            worst = max(worst, abs(d["enthalpy_2p5pv_erg"][:, j].sum() / delivery[case, index] / float(row[column].iloc[0]) - 1))
+            n += 1
+    summary["earlier_table_check"] = {"values": n, "max_rel": worst}
+
+
+def projected_proxies(store, summary):
+    """Footprint centroid height, greatest width and length at 0 degrees, relative to the primary cut."""
+    rows = []
+    for (case, index), d in store.items():
+        z = d["z_axis_kpc_0"]
+        pixel = np.outer(np.abs(np.diff(d["z_edges_kpc_0"])), np.abs(np.diff(d["horizontal_edges_kpc_0"])))
+        dh = np.abs(np.diff(d["horizontal_edges_kpc_0"]))
+        for side in SIDES:
+            half = (z > 0) if side == "positive_z" else (z < 0)
+            got = {}
+            for cut in [1e-4, 1e-3, 1e-2]:
+                j = int(np.argmin(np.abs(d["cuts"] - cut)))
+                t = (d["rank_0"] > j) & half[:, None]
+                got[cut] = ((np.abs(z)[:, None] * pixel)[t].sum() / pixel[t].sum(), (t * dh[None, :]).sum(axis=1).max(), np.abs(z)[t.any(axis=1)].max())
+            rows.append({"case": case, "index": index, "side": side,
+                         **{f"{name}_{label}": got[cut][k] / got[1e-3][k] for k, name in enumerate(["centroid", "width", "length"]) for cut, label in [(1e-4, "0.0001"), (1e-2, "0.01")]}})
+    r = pd.DataFrame(rows)
+    r.to_csv(OUT / "projected_proxies.csv", index=False, float_format="%.4f")
+    summary["projected_proxies"] = {c: [float(r[c].min()), float(r[c].max())] for c in r.columns[3:]}
+
+
+def clock_margin(curves, summary):
+    """Does the differential age shift between matched pairs reach the registered clock terms?"""
+    terms = pd.read_csv(ASSETS / "buoyant_gravity_bias_2026-12-08/matched_clock_slope_effects.csv")
+    terms = terms[terms["radio_coordinate"] == terms["radio_coordinate"].unique()[-1]]
+    ref = curves[np.isclose(curves["cut"], PRIMARY)].set_index(["case", "index", "side"])
+    rows = []
+    for cut in [1e-4, 1e-2]:
+        g = curves[np.isclose(curves["cut"], cut)].set_index(["case", "index", "side"])
+        age = np.sqrt((g["area_0_kpc2"] / ref["area_0_kpc2"]) / (g["volume_kpc3"] / ref["volume_kpc3"])).groupby(level=[0, 1]).mean()
+        for q in terms.itertuples():
+            shift = np.log10(age[q.environment + "-HI", q.index] / age[q.environment + "-LO", q.index]) / q.delta_log10_lnu
+            rows.append({"cut": cut, "environment": q.environment, "index": q.index, "method": q.method, "clock_term": q.clock_only_slope_change,
+                         "shift": shift, "sign_changes": bool(np.sign(q.clock_only_slope_change + shift) != np.sign(q.clock_only_slope_change))})
+    r = pd.DataFrame(rows)
+    r.to_csv(OUT / "clock_term_margin.csv", index=False, float_format="%.5f")
+    summary["clock_term_margin"] = {"values": int(len(r)), "sign_changes": int(r["sign_changes"].sum()), "largest_shift": float(r["shift"].abs().max()),
+                                    "smallest_term": float(r["clock_term"].abs().min()), "largest_shift_over_term": float((r["shift"].abs() / r["clock_term"].abs()).max())}
+
+
 def published_scores():
     with gzip.open(ASSETS / "heldout_xray_2026-11-24/scores.csv.gz", "rt") as handle:
         s = pd.read_csv(handle)
@@ -266,7 +321,10 @@ def detectors(store, summary):
         no_contact=("contact", lambda v: int((~v).sum())),
         strict_passes=("strict", "sum"), largest_coverage=("coverage", "max")).reset_index()
     table.to_csv(OUT / "detector_sensitivity.csv", index=False, float_format="%.5g")
-    summary["detectors"] = {"decisions": int(len(r)), "strict_passes": int(r["strict"].sum())}
+    reach = r[r["coverage"] >= 0.75]
+    summary["detectors"] = {"decisions": int(len(r)), "strict_passes": int(r["strict"].sum()), "reach_coverage": int(len(reach)),
+                            "of_those_fail_purity": int((reach["purity"] < 0.95).sum()), "of_those_fail_only_contact": int(((reach["purity"] >= 0.95) & reach["contact"]).sum())}
+    reach[["unit", "side", "method", "cut", "coverage", "purity", "contact", "volume_ratio"]].to_csv(OUT / "detector_coverage_reached.csv", index=False, float_format="%.4f")
     best = r[np.isclose(r["cut"], 0.1) & (r["method"] == "radial")]
     summary["radial_at_0.1"] = {
         "median_volume_ratio": float(best["volume_ratio"].median()),
@@ -281,6 +339,10 @@ def ellipse(store, baseline_rows, summary_private):
     digest = hashlib.sha256((SEAL / "seal.json").read_bytes()).hexdigest()
     committed = (ASSETS / "peak_ellipse_seal_2026-12-15/seal.sha256").read_text().split()[0]
     seal = json.loads((SEAL / "seal.json").read_text())
+    file_digest = lambda path: hashlib.sha256(path.read_bytes()).hexdigest()
+    packages = sum(file_digest(SEAL / "masks" / f"{u['unit_id']}.npz") == u["mask_package_sha256"] for u in seal["units"])
+    images = sum(file_digest(SEAL / "images" / f"{u['unit_id']}.npz") == u["image_sha256"] for u in seal["units"])
+    summary_private.update({"mask_packages_matching_seal": int(packages), "images_matching_seal": int(images), "sealed_units": len(seal["units"])})
     rows = []
     for unit in seal["units"]:
         if unit["role"] != "science":
@@ -379,6 +441,7 @@ def head_pressure(summary):
         rest = (total - d["cut_pressure_area_code_kpc2"][disk, cut, pick]) / rest_area
         dens_weak = d["cut_density_area_code_kpc2"][disk, cut, pick] / d["cut_area_kpc2"][disk, cut, pick]
         dens_rest = (d["rho"][disk, pick] * d["patch_area_kpc2"][disk] - d["cut_density_area_code_kpc2"][disk, cut, pick]) / rest_area
+        start = np.load(HEAD / f"{case}_0000.npz")
         wide = {}
         for k, radius in enumerate(d["radius_kpc"]):
             a = d["cut_area_kpc2"][k, cut, pick]
@@ -388,6 +451,8 @@ def head_pressure(summary):
             "eligible_plane_is_all_gas_peak": bool(pick == planes[np.argmax(d["prs"][disk, planes])]),
             "weak_area_share": float(d["cut_area_kpc2"][disk, cut, pick] / d["patch_area_kpc2"][disk]),
             "weak_over_all": float(weak / d["prs"][disk, pick]), "weak_over_rest": float(weak / rest), "density_weak_over_rest": float(dens_weak / dens_rest),
+            "weak_density_over_initial": float(dens_weak / start["rho"][disk, pick]), "weak_pressure_over_initial": float(weak / start["prs"][disk, pick]),
+            "all_gas_density_over_initial": float(d["rho"][disk, pick] / start["rho"][disk, pick]),
             "share_at_0.001": float(d["cut_area_kpc2"][disk, strict, pick] / d["patch_area_kpc2"][disk]),
             "verdict": "supported" if 0.75 <= weak / d["prs"][disk, pick] <= 1.25 else ("contradicted" if weak / d["prs"][disk, pick] < 0.5 else "inconclusive"),
             **wide,
@@ -404,6 +469,9 @@ def main():
     b = sweep_checks(curves, summary)
     radio(b, summary)
     clock_bound(curves, summary)
+    earlier_table_check(store, summary)
+    projected_proxies(store, summary)
+    clock_margin(curves, summary)
     det = detectors(store, summary)
     ell = ellipse(store, det, private)
     head_pressure(summary)
