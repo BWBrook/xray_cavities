@@ -592,6 +592,42 @@ claims:
       - "9 December 2026, front-speed reproduction. On 332 sides with positive five-output speeds, peak pressure and advance Mach meet the 0.80–1.25 ratio criterion on 209/219 sides outside the tracer tip, 43/82 high-power sides on or inside it, and 3/31 low-power sides on or inside it. The 93 width-stable, wholly ambient peaks all stand outside the tip. All eight downstream planes contained tagged cells on each of the 126 on/inside sides. This was measured, since the outermost tagged plane alone does not determine the tracer in an interior peak band. The maximum stored tracer on the adjoining C-HI/30+ plane is 0.025323. All 31 early low-power sides pass width stability and fail the wholly ambient cut. The 14–31% high-power discrepancies apply to the five-output estimates. Changing to three outputs reverses the individual agreement classification in all four illustrated cases. The fitted speed assumes a persistent axial feature, and no bound on instantaneous shock strength follows."
     depends_on: [NAT-01, BND-12]
 
+  - id: NAT-18
+    status: provisional
+    statement: >-
+      Across the 38 lobe sides in 19 selected outputs, none of the nine
+      sampled decades in minimum jet tracer fraction from 1e-6 to 0.1
+      retains 95% of volume. The minimum volume and 2.5pV losses are
+      5.46% and 6.00%. All three projected areas retain at least 95% in
+      196 of 342 side-by-decade comparisons. At 30 Myr the enthalpy to
+      net gas delivery ratios increase in the order G-HI, C-HI, G-LO,
+      C-LO at every tested cut. At 50 Myr the C-LO ratio is 1.127,
+      0.986 and 0.765 at cuts of 0.0001, 0.001 and 0.01 respectively.
+    evidence:
+      - {path: docs/science/peak_ellipse_and_tracer_protocol_2026-12-07.md, commit: 3d3adfc}
+      - {path: docs/science/tracer_sweep_plan_2026-12-15.md, commit: 3d3adfc}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/native_run.json, commit: 2e8a348}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/repeatability.json, commit: 2e8a348}
+      - {path: docs/science/lobe_tracer_sweep_2026-12-15.md, commit: bdf07f1}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/curves.csv, commit: bdf07f1}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/intervals.csv, commit: bdf07f1}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/bipolar.csv, commit: bdf07f1}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/historical_checks.csv, commit: bdf07f1}
+    reproduce: >-
+      See the archive replay and public plotting commands in
+      docs/science/lobe_tracer_sweep_2026-12-15.md.
+    test: >-
+      Independently reconstruct the nine windows and all three areas
+      from the ranked footprints and side totals. Check the coverage of
+      0.0001 and 0.001 and recompute the bipolar ratios against BND-12.
+      Any side retaining at least 95% of volume falsifies the volume result.
+    caveats:
+      - The cuts are strict. The validation cut 0.005 does not enter the eleven-level grid. The 5% tolerance is descriptive and the overlapping intervals share data.
+      - The primary cut of 0.001 remains a convention. Selecting an entire mixed cell includes pre-existing enthalpy. A ratio exceeding unity gives no energy source measurement.
+      - All 57 primary masks and all native reference counts agree. No side reached a grid wall or sky boundary. The separate image search aperture can still clip a lobe.
+      - The ordering is conditional on age and threshold. At 40 Myr and a cut of 0.1 the two low-power cases reverse.
+    depends_on: [NAT-01, BND-12]
+
   - id: BND-01
     status: supported
     statement: >-

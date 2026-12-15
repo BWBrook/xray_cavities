@@ -1,6 +1,13 @@
 # Current Status
 
-Updated 15 December 2026. The [native jet-head pressure read](../science/head_tracer_pressure_2026-12-15.md)
+Updated 15 December 2026. The [19-output tracer sweep](../science/lobe_tracer_sweep_2026-12-15.md)
+is complete. Every tenfold step in the tested grid loses more than 5% of
+volume on all 38 sides. At 30 Myr the order of the four enthalpy fractions
+holds at every cut. At 50 Myr C-LO crosses unity at the looser cut.
+NAT-18 awaits independent review. The sealed comparison has been scored
+privately. [PBS and archive handover](logs/2026-12-15-lobe-tracer-sweep.md)
+
+The [native jet-head pressure read](../science/head_tracer_pressure_2026-12-15.md)
 finished successfully. All three 2-kpc peaks passed the comparison at tracer
 ≤0.1. At the stricter ambient cut, the two cluster peaks had no qualifying
 cells. NAT-17 remains provisional. [PBS and archive checks](logs/2026-12-15-head-pressure-return.md)
@@ -17,8 +24,7 @@ have been reproduced and registered. The authors will reconcile the AI-use decla
 The full-loss radio calculations and conditional catalogue assignments were
 independently recomputed from archived inputs. RAD-02 covers the matched
 simulation slopes. RAD-03 records the nearest-case counts for the two radio
-prescriptions. NAT-17 remains provisional. Patrick’s revised peak-selection pilot is a separate task.
-The separate 19-output lobe tracer sweep still awaits its G-HI/20 repeatability check.
+prescriptions. NAT-17 remains provisional.
 
 ## Patrick's shock-head sampling response, 9 December
 
@@ -133,13 +139,13 @@ eight focused tests pass and the existing rest-1.4-GHz comparison is reproduced.
 
 ## Patrick's ellipse peak-selection response, 8 December
 
-Patrick confirmed the registered relative-improvement criteria for adoption; the absolute median volume-bias limit is a target, not a gate. Before sealing the method, compare the outermost-peak rule with two inner-peak variants on G-HI/20 and check exterior contamination and true tracer-volume coverage separately. [Approved handover](logs/2026-12-08-q032-ellipse-peak-selection.md).
+Patrick confirmed the relative criteria for adoption and the absolute bias target. The [15 December pilot](../science/ghi20_rim_peaks_2026-12-15.md) found one qualifying peak on every flank. Both proposed alternatives return identical masks. [Approved handover](logs/2026-12-08-q032-ellipse-peak-selection.md).
 
 ## Patrick's paper-scope response, 7 December
 
-The two-cut X-ray ellipses were developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. At one-third of the native length the X-ray rim peaks sit 29–50% outside the tracer edge. Patrick settled the adoption rule on 8 December. The development-only comparison of inner and outer peaks comes before the seal for the 36 test images and 12 controls. The registered report includes signed bias, scatter and the 48 sides inside the aperture. [Development results](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
+The two-cut X-ray ellipses were developed on G-HI/20. They covered 89–93% of the lobe on six sides and gave 1.29–1.52 times the native volume. The 36 comparison images and 12 controls exclude this development case. [Development results](../science/ghi20_peak_ellipse_development_2026-12-07.md) · [Patrick’s response and one-cut pilot](logs/2026-12-07-paper-scope-response.md)
 
-The 19-output tracer sweep needs native pressure and tracer. The first possible site check is Monday 14 December after maintenance. Its staged wrapper runs the G-HI/20 reader twice to fresh paths, records site versions and checks byte identity before the other 18 reads. Claude’s axial threshold sweep is complete. The 5-kpc disk and shocked-gas inventory are separate follow-ups. Stas has now approved the working section order and requested a clearer main-text draft; see the 8 December direction above. This records his approval, not a joint decision by all authors on every aspect of emphasis or authorship. [Registered comparison, native reader and schedule](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
+The 19-output tracer sweep and the separate 5-kpc pressure read finished on 15 December. Claude’s axial threshold sweep is complete. The shocked-gas inventory remains exploratory. Stas approved the working section order and requested a clearer main-text draft. Other authors’ decisions on emphasis and authorship remain open. [Registered comparison and native reader](../science/peak_ellipse_and_tracer_protocol_2026-12-07.md)
 
 ## Supervisor request: radio-power relation bias, 7 December
 

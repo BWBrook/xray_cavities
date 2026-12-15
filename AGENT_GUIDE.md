@@ -34,6 +34,15 @@ comparisons. The review note gives the inputs and commands for all four checks.
 [Draft](manuscript/text/main.md) · [Supporting material](manuscript/text/supporting-material.md) · [Reproducing the draft review](docs/science/manuscript_review_response_2026-12-09.md)
 <!-- claims: RAD-02 RAD-03 -->
 
+Keep the working lobe definition `tr1 > 0.001` explicit. In the [19-output
+sweep](docs/science/lobe_tracer_sweep_2026-12-15.md) no tested decade
+retained 95% of volume on even one side. Three stable projected areas
+can accompany substantial changes in depth. At 30 Myr the runs keep their
+order in enthalpy per unit of delivery. Whether C-LO exceeds unity at
+50 Myr depends on the cut. NAT-18 awaits independent review. Keep the
+private ellipse comparison separate from the published DET-05 results.
+<!-- claims: NAT-18 DET-05 -->
+
 Stas’s 7 December follow-up uses radio luminosity to test how an error in
 cavity power changes its relation to radio output. Compare the same
 high/low pair on the same luminosity axis before and after substituting
