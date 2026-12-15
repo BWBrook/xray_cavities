@@ -1,0 +1,29 @@
+{
+  "case": "G-HI",
+  "snapshot_index": 20,
+  "reader_sha256": "ceeb7c33a1e1c3b3cafb00c630038b6d33befc1633fa337f058c02fc19849e0b",
+  "python_version": "3.11.7",
+  "numpy_version": "1.26.4",
+  "zlib_version": "1.2.13",
+  "runs": [
+    {
+      "archive": "first.npz",
+      "returncode": 0,
+      "seconds": 105.883,
+      "sha256": "7c924912c722d7fccd55639c9b6a136330e5b95ad18413afd935174af8976a0a",
+      "native_sha256": "d70c396e24e1f66a785a4d26039d83cfc5aa88235872390012c72d3105ec4268"
+    },
+    {
+      "archive": "second.npz",
+      "returncode": 0,
+      "seconds": 35.136,
+      "sha256": "7c924912c722d7fccd55639c9b6a136330e5b95ad18413afd935174af8976a0a",
+      "native_sha256": "d70c396e24e1f66a785a4d26039d83cfc5aa88235872390012c72d3105ec4268"
+    }
+  ],
+  "status": "passed",
+  "byte_identical": true,
+  "provenance_identical": true,
+  "differing_arrays": [],
+  "arrays_identical": true
+}

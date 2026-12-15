@@ -1,0 +1,142 @@
+{
+  "date_aedt": "2026-12-15",
+  "jobs": {
+    "C-HI_0010": {
+      "elapsed_s": 113,
+      "exit": 0,
+      "job": "891993[0]",
+      "run_count": 1,
+      "sha256": "df9078623c405d6768de63d51ba8982fa3185ca920e998e55533e3b0283d5125"
+    },
+    "C-HI_0020": {
+      "elapsed_s": 113,
+      "exit": 0,
+      "job": "891993[1]",
+      "run_count": 1,
+      "sha256": "229a621d7074cd2e576aa52809e4ae32a5969ca529eec88d4f44713cf0af8335"
+    },
+    "C-HI_0030": {
+      "elapsed_s": 97,
+      "exit": 0,
+      "job": "891993[2]",
+      "run_count": 1,
+      "sha256": "7d1fe7fbe0609e5446c682e79fbdea639a274f589cb1f79e68a990331f5b0760"
+    },
+    "C-HI_0040": {
+      "elapsed_s": 121,
+      "exit": 0,
+      "job": "891993[3]",
+      "run_count": 1,
+      "sha256": "cef48d1d43a184b267a677a9a05e552dac5a130bb867cdf5eae9559ae770b436"
+    },
+    "C-HI_0050": {
+      "elapsed_s": 175,
+      "exit": 0,
+      "job": "891993[4]",
+      "run_count": 1,
+      "sha256": "bc0bdd5c9de57ed7bf9f33e77e53a9d065d88b709a346718781233c3649d6fb7"
+    },
+    "C-LO_0010": {
+      "elapsed_s": 117,
+      "exit": 0,
+      "job": "891993[5]",
+      "run_count": 1,
+      "sha256": "5acbbdf479ca4b2d368757545fa36262ae16909f5b156a480ac00c4f362ee8fd"
+    },
+    "C-LO_0020": {
+      "elapsed_s": 150,
+      "exit": 0,
+      "job": "891993[6]",
+      "run_count": 1,
+      "sha256": "b51006bbc669e710e0dee7810cc6993018d89c24c1ae84e0a780813706c5f517"
+    },
+    "C-LO_0030": {
+      "elapsed_s": 113,
+      "exit": 0,
+      "job": "891993[7]",
+      "run_count": 1,
+      "sha256": "57a1a7ea12841d36bc2d3511f250036a10f15a9902aea28f9580ed3093834c04"
+    },
+    "C-LO_0040": {
+      "elapsed_s": 113,
+      "exit": 0,
+      "job": "891993[8]",
+      "run_count": 1,
+      "sha256": "ab4d60445a5f899a6a6e62a017de80a68db106e7f9fb5100684f1db6680964a8"
+    },
+    "C-LO_0050": {
+      "elapsed_s": 152,
+      "exit": 0,
+      "job": "891993[9]",
+      "run_count": 1,
+      "sha256": "e6d3adc40f5f51cd73cd47ec5e398fe37290b222a840f6c88651c667e11e6087"
+    },
+    "G-HI_0010": {
+      "elapsed_s": 154,
+      "exit": 0,
+      "job": "891993[10]",
+      "run_count": 1,
+      "sha256": "2d7c75dfaac10ba43ee095d76f51178ac7e9f5570b16cc7d27bb77af94c59e71"
+    },
+    "G-HI_0020": {
+      "elapsed_s": 144,
+      "exit": 0,
+      "job": "891992",
+      "run_count": 1,
+      "sha256": "7c924912c722d7fccd55639c9b6a136330e5b95ad18413afd935174af8976a0a"
+    },
+    "G-HI_0030": {
+      "elapsed_s": 107,
+      "exit": 0,
+      "job": "891993[11]",
+      "run_count": 1,
+      "sha256": "fb4fb07f6e588cee877c2292bd475c9f5f63e0731a1875d04aa3ceae5b7b24b4"
+    },
+    "G-HI_0040": {
+      "elapsed_s": 63,
+      "exit": 0,
+      "job": "891993[12]",
+      "run_count": 1,
+      "sha256": "f9a5aa37cc07b0d0b6d6dab288d6334a5a570d781f54e9e51b6db344a86cfc2f"
+    },
+    "G-LO_0010": {
+      "elapsed_s": 118,
+      "exit": 0,
+      "job": "891993[13]",
+      "run_count": 1,
+      "sha256": "3ecacce58ffd1b3b54806f8388989b1a4a957821c1b75aca34c8561b4c8393ff"
+    },
+    "G-LO_0020": {
+      "elapsed_s": 170,
+      "exit": 0,
+      "job": "891993[14]",
+      "run_count": 1,
+      "sha256": "765c1b4181c80c10d383b685a7d058c93bd6d257db6050915ed6ff2f687d1e51"
+    },
+    "G-LO_0030": {
+      "elapsed_s": 113,
+      "exit": 0,
+      "job": "891993[15]",
+      "run_count": 1,
+      "sha256": "71329c3b95ef5fef4db11efff7753af00745476be7b96bd4dc5c0b86fa530808"
+    },
+    "G-LO_0040": {
+      "elapsed_s": 119,
+      "exit": 0,
+      "job": "891993[16]",
+      "run_count": 1,
+      "sha256": "9f13224e0ebc707d8b35e5c837e30558972c53d9cc52e9e84dc5af2ad194c0ba"
+    },
+    "G-LO_0050": {
+      "elapsed_s": 118,
+      "exit": 0,
+      "job": "891993[17]",
+      "run_count": 1,
+      "sha256": "8aa9c8266b04a320d5d6caa5082a1dc11c866dd04e960132981996923036650d"
+    }
+  },
+  "pbs_mail_points": "ae",
+  "repeatability_sha256": "217d25d2f9489690f7756f534e8f29514b16c6572f0822f19a5090e158c4f6d4",
+  "single_core_walltime_seconds_including_repeat": 2370,
+  "stage_sha256": "5cde32fa465ad8fc913b64308c2075193f6e13ccf152d36b8469f0ea106f8165"
+}
