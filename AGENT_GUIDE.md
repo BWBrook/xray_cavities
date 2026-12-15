@@ -46,7 +46,11 @@ Patrick’s pressure-led comparison holds the upstream prescription fixed and
 reports how much of each peak-pressure band is classified as lobe. Check the
 face’s position relative to the tracer tip and compare three-, five- and
 seven-output advance speeds before interpreting an axial pressure jump.
-The native read has three prespecified decisions on the pressure of weakly tagged gas.
+The [native pressure results and replay](docs/science/head_tracer_pressure_2026-12-15.md)
+cover three peak planes. The gas at tracer ≤0.1 passed the pressure comparison
+on the 2-kpc disk at all three. At the paper's ≤0.001 cut the two cluster
+planes had no qualifying cells. Keep the single plane separate from the
+three-plane band when quoting an ambient pressure.
 [Original measurements](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md) · [Band comparison](docs/science/adaptive_head_sampling_2026-12-09.md) · [Fitted speeds](docs/science/head_front_speed_check_2026-12-09.md) · [Native test](docs/science/head_tracer_pressure_protocol_2026-12-09.md)
 <!-- claims: NAT-17 RAD-02 -->
 

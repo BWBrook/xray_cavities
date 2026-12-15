@@ -1,5 +1,7 @@
 # Transverse disk width at fixed head faces and axial bands
 
+**Completed on 15 December 2026.** All 12 native reads passed the historical controls. For the three pressure decisions and the 5-kpc comparison, see the [results and local replay](../../../head_tracer_pressure_2026-12-15.md). The staging instructions below document the original extraction.
+
 Patrick requested a 5-kpc extraction independently of the axial band change. The December 1 archive contains the central four cells and 1-, 2- and 4-kpc disk averages for 201 snapshots. On all four registered meshes the 4-kpc disk contains 19,232 cell centres and covers 50.3071 kpc². The 5-kpc disk contains 28,228 centres and covers 78.5456 kpc². Its outer annulus supplies 35.95% of the area. Its pressure, density, tracer and axial velocity require the existing native snapshots.
 
 ## Archived 2- and 4-kpc disks

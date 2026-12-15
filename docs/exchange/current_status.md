@@ -1,6 +1,11 @@
 # Current Status
 
-Updated 9 December 2026. Barry authorised the main-text draft in Stas’s
+Updated 15 December 2026. The [native jet-head pressure read](../science/head_tracer_pressure_2026-12-15.md)
+finished successfully. All three 2-kpc peaks passed the comparison at tracer
+≤0.1. At the stricter ambient cut, the two cluster peaks had no qualifying
+cells. NAT-17 remains provisional. [PBS and archive checks](logs/2026-12-15-head-pressure-return.md)
+
+Barry authorised the main-text draft in Stas’s
 section order. The [article](../../manuscript/text/main.md) and [three
 captioned figures](../../manuscript/text/figures.md) incorporate Claude’s draft review.
 The pressure factors, aperture split, catalogue sensitivity and paired radio offsets
@@ -13,8 +18,7 @@ The full-loss radio calculations and conditional catalogue assignments were
 independently recomputed from archived inputs. RAD-02 covers the matched
 simulation slopes. RAD-03 records the nearest-case counts for the two radio
 prescriptions. NAT-17 remains provisional. Patrick’s revised peak-selection pilot is a separate task.
-The native tracer sweep still depends on site availability after maintenance
-from 14 December.
+The separate 19-output lobe tracer sweep still awaits its G-HI/20 repeatability check.
 
 ## Patrick's shock-head sampling response, 9 December
 
@@ -22,7 +26,7 @@ The pressure-led search returns Patrick’s C-HI/30+ and G-HI/40− candidates a
 
 An independent calculation from the 201 disk profiles reproduces Claude’s five-output advance speeds. Peak pressure agrees with fitted Mach on 209/219 sides where the front stands ahead of the tracer, 43/82 high-power sides on or inside the tip and 3/31 low-power sides on or inside it. Three-output fits change the verdict at all four named examples. The data favour stronger heads than the old exterior bands suggested. The size of the ambient pressure jump at the contact and the energy deposited remain open. [Reproduction and timing sensitivity](../science/head_front_speed_check_2026-12-09.md)
 
-The 2- and 4-kpc disks have been compared at identical axial windows. The 12-snapshot native read for site reopening, expected 14 December, now measures included area and pressure and density integrals at tracer cuts of 0.001, 0.01, 0.03, 0.1 and 0.5 on 2-, 4- and 5-kpc disks. The frozen rule issues one pressure verdict per named high-power side at 2 kpc. The read is staged locally and awaits the native snapshots. [Decision rule](../science/head_tracer_pressure_protocol_2026-12-09.md) · [Stage, scorer and verification commands](../science/assets/adaptive_head_sampling_2026-12-09/five_kpc/README.md)
+The 12-snapshot read measured area, pressure and density at tracer cuts of 0.001, 0.01, 0.03, 0.1 and 0.5 on 2-, 4- and 5-kpc disks. Widening the disk from 2 to 5 kpc at fixed axial windows lowered the three high-power pressure Mach estimates by 13.5–17.5%. The weak C-LO/30− estimate changed by less than 0.001. [Decision rule](../science/head_tracer_pressure_protocol_2026-12-09.md) · [Stage, scorer and verification commands](../science/assets/adaptive_head_sampling_2026-12-09/five_kpc/README.md)
 
 ## Approved outline and writing direction, 8 December
 

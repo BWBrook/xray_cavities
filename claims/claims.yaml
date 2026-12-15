@@ -563,18 +563,26 @@ claims:
       - {path: docs/science/assets/head_front_speed_check_2026-12-09/agreement.csv, commit: 2e80e56}
       - {path: docs/science/assets/head_front_speed_check_2026-12-09/examples.csv, commit: 2e80e56}
       - {path: docs/science/head_tracer_pressure_protocol_2026-12-09.md, commit: d8427d5}
+      - {path: docs/science/assets/adaptive_head_sampling_2026-12-09/five_kpc/stage.sha256, commit: 2e80e56}
+      - {path: scripts/science/five_kpc_head_profiles.py, commit: 2e80e56}
+      - {path: scripts/science/score_head_tracer_pressure.py, commit: 2e80e56}
+      - {path: docs/science/head_tracer_pressure_2026-12-15.md, commit: c65f963}
+      - {path: docs/science/assets/head_tracer_pressure_2026-12-15/native_run.json, commit: c65f963}
+      - {path: docs/science/assets/head_tracer_pressure_2026-12-15/fixed_windows.csv.gz, commit: c65f963}
+      - {path: docs/science/assets/head_tracer_pressure_2026-12-15/weak_tag_pressure_verdicts.json, commit: c65f963}
     reproduce: >-
       .venv/bin/python scripts/science/pressure_mach_enthalpy.py
       --profiles private_archive/stas_2026-12-01/shock/results
     test: >-
       A separate calculation reproduced all 267 original strengths. Patrick's
       pressure-led locations and peak-guided bands have been tested on the
-      retained profiles and independently recomputed. The remaining disk
-      comparison uses native 2-, 4- and 5-kpc all-gas and tracer-selected
-      pressures and densities at five fixed cuts. Three high-power 2-kpc
-      test planes have a prespecified pressure comparison at tracer ≤0.1.
-      The native outcomes and the energy deposited in shocks remain open.
+      retained profiles and independently recomputed. The 15 December
+      read reproduced the 2- and 4-kpc controls and compared 130 complete
+      windows at each of three radii, including 5 kpc. Seek independent
+      review of the three pressure comparisons and the interpretation of
+      mixed gas at the head. Energy deposited in shocks remains unmeasured.
     caveats:
+      - "15 December 2026. At C-HI/30+, C-HI/32− and G-HI/40− the highest-pressure plane in the eight-plane search qualified on the 2-kpc disk. Mean pressure in cells with tracer ≤0.1 divided by the whole-plane mean was 0.955, 0.862 and 0.901. All three fall within the prespecified 0.75–1.25 interval. At tracer ≤0.001 the sampled areas were zero, zero and 3.14% of the disk. The test therefore leaves the ambient shock strength open. Widening the disk from 2 to 5 kpc at fixed bands lowered the three all-gas pressure Mach estimates by 13.5–17.5%."
       - The frozen NAT-16 three-estimator test admitted 89 sides. NAT-17 uses its spatial rule, including density jumps and agreement on head location across sampling windows. Instantaneous strength does not require a speed measurement.
       - Moving the pressure bands adjacent to the candidate drops G-HI Mach by a median 49.5% across 74 paired measurements. Both hemispheres share one bipolar enthalpy deficit. A pressure jump supplies no measurement of the total energy dissipated in shocks.
       - "9 December 2026. A pressure-led search near the tracer tip returns one candidate on 381 of 394 sides. Of these, 93 have both an entirely ambient three-plane downstream band and Mach stable within 10% across two to five planes. The C-HI/30+ and G-HI/40− faces lie at 145.28 and 200.63 kpc. The downstream bands there and at the C-HI/32− crest have 95–100% lobe-classified volume and exceed the width tolerance. The weak C-LO/30− peak gives Mach 1.12–1.13 in entirely ambient cells. Archived 2- and 4-kpc disks reproduce this contrast on the review examples. The pressure of the ambient subset in mixed planes awaits native measurements."
