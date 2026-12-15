@@ -1,0 +1,42 @@
+{
+  "Q029": {
+    "exact_counts": 114,
+    "max_abs_relative_enthalpy": 7.095986931127118e-05,
+    "max_abs_relative_volume": 7.086351853458073e-05
+  },
+  "clock": {
+    "exact_counts": 38,
+    "max_abs_relative_enthalpy": 1.1102230246251565e-15,
+    "max_abs_relative_volume": 1.4765966227514582e-14
+  },
+  "common_geometry_intervals": [],
+  "cuts": [
+    1e-06,
+    3.16e-06,
+    1e-05,
+    3.16e-05,
+    0.0001,
+    0.000316,
+    0.001,
+    0.00316,
+    0.01,
+    0.0316,
+    0.1
+  ],
+  "decade_tests": 342,
+  "delivery_table_sha256": "dfaebebf21b1fcbb147a1c7d7a5f85e91c6440f4da2b5afda83ab3aaa5bda473",
+  "lobe_sides": 38,
+  "matching_primary_footprints": 57,
+  "outputs": 19,
+  "pre_scoring_sha256": "fada3b932e31eebff204bb127984ceb1501cfba036644c11c18a1964b581fcc5",
+  "run_receipt_sha256": "4b83516a031a1b35dacfe44f2e816b95a7163f5ad72b02dc2b1b9603bd9bfa37",
+  "side_measurements": 418,
+  "sky_contacts": 0,
+  "stable": {
+    "enthalpy": 0,
+    "geometry": 0,
+    "projections": 196,
+    "volume": 0
+  },
+  "wall_contacts": 0
+}
