@@ -1,25 +1,32 @@
 # Current Status
 
-Updated 16 December 2026 with a [plain-language tracer/pressure explanation
-and power-radio figures](../science/tracer_pressure_radio_explanation_2026-12-16.md).
-The new figures separate actual D/t, native enthalpy over true age and
-enthalpy over buoyant age, and compare all three dynamical clocks through
-time. Tracer shading applies only to the true-age curve; no alternative-cut
-clock geometry has been invented. Native pressure and geometry remain the
-plot reference. [Handover and checks](logs/2026-12-16-tracer-pressure-and-radio-plots.md).
+Updated 16 December 2026. The computational programme is closed for the
+current paper. The [article](../../manuscript/text/main.md), [supplement](../../manuscript/text/supporting-material.md)
+and [brief](../../manuscript/text/brief.md) are ready for author review.
+[Revision and checks](logs/2026-12-16-tracer-and-ellipse-revision.md)
 
-The [19-output tracer sweep](../science/lobe_tracer_sweep_2026-12-15.md)
-is complete. Every tenfold step in the tested grid loses more than 5% of
-volume on all 38 sides. At 30 Myr the order of the four enthalpy fractions
-holds at every cut. At 50 Myr C-LO crosses unity at the looser cut.
-NAT-18 is supported after the 15 December cross-lab review; the original
-result page retains its earlier pending-review header. The sealed comparison has been scored
-privately. [PBS and archive handover](logs/2026-12-15-lobe-tracer-sweep.md)
+Stas's [tracer and pressure explanation and radio-power figures](../science/tracer_pressure_radio_explanation_2026-12-16.md)
+separate actual delivery per unit time, native enthalpy over true age and
+enthalpy over buoyant age. A second plot compares the three clocks through
+time. The tracer shading applies to true age only. Native pressure and
+geometry remain the reference. [Handover and checks](logs/2026-12-16-tracer-pressure-and-radio-plots.md)
+
+NAT-18 is supported. The [19-output sweep](../science/lobe_tracer_sweep_2026-12-15.md)
+preserves the four-case ordering at 30 Myr. At 50 Myr the C-LO enthalpy
+fraction ranges from 77% to 113% over the neighbouring cuts. Keep all
+native clock claims conditional on 0.001. No further cluster read is
+planned. [Sensitivity and corrected slope calculation](../science/tracer_implications_2026-12-16.md)
+· [PBS and archive handover](logs/2026-12-15-lobe-tracer-sweep.md)
+
+DET-09 is supported. The [public ellipse scores](../science/peak_ellipse_results_2026-12-16.md)
+give 23 volumes within a factor of two on 72 sides, below the minimum 34.
+Retain the two DET-05 benchmarks. The numerical scores were cleared for
+release. The inputs, masks, fit parameters and correspondence stay private.
 
 The [native jet-head pressure read](../science/head_tracer_pressure_2026-12-15.md)
 finished successfully. All three 2-kpc peaks passed the comparison at tracer
 ≤0.1. At the stricter ambient cut, the two cluster peaks had no qualifying
-cells. NAT-17 remains provisional. [PBS and archive checks](logs/2026-12-15-head-pressure-return.md)
+cells. NAT-17 remains provisional pending Patrick's physical review. [PBS and archive checks](logs/2026-12-15-head-pressure-return.md)
 
 Barry authorised the main-text draft in Stas’s
 section order. The [article](../../manuscript/text/main.md) and [three

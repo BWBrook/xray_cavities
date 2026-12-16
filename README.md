@@ -12,7 +12,16 @@ comparison measures the effect of cavity volume errors at supplied lobe pressure
 then tests how substituting the undisturbed atmospheric pressure changes enthalpy. The
 discussion asks when enthalpy traces jet input and whether measuring a bright
 shocked shell could improve the estimate for a high-power jet in a group.
-[Article draft](manuscript/text/main.md) · [Three figures and captions](manuscript/text/figures.md) · [Supporting tables and checks](manuscript/text/supporting-material.md)
+[Article draft](manuscript/text/main.md) · [Three figures and captions](manuscript/text/figures.md) · [Supporting tables and checks](manuscript/text/supporting-material.md) · [Two-page research brief](manuscript/text/brief.md)
+
+**16 December 2026.** In the two powerful jets, lobe enthalpy accounts for
+40–48% of measured delivery at the working lobe edge and at most two thirds
+across [eleven definitions](docs/science/lobe_tracer_sweep_2026-12-15.md).
+The low-power cluster estimate at 50 Myr moves from 113% to 77% as the
+required jet mass fraction rises from 0.01% to 1%. No tested edge qualifies
+either original X-ray rule on any of 108 sides. On a balanced subset of
+72 sides, the [rim ellipse](docs/science/peak_ellipse_results_2026-12-16.md)
+returns 23 volumes within a factor of two, short of the 34 required.
 
 The discussion compares the radio-luminosity slopes with measured power,
 enthalpy over true age, and enthalpy over buoyant age. In the cluster the
@@ -23,6 +32,12 @@ radio calibration changes. At all 19 epochs, applying Cavagnolo’s enthalpy
 and buoyant-age convention widens the gap between the simulated sources and
 the observed mean relation.
 [Stas’s two-page science brief](docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf) · [Full-loss radio comparison](docs/science/full_loss_radio_literature_overlays_2026-12-08.md) · [December draft review and evidence](docs/science/manuscript_review_response_2026-12-09.md)
+
+[Stas’s power and radio plots](docs/science/tracer_pressure_radio_explanation_2026-12-16.md)
+show how the estimates change when the same luminosity is paired with
+delivered power, lobe enthalpy over true age or lobe enthalpy over buoyant
+age. The pressure comparison separately fixes the volume and substitutes
+the initial atmospheric pressure at the lobe centroid.
 
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate
@@ -35,16 +50,16 @@ separately, with true simulation age as a control. Existing radio-age
 diagnostics are separate archival work; see the
 [25 November scope decision](docs/exchange/logs/2026-11-25-cavity-age-scope-without-radio-ageing.md).
 
-All three clocks overestimate the elapsed source age on every native lobe
+At the 0.1% jet mass threshold, all three clocks overestimate age on every native lobe
 side. Across 19 case-ages, the median inferred powers are 20.1%, 25.4% and
 9.3% of reconstructed mean delivery, respectively. Sound crossing comes closest
 at every low-power cluster age, buoyant rise at every high-power group age,
 and the other two runs change from sound crossing to buoyant rise.
 [Case-by-case ages and powers](docs/science/dynamical_ages_by_case_2026-12-01.md) · [Native clock results and X-ray eligibility](docs/science/native_cavity_clocks_2026-11-28.md)
 
-> **Status, 28 November 2026.** Active research, developed in the open. The
-> results below are bounded by the [claims ledger](claims/claims.yaml);
-> they are not a validated universal calibration of cavity power.
+> **Current stage, 16 December 2026.** The planned measurements are complete.
+> The paper is ready for author review. The [claims ledger](claims/claims.yaml)
+> records which conclusions apply to these four simulated sources.
 
 ## Start here
 
@@ -53,13 +68,14 @@ and the other two runs change from sound crossing to buoyant rise.
 | What has been learned? | [Reviewed energy and emission results](docs/science/turn15_energy_emission_review_2026-11-11.md), followed by the [review reconciliation](docs/science/turn18_review_reconciliation_2026-11-11.md) |
 | How does the energy error affect the lobes? | [Four-case 10–12 Myr comparison and low-power forecast scores](docs/science/low_power_entropy_result_2026-11-23.md) and [the high-power age comparison](docs/science/entropy_restart_lobes_2026-11-23.md) |
 | How much of the supplied energy does the lobe enthalpy represent? | [Matched fractions and their denominators](docs/science/native_delivery_restatement_2026-11-21.md) and [the short research brief](manuscript/text/brief.md) |
-| How much depends on the chosen lobe edge? | [Eleven tracer thresholds across 19 outputs, with volume, enthalpy and projected areas](docs/science/lobe_tracer_sweep_2026-12-15.md) (provisional) |
+| How much depends on the chosen lobe edge? | [Native volumes and areas across 19 outputs](docs/science/lobe_tracer_sweep_2026-12-15.md) and [sensitivity of X-ray recovery, slopes and ages](docs/science/tracer_implications_2026-12-16.md) |
 | How does the energy balance change as the jet ages? | [All 197 production intervals and the short-window calibration](docs/science/assets/production_entropy_review_2026-11-23/README.md) |
 | Separate radio-age diagnostic, outside the current paper scope | [Archived tracer-weight comparison in one G-HI radio spectrum](docs/science/radio_tracer_weight_check_2026-11-23.md) |
 | Do the X-ray arcs follow the compressed gas? | [Three G-HI views at 20 Myr](docs/science/ghi20_compressive_front_comparison_2026-11-23.md) and [how much false area lies beyond the front](docs/science/ghi20_front_constraint_2026-11-25.md) |
 | How much does the energy of the distant atmosphere change? | [Matched regions outside twice the lobe radius, with 0, 40 and 50 kpc excluded at the faces](docs/science/matched_region_drift_2026-12-01.md) |
 | Does the enthalpy shortfall track bow-shock strength? | [Axial tracks, qualification counts and the worked example for review](docs/science/axial_head_tracks_2026-12-01.md) |
 | How much of the lobe do the X-ray outlines recover? | [54 held-out views, all side scores and the independent review](docs/science/heldout_xray_results_2026-11-24.md) |
+| Do bright rims improve the volumes? | [Registered ellipse comparison on 36 views](docs/science/peak_ellipse_results_2026-12-16.md) · [Primary scores](docs/science/assets/peak_ellipse_scores_2026-12-16/primary.csv) · [Decision](docs/science/assets/peak_ellipse_scores_2026-12-16/decision.json) |
 | Does excluding the lobe or moving gas improve the X-ray background fit? | [Full-depth comparison against the published radial outlines](docs/science/source_excluded_background_results_2026-11-25.md) · [Velocity-excluded fits on the ±30 and ±10 kpc slabs](docs/science/slab_velocity_backgrounds_2026-12-01.md) |
 | How much cavity area is hidden by gas along the line of sight? | [Reviewed results across 18 case-ages, including ambient brightening and the purity of the outlines](docs/science/four_case_midplane_slab_results_2026-11-26.md) · [Reviewed G-HI/20 pilot](docs/science/ghi20_midplane_slab_results_2026-11-25.md) |
 | Did the restarts reproduce the production runs? | [High-power control checks](docs/exchange/logs/2026-11-22-entropy-restart-results.md) and [low-power controls, job accounting and replay](docs/exchange/logs/2026-11-23-low-power-entropy-results.md) |
@@ -262,7 +278,7 @@ Three products draw on the same claims ledger:
 
 - The [article draft](manuscript/text/main.md), with its
   [build workflow](manuscript/README.md).
-- A [short research brief on native lobe energy](manuscript/text/brief.md).
+- A [two-page brief on jet energy, power and X-ray recovery](manuscript/text/brief.md).
 - The [agent guide](AGENT_GUIDE.md), covering evidence, conventions,
   failed methods, reproduction and open questions.
 

@@ -463,6 +463,10 @@ claims:
       - {path: docs/science/assets/native_clocks_review_2026-12-01/bipolar.csv, commit: f6bf59e}
       - {path: docs/science/assets/native_clocks_review_2026-12-01/by_run.csv, commit: f6bf59e}
       - {path: docs/science/assets/native_clocks_review_2026-12-01/summary.json, commit: f6bf59e}
+      - {path: docs/science/tracer_implications_2026-12-16.md, commit: 2d3c187}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/buoyant_clock_bound.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/projected_proxies.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_implications_2026-12-16/clock_checks.csv, commit: 2d3c187}
     reproduce: .venv/bin/python scripts/science/native_cavity_clocks.py && .venv/bin/python scripts/science/review_native_cavity_clocks.py
     test: >-
       A separate implementation reconstructed delivery from the saved rates
@@ -471,6 +475,7 @@ claims:
       tracer path length check the direct native volumes, centroids within
       the sky-bin bound, and transverse cross-sections.
     caveats:
+      - The native clock result is specific to the 0.001 lobe definition. The fixed-centroid sky-area sensitivity gives buoyant age factors of 0.963–0.983 at 0.0001 and 1.035–1.059 at 0.01. The actual three-dimensional centroid and frontal section at those thresholds remain unknown.
       - Full cells with tracer above 0.001 and pressure-integrated native enthalpy. The denominator is a saved-state delivery reconstruction. The three cases other than G-HI extend to 50 Myr on this selected surface. G-HI contributes four ages through 40 Myr.
       - The primary drag area is the maximum area occupied in a plane perpendicular to the bipolar axis. Using the whole axial silhouette instead gives a median buoyant power of 24.0% of delivery. The prescribed formal terminal speed exceeds local sound speed on 23 of 38 sides.
       - Ranking effective ages by their error against elapsed time gives eight closest for sound crossing and eleven for buoyant rise. The opposite hemispheres give different closest clocks only at C-HI/20. The same 19 bipolar rankings hold with the full silhouette drag area. The terminal speed exceeds the sound speed on both sides in every case-age where the buoyant clock comes closest.
@@ -604,12 +609,20 @@ claims:
       net gas delivery ratios increase in the order G-HI, C-HI, G-LO,
       C-LO at every tested cut. At 50 Myr the C-LO ratio is 1.127,
       0.986 and 0.765 at cuts of 0.0001, 0.001 and 0.01 respectively.
+      Over all eleven cuts and sampled ages the largest ratios for
+      C-HI and G-HI are 0.661 and 0.588. Raising the cut from 0.0001
+      to 0.001 removes 7.8–14.5% of side volume and raising it from
+      0.001 to 0.01 removes 10.9–20.3%.
     evidence:
+      - {path: docs/science/lobe_tracer_sweep_2026-12-15.md, commit: 2d3c187}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/bipolar.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/case_order.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/allowance_scan.csv, commit: a40cd18}
+      - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/by_decade.csv, commit: bdf07f1}
       - {path: docs/science/peak_ellipse_and_tracer_protocol_2026-12-07.md, commit: 3d3adfc}
       - {path: docs/science/tracer_sweep_plan_2026-12-15.md, commit: 3d3adfc}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/native_run.json, commit: 2e8a348}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/repeatability.json, commit: 2e8a348}
-      - {path: docs/science/lobe_tracer_sweep_2026-12-15.md, commit: bdf07f1}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/curves.csv, commit: bdf07f1}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/intervals.csv, commit: bdf07f1}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/bipolar.csv, commit: bdf07f1}
@@ -1263,8 +1276,14 @@ claims:
       On the full-loss spectra the 19 measured mean powers lie 0.59–1.37
       dex below Cavagnolo's mean at 1.4 GHz. Native 4pV with buoyant ages
       gives 1.04–1.86 dex below it, widening the gap at every matched
-      epoch.
+      epoch. At fixed 1.4 GHz luminosities and true ages the slope
+      flattens for all nine pairs at the first ten tracer thresholds.
+      The only reversal is the cluster at 50 Myr at a cut of 0.1.
     evidence:
+      - {path: docs/science/tracer_implications_2026-12-16.md, commit: 2d3c187}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/radio_slopes_by_cut.csv, commit: 2d3c187}
+      - {path: scripts/science/review_tracer_sweep_results.py, commit: 2d3c187}
+      - {path: scripts/science/check_tracer_implications.py, commit: 2d3c187}
       - {path: docs/science/cavity_power_radio_bias_2026-12-07.md, commit: 9651ff4}
       - {path: docs/science/radio_luminosity_reference_2026-12-07.md, commit: 9651ff4}
       - {path: docs/science/assets/radio_luminosity_reference_2026-12-07/luminosities.csv, commit: 9651ff4}
@@ -1285,10 +1304,14 @@ claims:
       - {path: docs/science/assets/draft_revision_2026-12-09/radio/epochs.csv, commit: 7594fc9}
       - {path: docs/science/assets/draft_revision_2026-12-09/radio/matched_slopes.csv, commit: 7594fc9}
       - {path: scripts/science/check_radio_draft_findings.py, commit: 7594fc9}
+      - {path: docs/science/tracer_pressure_radio_explanation_2026-12-16.md, commit: e87d49a}
+      - {path: docs/science/assets/supervisor_radio_power_2026-12-16/plotted_points.csv, commit: e87d49a}
+      - {path: docs/science/assets/supervisor_radio_power_2026-12-16/matched_slopes.csv, commit: e87d49a}
     reproduce: >-
       .venv/bin/python scripts/science/radio_luminosity_reference.py &&
       .venv/bin/python scripts/science/cavity_power_radio_bias.py &&
-      .venv/bin/python scripts/science/check_radio_draft_findings.py
+      .venv/bin/python scripts/science/check_radio_draft_findings.py &&
+      .venv/bin/python scripts/science/check_tracer_implications.py
     test: >-
       Cross-lab review of the energy and age decomposition, common radio
       coordinates, source-frame units and literature comparison using the
@@ -1298,6 +1321,7 @@ claims:
       within epoch for the stated pressure and geometry. The original
       normalisation offset has no identified cause.
     caveats:
+      - The eleven-cut check holds true times and radio luminosities fixed. At a cut of 0.1 the 50 Myr cluster slope changes from 0.897 to 1.012. An independent recomputation of the 99 contrasts agrees. The ages and all reported clock terms remain conditional on 0.001. Projected sizes cannot rule out changes to the late cluster sign.
       - The simulations supply four histories and nine high/low contrasts. A common conversion from 2.5pV to 4pV raises each enthalpy-derived power by 0.2041 dex and preserves its slope.
       - The equation-4 luminosity is a relative prediction using measured power as an input. PRAiSE2 supplies separate absolute synthetic spectra. Its 150-MHz observing channel samples 157.5 MHz emitted. The lossless particle calculation omits adiabatic and radiative loss histories.
       - The figures use simulated lobe pressures and volumes. The held-out X-ray methods qualified no observer-only side. Neither the radio comparison nor the axial jump assigns the enthalpy deficit to shock dissipation.
@@ -1443,8 +1467,17 @@ claims:
       A post-scoring split by native footprint gives median
       inferred/native volumes of 0.053 and 0.406 on 78 sides enclosed by
       the aperture, and 0.521 and 0.902 on the other 30. The radial rule
-      overestimates on 28 of 108 sides.
+      overestimates on 28 of 108 sides. With both image-only selections
+      held fixed, no side passes at any of eleven tracer cuts. Only five
+      of 2,376 repeated decisions meet the coverage test. Three fail
+      purity and two fail only on aperture contact.
     evidence:
+      - {path: docs/science/tracer_implications_2026-12-16.md, commit: 2d3c187}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/detector_sensitivity.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_sweep_review_2026-12-15/detector_coverage_reached.csv, commit: a40cd18}
+      - {path: docs/science/assets/tracer_implications_2026-12-16/volume_distributions.csv, commit: 2d3c187}
+      - {path: scripts/science/check_tracer_implications.py, commit: 2d3c187}
+      - {path: scripts/science/review_tracer_sweep_results.py, commit: 2d3c187}
       - {path: docs/science/background_refit_blind_protocol_2026-11-11.md, commit: c352554}
       - {path: docs/science/assets/xray_prediction_seal_2026-11-23/seal.json, commit: ca88add}
       - {path: docs/science/assets/xray_prediction_seal_2026-11-23/private_scoring_custody.json, commit: 341125a}
@@ -1458,8 +1491,10 @@ claims:
       - {path: scripts/science/plot_projection_and_enthalpy.py, commit: 7594fc9}
     reproduce: >-
       .venv/bin/python scripts/science/summarise_heldout_xray.py &&
-      .venv/bin/python scripts/science/plot_projection_and_enthalpy.py
+      .venv/bin/python scripts/science/plot_projection_and_enthalpy.py &&
+      .venv/bin/python scripts/science/check_tracer_implications.py
     caveats:
+      - The eleven-cut sensitivity is exploratory. At the highest cut (0.1) the radial median ratio is 0.959 but 27 sides lie below half and 33 above twice the native volume. Independent pixel and volume calculations agree. Coverage alone suffices to rule out all sides at the registered cut.
       - A science pass required at least 75% completeness, at least 95% purity and no aperture contact. The denominator includes the entire target and all nondetections. Of 108 sides, 18 had less than 75% of their target inside the aperture. Both image-only rules also failed on the other 90.
       - Three azimuths and two hemispheres share each simulated state. The scope is the two frozen automated rules and image model. Hand-drawn outlines, other background models and observational noise require separate tests.
       - The assisted method uses simulation velocities and tracer. The follow-up depth and exterior brightness measurements were proposed after scoring. Inferred outline volumes alone do not measure enthalpy or jet power.
@@ -1589,6 +1624,46 @@ claims:
       - "Claude, 1 December 2026: the four medians and two false-area sums reproduce from areas.csv. By control outcome: where both time-zero controls are empty (C-HI/10 and five C-LO case-ages) median coverage moves from 71.9% to 74.4% at ±30 kpc and 93.8% to 94.2% at ±10 kpc, already at the physically dimmed fractions of 74.3% and 94.3%. In C-HI 20–50 the velocity control alone covers a median 11.9% and 8.2% of the later lobe, more than the 6.5- and 4.3-point gains; there the exclusion cut the ±30-kpc false area from 16,291 to 2,478 kpc², of which 2,347 dimmed. The eight group case-ages fail both controls (unmasked control covering 37.5% and 43.5% of the lobe) and hold 90–98% of the cohort false area under either fit; at ±30 kpc at least 828 kpc² of their selected lobe area did not dim (259 kpc² unmasked). The cohort coverage gains are therefore unvalidated (board 4190)."
       - "Claude, 1 December 2026, correction to the previous line: the stratum medians hide two exceptions. In C-HI/10 at ±10 kpc, with both controls empty, coverage rose from 71.8% to 79.5% against 79.7% dimmed, a validated gain of 7.8 points; at ±30 kpc it fell from 32.5% to 29.0% against 30.3% dimmed. C-LO/10 at ±30 kpc gave no outline under either fit although 33.4% of its lobe dimmed (board 4192)."
     depends_on: [DET-06, XR-07, XR-08]
+
+  - id: DET-09
+    status: supported
+    statement: >-
+      The registered rim ellipse failed the relative adoption rule on
+      72 side-on lobe views at the 0.001 tracer cut. It gave 23 volumes
+      within a factor of two, against 19 for seed/grow and 26 for radial.
+      It needed at least 34. All 23 detections overestimated volume
+      (1.218–1.538 times native) and fell below 95% purity. On the 48
+      enclosed sides the counts were 23, six and six respectively.
+      The ellipse missed 25 of those sides and its median paired reduction
+      in bounded volume error was zero against both benchmarks.
+    evidence:
+      - {path: docs/science/peak_ellipse_and_tracer_protocol_2026-12-07.md, commit: afb1085}
+      - {path: docs/exchange/logs/2026-12-08-q032-ellipse-peak-selection.md, commit: de4a2d5}
+      - {path: docs/science/tracer_sweep_plan_2026-12-15.md, commit: 3d3adfc}
+      - {path: docs/science/assets/peak_ellipse_protocol_2026-12-07/views.csv, commit: afb1085}
+      - {path: docs/science/assets/peak_ellipse_seal_2026-12-15/seal.sha256, commit: ddf5cee}
+      - {path: scripts/science/peak_guided_ellipse.py, commit: afb1085}
+      - {path: scripts/science/score_peak_ellipse_sweep.py, commit: bdf07f1}
+      - {path: scripts/science/review_tracer_sweep_results.py, commit: a40cd18}
+      - {path: scripts/science/release_peak_ellipse_scores.py, commit: 0b31bb6}
+      - {path: docs/science/peak_ellipse_results_2026-12-16.md, commit: 0b31bb6}
+      - {path: docs/science/assets/peak_ellipse_scores_2026-12-16/primary.csv, commit: 0b31bb6}
+      - {path: docs/science/assets/peak_ellipse_scores_2026-12-16/sides.csv.gz, commit: 0b31bb6}
+      - {path: docs/science/assets/peak_ellipse_scores_2026-12-16/decision.json, commit: 0b31bb6}
+      - {path: docs/science/assets/peak_ellipse_scores_2026-12-16/paired.csv, commit: 0b31bb6}
+      - {path: docs/science/assets/peak_ellipse_scores_2026-12-16/summary.csv, commit: 0b31bb6}
+    reproduce: uv run --no-sync python scripts/science/release_peak_ellipse_scores.py
+    test: >-
+      The independent review verified the seal, input and mask hashes,
+      all 72 primary coverage values and the factor-of-two counts at
+      eleven thresholds. Analytic and pixel volume ratios differed by
+      at most 0.00355 at the primary cut. Aperture contact was not
+      independently remeasured. The count alone rules out adoption.
+    caveats:
+      - The 36 noiseless projections at 10, 30 and 40 Myr share 24 physical lobes. G-HI at 20 Myr was used for development and excluded. Earlier baseline scores were known before fitting.
+      - All three methods left 24 initial control sides empty. Missing volumes count as zero. Supplying native pressure equates the volume and enthalpy ratios for each side. No method qualified an image-only power estimate at this cut.
+      - Only the registered 0.001 cut determines adoption. The 48 enclosed sides, other thresholds and simulation-supplied tips are separate diagnostics. The public replay starts with numerical scores. Images, masks and fits remain private.
+    depends_on: [DET-05, NAT-18]
 
   - id: XR-01
     status: supported

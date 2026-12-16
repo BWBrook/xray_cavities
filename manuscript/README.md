@@ -28,6 +28,21 @@ review copy. The [supporting material](text/supporting-material.md) links the
 detailed numerical checks, source-matching catalogue and threshold tests.
 [Stas’s writing direction](../docs/exchange/logs/2026-12-08-approved-outline-and-writing-direction.md).
 
+The 16 December revision uses the [tracer sweep](../docs/science/lobe_tracer_sweep_2026-12-15.md)
+for the Figure 1 band, the [sensitivity check](../docs/science/tracer_implications_2026-12-16.md)
+for the other lobe definitions and the [ellipse comparison](../docs/science/peak_ellipse_results_2026-12-16.md)
+for the decision to retain the original benchmarks. The two-page brief has
+its own figures. From the repository root, regenerate the changed figures and
+check the numerical release with
+
+```sh
+uv run --no-sync python scripts/science/release_peak_ellipse_scores.py
+uv run --no-sync python scripts/science/check_tracer_implications.py
+uv run --no-sync python scripts/science/plot_native_component_comparison.py
+uv run --no-sync python scripts/science/plot_cavity_brief.py
+make manuscript-brief
+```
+
 ## Commands
 
 Run these from the `xray_cavities` repository root:

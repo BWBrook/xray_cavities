@@ -3,7 +3,7 @@ PYTHON ?= .venv/bin/python
 MAKEDOC = PYTHONPATH="$(MAKEDOC_DIR)/src" "$(PYTHON)" -m makedoc
 MAKEDOC_CONFIG := $(CURDIR)/settings/build.yaml
 
-.PHONY: manuscript-validate manuscript-draft manuscript-submission manuscript-all manuscript-check
+.PHONY: manuscript-validate manuscript-draft manuscript-submission manuscript-all manuscript-check manuscript-brief
 
 manuscript-validate:
 	"$(PYTHON)" scripts/claims/check_claims.py
@@ -21,3 +21,7 @@ manuscript-submission:
 manuscript-all: manuscript-draft manuscript-submission
 
 manuscript-check: manuscript-submission
+
+manuscript-brief:
+	"$(PYTHON)" scripts/claims/check_claims.py
+	$(MAKEDOC) build -c "$(CURDIR)/settings/native_energy_brief.yaml" -p brief

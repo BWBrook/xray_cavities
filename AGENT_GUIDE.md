@@ -11,8 +11,9 @@ Draft of 2 November 2026 by Claude (Opus 5.5, `claude-opus-5-5`), updated
 11 November with the independently checked turn-15 results by Codex GPT-6.1
 Sol, with accounting-pilot results added on 14 November and the full C-LO
 accounting review on 16 November by Codex (GPT-6).
-The new bounded scientific synthesis awaits collaboration adjudication.
-Its form is an experiment; see the end.
+Updated 16 December by Codex (GPT-6) after the tracer and ellipse reviews.
+The current [handover](docs/exchange/current_status.md) supersedes the
+historical working notes below.
 
 ## Current analysis scope
 
@@ -36,12 +37,30 @@ comparisons. The review note gives the inputs and commands for all four checks.
 
 Keep the working lobe definition `tr1 > 0.001` explicit. In the [19-output
 sweep](docs/science/lobe_tracer_sweep_2026-12-15.md) no tested decade
-retained 95% of volume on even one side. Three stable projected areas
-can accompany substantial changes in depth. At 30 Myr the runs keep their
-order in enthalpy per unit of delivery. Whether C-LO exceeds unity at
-50 Myr depends on the cut. NAT-18 awaits independent review. Keep the
-private ellipse comparison separate from the published DET-05 results.
-<!-- claims: NAT-18 DET-05 -->
+retained 95% of volume on even one side. All three projected areas met
+the same retention criterion in 196 of 342 comparisons. The order at
+30 Myr persists at every threshold. C-LO at 50 Myr gives 113%, 99% and
+77% at 0.01%, 0.1% and 1% jet mass respectively. The two powerful runs
+never exceed two thirds. NAT-18 is supported.
+<!-- claims: NAT-18 -->
+
+Keep the two X-ray comparisons distinct. DET-05's two image rules
+qualify zero of 108 sides even after the [threshold sweep](docs/science/tracer_implications_2026-12-16.md).
+The radial median of 0.96 at the strictest cut hides 60 volumes outside a
+factor of two. DET-09's [rim ellipse](docs/science/peak_ellipse_results_2026-12-16.md)
+gives 23 of 72 within a factor of two, short of 34. Each of those 23
+overestimates volume. The original benchmarks stand. Use the public score
+replay. Keep all underlying images, masks, fit parameters and correspondence
+private. The comparison consumed these images for method evaluation.
+<!-- claims: DET-05 DET-09 -->
+
+The [matched slopes](docs/science/tracer_implications_2026-12-16.md) at true
+age flatten in 98 of 99 repeated comparisons. The exception is the cluster
+at 50 Myr with a 10% threshold. The native clocks were measured at 0.1%
+only. Projected widths and centroid shifts can change the sign of a small
+late cluster term in a sensitivity calculation. Do not treat that exercise
+as a bound or a new native measurement. No additional read is planned.
+<!-- claims: RAD-02 NAT-15 NAT-18 -->
 
 Stas’s 7 December follow-up uses radio luminosity to test how an error in
 cavity power changes its relation to radio output. Compare the same
@@ -59,7 +78,8 @@ The [native pressure results and replay](docs/science/head_tracer_pressure_2026-
 cover three peak planes. The gas at tracer ≤0.1 passed the pressure comparison
 on the 2-kpc disk at all three. At the paper's ≤0.001 cut the two cluster
 planes had no qualifying cells. Keep the single plane separate from the
-three-plane band when quoting an ambient pressure.
+three-plane band when quoting an ambient pressure. The on-axis result
+reproduces, but NAT-17 remains provisional pending Patrick's review.
 [Original measurements](docs/exchange/logs/2026-12-07-pressure-and-radio-return.md) · [Band comparison](docs/science/adaptive_head_sampling_2026-12-09.md) · [Fitted speeds](docs/science/head_front_speed_check_2026-12-09.md) · [Native test](docs/science/head_tracer_pressure_protocol_2026-12-09.md)
 <!-- claims: NAT-17 RAD-02 -->
 

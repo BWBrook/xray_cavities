@@ -1,7 +1,7 @@
 default_profile: brief
 profiles:
   brief:
-    description: Focused native-energy brief, at most two A4 pages.
+    description: Jet energy, power and cavity recovery for general readers, at most two A4 pages.
     manuscript_sources:
       - ../manuscript/text/brief.md
     bibliography: ../references/refs.yaml
