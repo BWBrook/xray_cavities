@@ -16,6 +16,10 @@ all four cases; no cut-off rerun is requested. The thermal conversion is
 chi = p_th/p_e = 2*kappa for non-relativistic thermal gas and relativistic
 leptons, where kappa = u_th/u_e. Do not double an already measured pressure
 ratio. [Decision and explanation](logs/2026-12-16-retain-radio-cutoff-and-thermal-conversion.md)
+Stas confirms that the field-consistent FR-I literature reference is
+kappa about 3.4, not the equipartition value about 9. Treat this as a
+composition prior, not an automatic luminosity multiplier; keep G-HI at
+kappa=0. [Field-assumption correction](logs/2026-12-16-sub-equipartition-kappa-baseline.md)
 Croston's FR-I pressure sources have no overlap with Ineson's
 FR-II power sample, so no empirical power-dependent correction is claimed.
 Keep G-HI uncorrected; test an unseen component for C-LO and bracket G-LO,

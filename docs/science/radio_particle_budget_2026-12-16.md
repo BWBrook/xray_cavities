@@ -49,6 +49,15 @@ The first two imply external-to-inferred pressure ratios exceeding about
 factors. The FR-II results do not require an energetically dominant unseen
 component; this is not proof that every FR-II has exactly zero baryons.
 
+**Field-consistent baseline, confirmed by Stas:** our adopted FR-II-derived
+sub-equipartition field assumption corresponds to Croston's second scenario,
+so use **kappa about 3.4 (roughly 3)** as the FR-I literature reference.
+The value about 9 belongs to the different equipartition assumption; it is
+not an equally applicable upper baseline for our chosen field model. The
+approximately eightfold equipartition pressure deficit is also distinct
+from kappa. This is a population-informed composition prior, not a
+measurement of the simulated lobes. Gamma_min remains 500.
+
 **A power-only law is not established.** The 27 FR-I pressure sources in
 Croston's Table 1 have no name matches to the 37 FR-IIs in [Ineson et al.
 (2017), Table 1](https://arxiv.org/abs/1701.05612). That paper does not supply
@@ -76,21 +85,23 @@ field and electron histories it changes their normalization, not their
 radiative loss rates. Keep the previously measured delivery, enthalpy and
 ages unchanged when illustrating this radio-axis effect.
 
-| Case | Proposed fixed-field trial factors multiplying current luminosity | Interpretation |
+| Case | Working energy-ratio prior kappa under the adopted field assumption | Interpretation |
 | --- | --- | --- |
-| G-HI | 1 | Stas' FR-II-like, pair-plasma reference; no missing-pressure correction |
-| G-LO | 1, 0.23, 0.10 | Uncertain entrainment; retain the uncorrected possibility |
-| C-LO | 0.23 and 0.10 | Main missing-pressure tests; keep 1 as the explicit control |
-| C-HI | 1, 0.23, 0.10 | Do not classify solely from power; show a bracket until morphology/entrainment is reviewed |
+| G-HI | 0 | Stas' FR-II-like, pair-plasma reference; no missing-pressure correction |
+| G-LO | 0 to about 3.4 | Uncertain entrainment; retain the uncorrected possibility |
+| C-LO | About 3.4 | Main FR-I-like composition reference; retain kappa=0 as the explicit control |
+| C-HI | 0 to about 3.4, conditional | Do not classify solely from power; review morphology/entrainment |
 
-The 0.23 and 0.10 trials correspond to `chi=3.4` and `9`. They move points
-left by 0.64 and 1 dex. They are literature-motivated scenarios, **not
-measurements of these simulations' composition**. The lower-power cases
-can receive larger corrections without assigning G-HI an artificial
-missing-pressure component. For a continuous illustrative track between
-the two powers one could interpolate chi in log Q, with separate cluster
-and group endpoints. No interpolation slope is constrained by the cited
-data; the four-case table is preferable for the paper.
+Convert the **energy** prior kappa to pressure before calculating a radio
+factor, retaining an explicit equation of state and field prescription.
+The original analytic grid in audit.json contains `chi=3.4` and `9`, which
+give fixed-field luminosity factors 0.23 and 0.10. Those are pressure-ratio
+illustrations, not an adopted kappa=3.4-to-9 range for the chosen field.
+The kappa=9 literature case is retained above only to explain the different
+equipartition assumption. No correction has been applied to the archived
+radio luminosities. A continuous dependence on power would require separate
+environment/morphology endpoints; its slope is not constrained by these
+data, so the four-case prior table is preferable to a fitted universal law.
 
 There are three important qualifications:
 
@@ -199,6 +210,14 @@ factor of two. Croston & Hardcastle's [entrained-gas model](https://arxiv.org/ab
 has a predominantly sub-relativistic thermal component. The component-wise
 bookkeeping here does not change the single-fluid equation of state of the
 existing hydrodynamic runs.
+
+In particular, the factor-of-two example holds an input energy ratio fixed.
+If kappa was itself inferred by imposing observed pressure balance, changing
+the assumed non-radiating equation of state requires re-inferring kappa
+from that same pressure deficit, not doubling the measured missing pressure.
+The quoted Croston value should be carried with its model assumptions;
+the paper's section 2.2 does not explicitly specify a non-relativistic
+thermal equation of state for that population estimate.
 
 ## Handover and verification
 
