@@ -26,6 +26,10 @@ illustration reduces the 30-Myr Cavagnolo/delivery gap from 23.3 to 7.65;
 it does not remove it. Differential low-power dimming flattens paired
 slopes, while H/D and the relative enthalpy slope bias remain unchanged.
 No corrected PRAiSE spectra are claimed. [Handover](logs/2026-12-16-composition-and-cavagnolo-comparison.md)
+Stas agrees that higher jet powers should need weaker composition
+corrections, especially in groups. Treat this as an environment-dependent
+physical expectation, not a fitted law or a universal factor across cases.
+[Supervisor direction for Barry](logs/2026-12-16-power-environment-composition-direction.md)
 Croston's FR-I pressure sources have no overlap with Ineson's
 FR-II power sample, so no empirical power-dependent correction is claimed.
 Keep G-HI uncorrected; test an unseen component for C-LO and bracket G-LO,

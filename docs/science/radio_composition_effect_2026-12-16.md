@@ -128,6 +128,20 @@ particle-content uncertainty a second time. For now the archived pair
 tracks remain the reference, and the new curves are explicitly labelled
 sensitivities.
 
+## Supervisor interpretation
+
+Stas agrees that **higher-power jets should be less affected by the
+non-radiating/entrainment correction, especially in group environments**.
+Carry this as a physical expectation in the discussion, not a measured
+power law. Do not apply one common FR-I composition factor to all four
+cases: retain G-HI as the negligible-correction pair-plasma reference,
+C-LO as the main strong-correction case, and G-LO as uncertain. C-HI is
+expected to be less affected than C-LO, but its correction need not vanish
+and its morphology still needs review. No complete numerical ordering of
+the other cases has been established. Keep the kappa about 3.4 FR-I
+reference and gamma_min=500, with composition effects distinguished from
+enthalpy and clock biases.
+
 ## Reproduction
 
 [Plotted points](assets/radio_composition_effect_2026-12-16/illustrative_points.csv),
