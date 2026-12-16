@@ -35,6 +35,17 @@ comparisons. The review note gives the inputs and commands for all four checks.
 [Draft](manuscript/text/main.md) · [Supporting material](manuscript/text/supporting-material.md) · [Reproducing the draft review](docs/science/manuscript_review_response_2026-12-09.md)
 <!-- claims: RAD-02 RAD-03 -->
 
+For [radio composition](docs/science/radio_composition_effect_2026-12-16.md)
+keep the tracer-weighted PRAiSE2 spectra and minimum electron Lorentz
+factor of 500 as the reference. RAD-04 supports a conditional calculation.
+Only C-LO moves along the radio axis, at fixed field and loss histories.
+The expectation of less dimming for powerful group jets has no fitted
+coefficient. Distinguish the non-radiating to lepton energy ratio from
+the pressure ratio. Do not apply a second jet-tracer multiplier or
+change the observed relation. The [reconstruction](tests/test_radio_composition_replay.py)
+uses the archived spectra and both lobe clocks directly.
+<!-- claims: RAD-01 RAD-02 RAD-04 -->
+
 Keep the working lobe definition `tr1 > 0.001` explicit. In the [19-output
 sweep](docs/science/lobe_tracer_sweep_2026-12-15.md) no tested decade
 retained 95% of volume on even one side. All three projected areas met

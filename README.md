@@ -39,6 +39,14 @@ delivered power, lobe enthalpy over true age or lobe enthalpy over buoyant
 age. The pressure comparison separately fixes the volume and substitutes
 the initial atmospheric pressure at the lobe centroid.
 
+The [particle composition comparison](docs/science/radio_composition_effect_2026-12-16.md)
+asks how much the radio luminosity could change at fixed jet power.
+Dimming only the low-power cluster source flattens the paired slope and
+narrows the offset from the Cavagnolo relation. The example leaves the
+measured enthalpy fractions and clocks unchanged. We retain the original
+spectra because the simulations do not constrain the pressure carried by
+non-radiating particles.
+
 The wider project retains its synthetic X-ray and radio archives. The primary
 enthalpy convention is **2.5pV**. For the native lobe fractions we integrate
 the measured net injector gas power through the age of each measurement.

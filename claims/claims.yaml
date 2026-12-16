@@ -1246,6 +1246,8 @@ claims:
       - {path: docs/science/assets/radio_tracer_weight_check_2026-11-23/particle_age_bins.csv, commit: d7cc075}
       - {path: docs/science/assets/radio_tracer_weight_check_2026-11-23/result.json, commit: d7cc075}
       - {path: docs/science/assets/radio_tracer_weight_review_2026-11-23/refit.json, commit: 9a2116f}
+      - {path: docs/science/gemini_review_assessment_2026-11-21.md, commit: db423c7}
+      - {path: tests/test_radio_composition_replay.py, commit: db423c7}
     reproduce: >-
       Follow the source-module and particle-archive instructions in
       docs/science/radio_tracer_weight_check_2026-11-23.md to run
@@ -1257,6 +1259,7 @@ claims:
       refitted the public spectra. Both fitted breaks exceed 15 GHz. The
       independent refit uses the original ray integrals and particle groups.
     caveats:
+      - On 16 December the archived G-HI/20 ray trace reproduced both spectra byte for byte. At rest-frame 1.4 GHz, log interpolation gives 4.82 times the weighted luminosity with unit tracer. This single-view normalisation check does not measure the energy or pressure of entrained particles.
       - Fits above the observing band are model extrapolations. The observable constrains each break to exceed 15 GHz. One view gives no estimate of how many of the other 36 above-band breaks would remain censored under unit weights.
       - Pressure, density, field, cooling histories, active particle set and ray paths are common to the arms. Time since injection and time since the last qualifying shock are distinct particle age measures.
       - "Independent review (Claude, 23 November 2026; scripts/science/review_radio_tracer_weight.py). A separate grid-search refit of the public spectra returns an injection index of 0.6000 and breaks of 56.02 and 20.11 GHz. Breaks whose log-RMS is within twice the best fit span 41–85 GHz with the production weight and 17.6–24.1 GHz with unit weight, so the two ranges do not overlap. Placing the unit-weight break at 15 GHz raises its log-RMS 4.9-fold. The ten weighted luminosities equal the archived production table exactly."
@@ -1374,7 +1377,7 @@ claims:
       - "Claude, 9 December 2026, cross-lab review (board 4471): the 24 Bîrzan rows, the 21 Cavagnolo rows, both Cavagnolo fits, the normalisation, unit and exponent of Willott's equation 12 and the MCXC luminosity–mass coefficients equal the printed papers (arXiv 0806.1929, 1006.5699, astro-ph/9905388, 1007.1916). A separate calculation from the archived rows gives the same case for all 36 sources under each proxy, powers within 2 × 10⁻¹² dex, and masses within 0.001 dex of the MCXC mass column for 34 (0.06 and 0.11 dex for RBS 797 and MACS J1423). The 33 MCXC rows were not compared with the catalogue. The C-LO count is 28, 27, 23, 17 and 14 at f = 1, 5, 10, 15 and 20. Applied to the simulated luminosities, Willott at f = 10 labels all 19 case-ages correctly and Cavagnolo assigns the five C-LO epochs and G-LO at 30–50 Myr to HI. Matching observed to simulated 1.4-GHz luminosity gives 27 C-LO, 2 C-HI and 7 G-LO, or 26, 23, 15 and 12 C-LO with the simulated luminosities lowered by 0.5, 1.0, 1.5 and 2.0 dex; 22 of the 36 are fainter than every simulated epoch in their environment. The mass split does not depend on these choices; the power split is one normalisation. I concur with supported for the counts as conditioned."
 
   - id: RAD-04
-    status: provisional
+    status: supported
     statement: >-
       In the fixed-field sensitivity at 30 Myr, dividing only C-LO's
       rest-frame 1.4 GHz luminosity by 4.4 or 7.8 reduces the ratio of the
@@ -1393,15 +1396,20 @@ claims:
       - {path: scripts/science/g_lo_snapshot_radio.py, commit: 9448dde}
       - {path: docs/science/assets/native_clocks_2026-11-28/side_clocks.csv, commit: 4375f82}
       - {path: docs/science/assets/lobe_tracer_sweep_2026-12-15/bipolar.csv, commit: bdf07f1}
+      - {path: tests/test_radio_composition_replay.py, commit: db423c7}
     reproduce: >-
       uv run --no-sync python -m pytest -q tests/test_radio_composition_replay.py
       tests/test_radio_composition_effect.py tests/test_radio_particle_budget.py
     depends_on: [RAD-01, RAD-02, NAT-15, NAT-18]
     test: >-
-      Rebuild all 57 entries and 27 pairs from the archived spectra,
-      measured delivery and side-specific enthalpies and ages without
-      the plotting code or its input table. Check the literature equation,
-      the production cut-off and the existing tracer weight.
+      On 16 December Codex independently reproduced the 57 entries and
+      27 pairs from Stas's comparison to a relative tolerance of 1e-11.
+      The test reads the August full-loss spectra, measured delivery and
+      individual lobe clocks directly, bypassing the plotter and its input
+      table. Cavagnolo et al. (2010) equation 1 and Croston et al. (2018)
+      section 2.2 were checked against the papers. The production caller
+      passes gamma_min=500. The archived PRAiSE2 source matches all four
+      receipts and the original G-HI/20 tracer test replays exactly.
     caveats:
       - Only the algebraic sensitivity is tested. The four simulations do not measure the particle content or calibrate a dependence on power, morphology or atmosphere.
       - The factors use non-radiating to lepton pressure ratios of 3.4 and 6.8 at fixed field. They are alternative assumptions. Changing the field would require new loss histories.

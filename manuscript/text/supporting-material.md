@@ -77,15 +77,36 @@ Each row contains the same 36 catalogue-associated sources. The 29 cluster-like 
 
 The convention-matched radio comparison sums $4p_sV_s/t_{\mathrm{buoy},s}$ over both sides and evaluates the Cavagnolo relation at the same rest-frame 1.4-GHz luminosity as the measured mean delivery. Its 1.04–1.86 dex range gives vertical offsets from the mean relation. Cavagnolo's published 0.78-dex scatter is measured perpendicular to the relation. [Paired offsets](../../docs/science/assets/draft_revision_2026-12-09/radio/epochs.csv) · [All four gravity and area choices](../../docs/science/assets/draft_revision_2026-12-09/radio/matched_slopes.csv) · [Stas’s science brief](../../docs/science/assets/cavity_feedback_brief_2026-12-08/cavity_jet_power_science_brief.pdf)
 
+### How much could particle content change the comparison?
+
+The [composition figure](../../docs/science/assets/radio_composition_effect_2026-12-16/composition_power_radio.pdf) changes only the luminosity of the low-power cluster source (C-LO). We hold the external calibration, the lobe pressures, the field, the electron loss histories and every mechanical estimate fixed. G-HI serves as the reference with negligible extra dimming. Holding C-HI and G-LO fixed isolates the C-LO effect. Their compositions remain unknown.
+
+[Croston, Ineson & Hardcastle (2018), §2.2](https://doi.org/10.1093/mnras/sty274) inferred a typical energy ratio $\kappa=u_{\rm nr}/u_e\simeq3.4$ for their FR I sources at $B\simeq0.4B_{\rm eq}$. The equipartition estimate of about 9 uses a different field. [PRAiSE](https://doi.org/10.1093/mnras/stac385) adopts a similarly sub-equipartition field. Our [production calculation](../../docs/science/radio_particle_budget_2026-12-16.md) uses $u_B/u_e=0.03$, injection index 2.2 and $\gamma_{\min}=500$ throughout. None of these choices measures $\kappa$ in a simulated lobe.
+
+For a non-radiating to lepton **pressure** ratio $\chi=p_{\rm nr}/p_e$, holding the field and total pressure fixed leaves a fraction $1/(1+\chi)$ of the original lepton pressure. We scale the luminosity by this fraction. A common relativistic equation of state gives $\chi=\kappa$. Assigning the same **energy** ratio to non-relativistic monatomic gas instead gives $\chi=2\kappa$, since $p_{\rm nr}=2u_{\rm nr}/3$ and $p_e=u_e/3$. The latter row tests a different assumption. Inferring $\kappa$ from a given observed pressure deficit under a different equation of state would require solving for it again.
+
+| Cluster pair at 30 Myr | Cavagnolo mean / C-LO delivery power | Cavagnolo mean / C-LO native buoyant power | Slope for $D/t$ | Slope for $H/t$ | Slope for native buoyant power |
+|---|---:|---:|---:|---:|---:|
+| Original luminosities | 23.3 | 52.4 | 0.933 | 0.810 | 0.916 |
+| C-LO luminosity divided by 4.4 | 7.65 | 17.2 | 0.719 | 0.624 | 0.706 |
+| C-LO luminosity divided by 7.8 | 4.98 | 11.2 | 0.661 | 0.573 | 0.648 |
+
+Here $H=2.5pV$. Native buoyant power sums $4p_sV_s/t_{{\rm buoy},s}$ over the two sides. Each scenario compares the same pair. The [Cavagnolo mean](https://doi.org/10.1088/0004-637X/720/2/1066) scales as $L_\nu^{0.75}$ at fixed frequency. Dimming both sources by the same factor would preserve their luminosity ratio and all three slopes. Dimming only the weaker member increases the denominator of each slope by the same amount, leaving the ratio of the $H/t$ and $D/t$ slopes unchanged. <!-- claims: RAD-02 RAD-04 -->
+
+The [tracer-weight check](../../docs/science/radio_tracer_weight_check_2026-11-23.md) illustrates a separate effect. In the 45° G-HI view at 20 Myr, replacing the tracer multiplier by unity raises the interpolated rest-frame 1.4 GHz luminosity by a factor of 4.82. This one-view result measures how the emissivity weighting affects the spectrum. It cannot identify a missing pressure fraction. We apply no second tracer weight. Keeping $u_B/u_e$ fixed while reducing $u_e$ would also change the field and would require recalculating the radiative losses. <!-- claims: RAD-01 RAD-04 -->
+
+[Assumptions and figure](../../docs/science/radio_composition_effect_2026-12-16.md) · [All 57 entries](../../docs/science/assets/radio_composition_effect_2026-12-16/illustrative_points.csv) · [All 27 paired slopes](../../docs/science/assets/radio_composition_effect_2026-12-16/paired_slopes.csv) · [Independent reconstruction](../../tests/test_radio_composition_replay.py)
+
 ## Figure and table reproduction
 
 The exploratory [jet-head profiles](../../docs/science/head_tracer_pressure_2026-12-15.md) remain under physical review. We draw no estimate of energy in shocked gas from them.
 
-The following checks use the public tracer, clock and cavity tables. The ellipse check rebuilds the adoption decision without requiring private images or fitted outlines.
+The following checks use the public tracer, clock, cavity and radio tables. The ellipse check rebuilds the adoption decision without requiring private images or fitted outlines.
 
 ```sh
 uv run --no-sync python scripts/science/check_tracer_implications.py
 uv run --no-sync python scripts/science/release_peak_ellipse_scores.py
+uv run --no-sync python -m pytest -q tests/test_radio_composition_replay.py
 ```
 
 From the repository root, the following commands regenerate the three article figures from the public measurements and development maps, then build the review PDF and DOCX.

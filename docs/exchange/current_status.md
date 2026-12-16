@@ -5,6 +5,17 @@ current paper. The [article](../../manuscript/text/main.md), [supplement](../../
 and [brief](../../manuscript/text/brief.md) are ready for author review.
 [Revision and checks](logs/2026-12-16-tracer-and-ellipse-revision.md)
 
+## Radio discussion updated, 16 December
+
+The [independent check](logs/2026-12-16-radio-composition-review.md)
+reproduced all 57 entries and 27 matched pairs in the comparison below.
+RAD-04 is supported for the fixed-field arithmetic. The article and
+supplement now distinguish the expected dependence on power and atmosphere
+from the quantities measured in the four runs. The production source
+and existing G-HI/20 tracer control have been checked. Keep the original
+luminosities and all three clocks. A physical composition prescription
+would still need a model of the pressure partition and field.
+
 ## Stas' radio composition clarification, 16 December
 
 Stas accepts the tracer and power-radio comparisons. Atmospheric pressure
@@ -33,9 +44,9 @@ physical expectation, not a fitted law or a universal factor across cases.
 Croston's FR-I pressure sources have no overlap with Ineson's
 FR-II power sample, so no empirical power-dependent correction is claimed.
 Keep G-HI uncorrected; test an unseen component for C-LO and bracket G-LO,
-with C-HI classification open. Review the existing tracer emissivity weighting
-before adding a correction. No luminosities or manuscript results changed;
-no job submitted. [Supervisor handover](logs/2026-12-16-pressure-radio-composition-and-gamma-min.md)
+with C-HI classification open. The original handover left the tracer check
+to the project team and changed no luminosities or manuscript results.
+No job was submitted. [Supervisor handover](logs/2026-12-16-pressure-radio-composition-and-gamma-min.md)
 
 Stas's [tracer and pressure explanation and radio-power figures](../science/tracer_pressure_radio_explanation_2026-12-16.md)
 separate actual delivery per unit time, native enthalpy over true age and

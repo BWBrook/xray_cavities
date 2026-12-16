@@ -297,6 +297,24 @@ references:
     page: '112'
     DOI: 10.1088/0004-637x/805/2/112
 
+  - id: croston2018ParticleContent
+    type: article-journal
+    title: 'Particle content, radio-galaxy morphology, and jet power: all radio-loud AGN are not equal'
+    author:
+    - given: J. H.
+      family: Croston
+    - given: J.
+      family: Ineson
+    - given: M. J.
+      family: Hardcastle
+    issued:
+    - year: 2018
+    container-title: Monthly Notices of the Royal Astronomical Society
+    volume: '476'
+    issue: '2'
+    page: 1614-1623
+    DOI: 10.1093/mnras/sty274
+
   - id: yatesJones2022Praise
     type: article-journal
     title: 'PRAiSE: resolved spectral evolution in simulated radio sources'
