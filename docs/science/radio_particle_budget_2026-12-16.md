@@ -117,6 +117,13 @@ There are three important qualifications:
 
 ## Separately: what gamma_min was actually used?
 
+**Supervisor decision, 16 December:** retain gamma_min=500 for all four
+cases. Stas expects similar acceleration cut-offs where terminal shocks
+dominate acceleration, including the FR-I-like cases. This is the adopted
+common injection-spectrum assumption, not a measurement of every FR-I
+hotspot. No lower-cutoff rerun is requested. The sensitivity below remains
+an explanation only, separate from the non-radiating pressure question.
+
 **500, not 10.** The production [driver constants](../../scripts/science/g_lo_snapshot_radio.py#L53-L56)
 set `GMIN=500.0`, `GMAX=1e5`, and `S=2.2`. The [PRAiSE
 call](../../scripts/science/g_lo_snapshot_radio.py#L245-L258) passes those
@@ -161,14 +168,46 @@ from the low-energy emission cut-off with unchanged field/loss histories.
 They are not predictions at fixed electron number, nor a new spectral-age
 analysis. A field change requires recalculating the particle loss histories.
 
+## Clarification: thermal energy to pressure
+
+For internal energy density u (excluding rest-mass energy), an ideal
+component obeys `p=(Gamma-1)*u`. Thus non-relativistic monatomic thermal gas
+has `p_th=2*u_th/3`, while ultra-relativistic radiating leptons have
+`p_e=u_e/3`. If `kappa=u_th/u_e`, their pressure ratio is
+
+\[
+\chi=\frac{p_{\rm th}}{p_e}
+=\frac{(5/3-1)u_{\rm th}}{(4/3-1)u_e}=2\kappa.
+\]
+
+The same internal energy therefore supplies twice as much pressure in the
+non-relativistic thermal component as in the relativistic leptons. At fixed
+total pressure and magnetic field, the simple normalization comparison is
+`L_new/L_pair=1/(1+2*kappa)` for this particular thermal interpretation:
+
+| Assumed thermal/electron energy ratio kappa | Thermal/electron pressure ratio chi | Fixed-field luminosity factor |
+| ---: | ---: | ---: |
+| 3.4 | 6.8 | 0.1282 |
+| 9 | 18 | 0.05263 |
+
+These are conditional conversions, not revised measurements of Croston's
+sample. If the input is already a **pressure** ratio, do not double it. If
+the unseen particles are relativistic, their pressure/energy coefficient is
+the same as the leptons' and chi=kappa instead. A partially relativistic
+thermal mixture needs an appropriate equation of state rather than an exact
+factor of two. Croston & Hardcastle's [entrained-gas model](https://arxiv.org/abs/1312.5183)
+has a predominantly sub-relativistic thermal component. The component-wise
+bookkeeping here does not change the single-fluid equation of state of the
+existing hydrodynamic runs.
+
 ## Handover and verification
 
 Barry should retain the published radio tracks as the pair-plasma reference
 and show any proposed composition/cut-off variants as labelled sensitivities.
 First review the existing tracer normalization and the non-radiating
-equation of state with Patrick. A useful next radio-only comparison is
-gamma_min=10/100/500 at fixed eta and s, separately from the composition
-experiment. This note does not submit a job, authorize new hydrodynamic
+equation of state with Patrick. Following Stas' decision, retain
+gamma_min=500 and isolate the composition experiment; the lower-cutoff
+sensitivity is not a requested rerun. This note does not submit a job, authorize new hydrodynamic
 runs, or reopen spectral-age fitting.
 
 The pinned GitLab raw source returned HTTP 403 in this session. The cut-offs
