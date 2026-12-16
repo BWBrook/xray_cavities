@@ -1,0 +1,164 @@
+{
+  "gamma_min_sensitivity": [
+    {
+      "gamma_min": 10.0,
+      "kinetic_energy_luminosity_factor": 0.36208478338657696,
+      "ultrarelativistic_luminosity_factor": 0.3550944028583371
+    },
+    {
+      "gamma_min": 100.0,
+      "kinetic_energy_luminosity_factor": 0.6335447296100557,
+      "ultrarelativistic_luminosity_factor": 0.6324570483540515
+    },
+    {
+      "gamma_min": 500.0,
+      "kinetic_energy_luminosity_factor": 1.0,
+      "ultrarelativistic_luminosity_factor": 1.0
+    },
+    {
+      "gamma_min": 1000.0,
+      "kinetic_energy_luminosity_factor": 1.2467600175433013,
+      "ultrarelativistic_luminosity_factor": 1.2470512153031919
+    }
+  ],
+  "kind": "analytic_sensitivity_not_a_PRAiSE_recalculation",
+  "particle_pressure_sensitivity": [
+    {
+      "chi_pressure_ratio": 0.0,
+      "fixed_B_luminosity_factor": 1.0,
+      "fixed_eta_B_factor": 1.0,
+      "fixed_eta_unaged_luminosity_factor": 1.0
+    },
+    {
+      "chi_pressure_ratio": 1.0,
+      "fixed_B_luminosity_factor": 0.5,
+      "fixed_eta_B_factor": 0.7123125455595853,
+      "fixed_eta_unaged_luminosity_factor": 0.2948588288474762
+    },
+    {
+      "chi_pressure_ratio": 3.4,
+      "fixed_B_luminosity_factor": 0.22727272727272727,
+      "fixed_eta_B_factor": 0.4821883898860048,
+      "fixed_eta_unaged_luminosity_factor": 0.07237362024320253
+    },
+    {
+      "chi_pressure_ratio": 9.0,
+      "fixed_B_luminosity_factor": 0.1,
+      "fixed_eta_B_factor": 0.3204558069801795,
+      "fixed_eta_unaged_luminosity_factor": 0.01662514053042352
+    }
+  ],
+  "production": {
+    "case_receipts": {
+      "C-HI": {
+        "callable": "plutokore.radio.praise2.praise",
+        "commit": "73210e15d4c60e77ffb317b3ee2b9209c049edd4",
+        "commit_verification": "staged_commit_proof",
+        "source": "/u/bwbrook/codex_kunanyi/goal064_four_case_selected_age_observables_radio_r2/plutokore/src/plutokore/radio/praise2.py",
+        "source_sha256": "eeee367581829b4dd779992c6b582a1676b796fc792b0bb70b8e9c13ee193895"
+      },
+      "C-LO": {
+        "callable": "plutokore.radio.praise2.praise",
+        "commit": "73210e15d4c60e77ffb317b3ee2b9209c049edd4",
+        "commit_verification": "staged_commit_proof",
+        "source": "/u/bwbrook/codex_kunanyi/goal064_four_case_selected_age_observables_radio_r2/plutokore/src/plutokore/radio/praise2.py",
+        "source_sha256": "eeee367581829b4dd779992c6b582a1676b796fc792b0bb70b8e9c13ee193895"
+      },
+      "G-HI": {
+        "callable": "plutokore.radio.praise2.praise",
+        "commit": "73210e15d4c60e77ffb317b3ee2b9209c049edd4",
+        "commit_verification": "staged_commit_proof",
+        "source": "/u/bwbrook/codex_kunanyi/goal064_four_case_selected_age_observables_radio_r2/plutokore/src/plutokore/radio/praise2.py",
+        "source_sha256": "eeee367581829b4dd779992c6b582a1676b796fc792b0bb70b8e9c13ee193895"
+      },
+      "G-LO": {
+        "callable": "plutokore.radio.praise2.praise",
+        "commit": "73210e15d4c60e77ffb317b3ee2b9209c049edd4",
+        "commit_verification": "staged_commit_proof",
+        "source": "/u/bwbrook/codex_kunanyi/goal064_four_case_selected_age_observables_radio_r2/plutokore/src/plutokore/radio/praise2.py",
+        "source_sha256": "eeee367581829b4dd779992c6b582a1676b796fc792b0bb70b8e9c13ee193895"
+      }
+    },
+    "driver_constants": {
+      "ETA": 0.03,
+      "EXPECTED_PRAISE2_COMMIT": "73210e15d4c60e77ffb317b3ee2b9209c049edd4",
+      "EXPECTED_PRAISE2_SOURCE_SHA256": "eeee367581829b4dd779992c6b582a1676b796fc792b0bb70b8e9c13ee193895",
+      "GMAX": 100000.0,
+      "GMIN": 500.0,
+      "S": 2.2
+    },
+    "limitation": "Receipts pin PRAiSE source, but do not store gmin; the production driver passes it explicitly."
+  },
+  "source_crossmatch": {
+    "croston_2018_FRI": [
+      "3C31",
+      "3C66B",
+      "3C76.1",
+      "3C293",
+      "3C296",
+      "3C310",
+      "3C338",
+      "3C346",
+      "3C386",
+      "3C442A",
+      "3C449",
+      "3C465",
+      "NGC6109",
+      "NGC6251",
+      "NGC7385",
+      "PKS0620-52",
+      "PKS0625-35",
+      "PKS0625-53",
+      "PKS0915-11",
+      "PKS1648+05",
+      "PKS1839-48",
+      "PKS1954-55",
+      "TOOT1301+3658",
+      "TOOT1255+3556",
+      "TOOT1626+4523",
+      "TOOT1630+4534",
+      "TOOT1307+3639"
+    ],
+    "ineson_2017_FRII": [
+      "3C33",
+      "3C35",
+      "3C98",
+      "3C192",
+      "3C219",
+      "4C73.08",
+      "3C285",
+      "3C303",
+      "3C321",
+      "3C326",
+      "3C433",
+      "3C452",
+      "PKS0034-01",
+      "PKS0038+09",
+      "PKS0043-42",
+      "PKS0213-13",
+      "PKS0349-27",
+      "PKS0404+03",
+      "PKS0806-10",
+      "PKS0945+07",
+      "PKS1559+02",
+      "PKS2221-02",
+      "PKS2356-61",
+      "3C16",
+      "3C46",
+      "3C200",
+      "3C228",
+      "3C244.1",
+      "3C274.1",
+      "3C330",
+      "3C427.1",
+      "3C457",
+      "6C0850+3747",
+      "6C0857+3945",
+      "6C1132+3439",
+      "6C1200+3416",
+      "7C0219+3423"
+    ],
+    "interpretation": "No FRI pressure-versus-independent-Ineson-power pairs; no power law fitted.",
+    "matched_sources": []
+  }
+}
