@@ -20,6 +20,12 @@ Stas confirms that the field-consistent FR-I literature reference is
 kappa about 3.4, not the equipartition value about 9. Treat this as a
 composition prior, not an automatic luminosity multiplier; keep G-HI at
 kappa=0. [Field-assumption correction](logs/2026-12-16-sub-equipartition-kappa-baseline.md)
+The [new composition/Cavagnolo sensitivity](../science/radio_composition_effect_2026-12-16.md)
+shows C-LO-only radio shifts at unchanged powers. A fixed-field L/4.4
+illustration reduces the 30-Myr Cavagnolo/delivery gap from 23.3 to 7.65;
+it does not remove it. Differential low-power dimming flattens paired
+slopes, while H/D and the relative enthalpy slope bias remain unchanged.
+No corrected PRAiSE spectra are claimed. [Handover](logs/2026-12-16-composition-and-cavagnolo-comparison.md)
 Croston's FR-I pressure sources have no overlap with Ineson's
 FR-II power sample, so no empirical power-dependent correction is claimed.
 Keep G-HI uncorrected; test an unseen component for C-LO and bracket G-LO,

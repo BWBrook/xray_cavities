@@ -1,0 +1,93 @@
+{
+  "at_30_myr": [
+    {
+      "case": "C-LO",
+      "cavagnolo_prediction_erg_s": 5.180327919739672e+44,
+      "delivered_over_cavagnolo": 0.04300883322399614,
+      "enthalpy_buoyant_over_cavagnolo": 0.019098475361749082,
+      "enthalpy_true_age_over_cavagnolo": 0.0374797858003678,
+      "illustrative_lnu_w_hz": 8.440113757161969e+24,
+      "index": 30,
+      "nu_lnu_erg_s": 1.1816159260026758e+41,
+      "original_lnu_w_hz": 8.440113757161969e+24,
+      "q_buoyant_rise_4pv_erg_s": 9.893636514092901e+42,
+      "q_true_age_2p5pv_erg_s": 1.9415758080750784e+43,
+      "q_true_erg_s": 2.227998595456944e+43,
+      "radio_factor": 1.0,
+      "scenario": "original",
+      "true_age_myr": 29.99916629402413
+    },
+    {
+      "case": "C-LO",
+      "cavagnolo_prediction_erg_s": 1.7051702404863536e+44,
+      "delivered_over_cavagnolo": 0.13066135817743735,
+      "enthalpy_buoyant_over_cavagnolo": 0.05802140032229866,
+      "enthalpy_true_age_over_cavagnolo": 0.11386404488981092,
+      "illustrative_lnu_w_hz": 1.9182076720822657e+24,
+      "index": 30,
+      "nu_lnu_erg_s": 2.685490740915172e+40,
+      "original_lnu_w_hz": 8.440113757161969e+24,
+      "q_buoyant_rise_4pv_erg_s": 9.893636514092901e+42,
+      "q_true_age_2p5pv_erg_s": 1.9415758080750784e+43,
+      "q_true_erg_s": 2.227998595456944e+43,
+      "radio_factor": 0.22727272727272727,
+      "scenario": "chi_3p4_fixed_B",
+      "true_age_myr": 29.99916629402413
+    },
+    {
+      "case": "C-LO",
+      "cavagnolo_prediction_erg_s": 1.1099062573999933e+44,
+      "delivered_over_cavagnolo": 0.2007375470317767,
+      "enthalpy_buoyant_over_cavagnolo": 0.08913938855763551,
+      "enthalpy_true_age_over_cavagnolo": 0.17493151292103798,
+      "illustrative_lnu_w_hz": 1.0820658663028167e+24,
+      "index": 30,
+      "nu_lnu_erg_s": 1.5148922128239433e+40,
+      "original_lnu_w_hz": 8.440113757161969e+24,
+      "q_buoyant_rise_4pv_erg_s": 9.893636514092901e+42,
+      "q_true_age_2p5pv_erg_s": 1.9415758080750784e+43,
+      "q_true_erg_s": 2.227998595456944e+43,
+      "radio_factor": 0.12820512820512822,
+      "scenario": "chi_6p8_fixed_B",
+      "true_age_myr": 29.99916629402413
+    }
+  ],
+  "cluster_30_myr_slopes": [
+    {
+      "delivered_slope": 0.9333640085495937,
+      "enthalpy_buoyant_slope": 0.9157928446675933,
+      "enthalpy_true_age_slope": 0.8099415413323294,
+      "environment": "C",
+      "index": 30,
+      "scenario": "original"
+    },
+    {
+      "delivered_slope": 0.7193103094818204,
+      "enthalpy_buoyant_slope": 0.7057688409720606,
+      "enthalpy_true_age_slope": 0.6241930216093012,
+      "environment": "C",
+      "index": 30,
+      "scenario": "chi_3p4_fixed_B"
+    },
+    {
+      "delivered_slope": 0.6607545523201742,
+      "enthalpy_buoyant_slope": 0.6483154327288398,
+      "enthalpy_true_age_slope": 0.5733803271246656,
+      "environment": "C",
+      "index": 30,
+      "scenario": "chi_6p8_fixed_B"
+    }
+  ],
+  "corrected_case_only": "C-LO",
+  "fixed_field_factors": {
+    "chi_3p4_fixed_B": 0.22727272727272727,
+    "chi_6p8_fixed_B": 0.12820512820512822,
+    "original": 1.0
+  },
+  "gamma_min_unchanged": 500,
+  "input": "cavity_power_radio_literature_2026-12-08/full_loss_tracks.csv",
+  "input_sha256": "c13aa3f4106cdd8af280aff6b350d628bb5780a1d3e2e1a7edf023061d66b478",
+  "new_PRAiSE_calculation": false,
+  "powers_unchanged": true,
+  "warning": "Pressure-ratio and thermal-energy-ratio interpretations are conditional alternatives, not two adopted Croston corrections."
+}
