@@ -1,0 +1,57 @@
+{
+  "at_30_myr": {
+    "C-HI": {
+      "recovered_buoyant_rise": 0.2542889180869488,
+      "recovered_refill": 0.0856702211559436,
+      "recovered_sound_crossing": 0.2007097847034099,
+      "recovered_true_age": 0.4713750547688041
+    },
+    "C-LO": {
+      "recovered_buoyant_rise": 0.27753710589929137,
+      "recovered_refill": 0.2910272376107745,
+      "recovered_sound_crossing": 0.4446781913679379,
+      "recovered_true_age": 0.8714439102583353
+    },
+    "G-HI": {
+      "recovered_buoyant_rise": 0.12762412890679992,
+      "recovered_refill": 0.041153229385220556,
+      "recovered_sound_crossing": 0.0761133697441049,
+      "recovered_true_age": 0.404326781561255
+    },
+    "G-LO": {
+      "recovered_buoyant_rise": 0.38505081694318305,
+      "recovered_refill": 0.136368206324727,
+      "recovered_sound_crossing": 0.3304652818704425,
+      "recovered_true_age": 0.6673194705459142
+    }
+  },
+  "case_ages": 19,
+  "clocks_at_primary_cut_only": true,
+  "initial_over_native_pressure_ranges": {
+    "C-HI": [
+      0.3960703576297205,
+      0.6525967762065158
+    ],
+    "C-LO": [
+      0.9539490175180313,
+      1.0487544881827153
+    ],
+    "G-HI": [
+      0.09799297006077382,
+      0.15314571675673092
+    ],
+    "G-LO": [
+      0.5197166184594862,
+      0.7859157212159352
+    ]
+  },
+  "input_sha256": {
+    "pressure": "5ed7a378555175315322c7c194f770782ab67ced160006ee9cbe81177d1e0338",
+    "tracer": "3575614ebc187013d745e0bcddf5f278b6ea8c4a78fae9e2cd9a9e6c029f795f",
+    "tracks": "c13aa3f4106cdd8af280aff6b350d628bb5780a1d3e2e1a7edf023061d66b478"
+  },
+  "pressure_reference": "Initial atmospheric pressure at each native side centroid, not the evolved rim pressure",
+  "primary_cut": 0.001,
+  "radio": "Archived full-loss PRAiSE2, rest-frame 1.4 GHz, 45-degree side-on view",
+  "threshold_shading_is_confidence_interval": false
+}

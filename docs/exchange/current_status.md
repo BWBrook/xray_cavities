@@ -1,10 +1,19 @@
 # Current Status
 
-Updated 15 December 2026. The [19-output tracer sweep](../science/lobe_tracer_sweep_2026-12-15.md)
+Updated 16 December 2026 with a [plain-language tracer/pressure explanation
+and power-radio figures](../science/tracer_pressure_radio_explanation_2026-12-16.md).
+The new figures separate actual D/t, native enthalpy over true age and
+enthalpy over buoyant age, and compare all three dynamical clocks through
+time. Tracer shading applies only to the true-age curve; no alternative-cut
+clock geometry has been invented. Native pressure and geometry remain the
+plot reference. [Handover and checks](logs/2026-12-16-tracer-pressure-and-radio-plots.md).
+
+The [19-output tracer sweep](../science/lobe_tracer_sweep_2026-12-15.md)
 is complete. Every tenfold step in the tested grid loses more than 5% of
 volume on all 38 sides. At 30 Myr the order of the four enthalpy fractions
 holds at every cut. At 50 Myr C-LO crosses unity at the looser cut.
-NAT-18 awaits independent review. The sealed comparison has been scored
+NAT-18 is supported after the 15 December cross-lab review; the original
+result page retains its earlier pending-review header. The sealed comparison has been scored
 privately. [PBS and archive handover](logs/2026-12-15-lobe-tracer-sweep.md)
 
 The [native jet-head pressure read](../science/head_tracer_pressure_2026-12-15.md)
