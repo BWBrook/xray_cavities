@@ -183,7 +183,8 @@ def radio(b, summary):
                 mh = (np.log10(g.loc[hi, "enthalpy_erg"] / g.loc[lo, "enthalpy_erg"]) - dt) / dl
                 rows.append({"pair": hi[0], "index": age, "cut": cut, "slope_delivered": md, "slope_enthalpy": mh, "flattening_pct": 100 * (1 - mh / md)})
     r = pd.DataFrame(rows)
-    r.to_csv(OUT / "radio_slopes_by_cut.csv", index=False, float_format="%.5f")
+    # Preserve the two smallest cuts (1e-6 and 3.16e-6) as distinct values.
+    r.to_csv(OUT / "radio_slopes_by_cut.csv", index=False, float_format="%.9g")
     summary["radio"] = {
         "values": int(len(r)), "flatter": int((r["flattening_pct"] > 0).sum()),
         "reversals": r[r["flattening_pct"] <= 0].round(4).to_dict("records"),
@@ -245,16 +246,21 @@ def projected_proxies(store, summary):
 
 
 def clock_margin(curves, summary):
-    """Does the differential age shift between matched pairs reach the registered clock terms?"""
+    """Apply a common stress to all terms, with the review's simple mean of side factors.
+
+    Codex, 16 December: power is inversely proportional to age. The original
+    review used the opposite sign for the shift. See check_tracer_implications
+    for the separate side-power calculation and the fixed-speed exception.
+    """
     terms = pd.read_csv(ASSETS / "buoyant_gravity_bias_2026-12-08/matched_clock_slope_effects.csv")
-    terms = terms[terms["radio_coordinate"] == terms["radio_coordinate"].unique()[-1]]
+    terms = terms[terms["radio_coordinate"] == "1p4ghz"]
     ref = curves[np.isclose(curves["cut"], PRIMARY)].set_index(["case", "index", "side"])
     rows = []
     for cut in [1e-4, 1e-2]:
         g = curves[np.isclose(curves["cut"], cut)].set_index(["case", "index", "side"])
         age = np.sqrt((g["area_0_kpc2"] / ref["area_0_kpc2"]) / (g["volume_kpc3"] / ref["volume_kpc3"])).groupby(level=[0, 1]).mean()
         for q in terms.itertuples():
-            shift = np.log10(age[q.environment + "-HI", q.index] / age[q.environment + "-LO", q.index]) / q.delta_log10_lnu
+            shift = -np.log10(age[q.environment + "-HI", q.index] / age[q.environment + "-LO", q.index]) / q.delta_log10_lnu
             rows.append({"cut": cut, "environment": q.environment, "index": q.index, "method": q.method, "clock_term": q.clock_only_slope_change,
                          "shift": shift, "sign_changes": bool(np.sign(q.clock_only_slope_change + shift) != np.sign(q.clock_only_slope_change))})
     r = pd.DataFrame(rows)

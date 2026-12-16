@@ -2,6 +2,8 @@
 
 At all three high-power heads, gas with up to 10% jet tracer had **86–96% of the mean pressure** on the plane of peak pressure. All three pass the [9 December test](head_tracer_pressure_protocol_2026-12-09.md) individually. This puts elevated pressure in weakly tagged gas as well as in gas richer in jet material. The pressure of the surrounding atmosphere at the shock remains uncertain.
 
+**Independent review, 16 December.** The [three decisions](assets/tracer_sweep_review_2026-12-15/head_pressure_verdicts.csv) reproduce from the returned profiles. At the selected planes, gas with at most 10% tracer has 1.26, 1.18 and 2.10 times the initial density in the order below. This is an on-axis measurement. For C-HI at 32 Myr the pressure ratio falls from 0.862 on the 2-kpc disk to 0.74991 and 0.71453 at 4 and 5 kpc. The registered verdict applies to 2 kpc only. NAT-17 remains provisional pending physical review.
+
 ## Where the pressure peaks
 
 We kept the registered faces and the 2-kpc disk. Within the first eight planes behind each face, the highest-pressure plane met both selection criteria in every example. Cells with tracer ≤0.1 occupied at least 10% of the disk and the rest of the disk contained more strongly tagged cells. The peak lay 3.06–4.20 kpc behind the face.
