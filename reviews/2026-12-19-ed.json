@@ -16,5 +16,342 @@
     "statement": "OpenAI Codex (Astra 6.3) copy-edited the article, figure captions and public brief. Its proposals and comments were carried forward from 2026-12-18-bwb for a second independent editorial pass. The agent guide was read for context. The scope excludes an audit of the analyses and references."
   },
   "changes": [],
-  "threads": []
+  "threads": [
+    {
+      "id": "t-3697f3e3",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          1325,
+          1626
+        ],
+        "exact": "We test two automated methods for outlining X-ray depressions. Neither yields an outline suitable for estimating power in any of 108 lobe views at any tested threshold. A third method, which fits ellipses to bright rims, returns outlines for only 23 of 72 views and overestimates the volume in all 23.",
+        "prefix": "lane raises this median to 91%. ",
+        "suffix": " For the high-power group jet, u"
+      },
+      "messages": [
+        {
+          "id": "m-c4224b4c",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "I use “lobe view” for one lobe seen from one direction at one epoch. This distinguishes repeated views from distinct simulated lobes.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-3baaba40",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          6142,
+          6199
+        ],
+        "exact": "the number of hosts closest to the low-power cluster case",
+        "prefix": "99JetPower from 1 to 20 reduces ",
+        "suffix": " from 28 to 14, with 23 at $f=10"
+      },
+      "messages": [
+        {
+          "id": "m-d6dde73c",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "What makes a host “closest” when both mass and jet power enter the comparison? A short phrase explaining whether the two quantities are matched separately or combined into a distance would let readers interpret the counts without leaving the article.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-9be68457",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          8524,
+          8648
+        ],
+        "exact": "For the same pressure distribution and volume, the relativistic convention, $4pV$, gives an enthalpy 1.6 times our estimate.",
+        "prefix": "{d}V .\n$$\nWe write $H=H_++H_-$. ",
+        "suffix": " Observers often infer lobe pres"
+      },
+      "messages": [
+        {
+          "id": "m-78cbc9f0",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "“This integral” could mean the pressure integral alone. The factor of 1.6 compares the two enthalpy conventions.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-7020715e",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          11702,
+          11829
+        ],
+        "exact": "In the high-power group the gap narrows at the other threshold, with thermal gains of 28.0% outside the lobes and 23.5% inside.",
+        "prefix": " here, $10^{-3}$ and $10^{-4}$. ",
+        "suffix": " Almost all of that ambient gain"
+      },
+      "messages": [
+        {
+          "id": "m-63677c52",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "Please confirm which threshold gives 28.0% and 23.5%. I read this as 10⁻⁴ because 28.0% falls below the 31–91% range reported for 10⁻³. “Tighter cut” could suggest the higher threshold. I would name the value once confirmed.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-2bb8262a",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          11922,
+          11976
+        ],
+        "exact": "These comparisons show where thermal energy increased.",
+        "prefix": "easurable amount of jet tracer. ",
+        "suffix": " They cannot distinguish heating"
+      },
+      "messages": [
+        {
+          "id": "m-80698cbd",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The comparison follows fixed cells. Describing where the energy changed avoids implying that the analysis follows individual gas parcels.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-eeb001db",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          14653,
+          14869
+        ],
+        "exact": "is the enthalpy-weighted harmonic mean of the two lobe ages. We can separate the contributions of energy and age by expressing $Q_j$ as a fraction of the mean power delivered by the jets, $\\bar{Q}=D(t)/t$, as follows",
+        "prefix": " age $t_{j,\\mathrm{eff}}=H/Q_j$ ",
+        "suffix": "\n$$\n\\frac{Q_j}{\\bar{Q}}=\\frac{H}"
+      },
+      "messages": [
+        {
+          "id": "m-859f6a2b",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The nearest antecedent of “their” was the two powers. The harmonic mean here is of the ages.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-01de4381",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          22344,
+          22388
+        ],
+        "exact": "$H_X/H=(V_X/V)(p_X/\\bar{p}_{\\mathrm{lobe}})$",
+        "prefix": "ed pressure $p_X$, the ratio is ",
+        "suffix": ". Observers estimate pressure fr"
+      },
+      "messages": [
+        {
+          "id": "m-efb23e9d",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "Does H here denote the enthalpy of one lobe? Above, H is the sum for both lobes. If this comparison is per lobe, a brief local definition or the side subscript would remove the ambiguity.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-f6330d00",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          26639,
+          26691
+        ],
+        "exact": "reverses the effect of the age estimate on the slope",
+        "prefix": "rsion or using the side-on area ",
+        "suffix": ". At 40 Myr the reversal require"
+      },
+      "messages": [
+        {
+          "id": "m-8cc84a3f",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "Which way does the slope move at 40 and 50 Myr under the original assumptions? The preceding sentence takes the cluster only to 30 Myr. Naming the direction before and after the reversal would make the late result self-contained.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-48fc2df6",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          29875,
+          30051
+        ],
+        "exact": "Over 10–12 Myr, turning off the update increased the fraction of newly supplied energy that appeared as lobe enthalpy by 9 percentage points in the group and 13 in the cluster.",
+        "prefix": "te may depress these fractions. ",
+        "suffix": " Its effect at later ages is unm"
+      },
+      "messages": [
+        {
+          "id": "m-83805161",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The rounded cluster values in the text (51% to 63%) suggest a 12-point increase. The guide gives 50.8% and 63.4%, a difference of 12.6 points. I retained 13 here. Reporting one decimal place in the results would make the rounding clear.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-7dddd998",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:39fd65c405a9a0b5",
+        "range": [
+          33750,
+          33784
+        ],
+        "exact": "[review model versions to confirm]",
+        "prefix": "er sweep and the ellipse scores ",
+        "suffix": ". Google DeepMind Gemini (4 Carb"
+      },
+      "messages": [
+        {
+          "id": "m-1b0d3484",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The article and brief both carry visible model-version queries. I’ve left these for the authors to reconcile. If they stay in the co-author draft, it may help to say who can confirm each version.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-18de3b6b",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:f0682d538a18a5de",
+        "range": [
+          793,
+          987
+        ],
+        "exact": "Each dot shows the share of jet energy we infer at 30 million years when we count cells with more than 0.1% jet material by mass. The line ends show the estimates at 1% (left) and 0.01% (right).",
+        "prefix": "-- claims: NAT-01 BND-12 -->\n\n![",
+        "suffix": "](../figures/brief_tracer_edge.p"
+      },
+      "messages": [
+        {
+          "id": "m-51f6694b",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The dots show energy fractions. The threshold determines which cells enter the calculation.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-b022f841",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:f0682d538a18a5de",
+        "range": [
+          1323,
+          1362
+        ],
+        "exact": "multiply by 2.5 (for our simulated gas)",
+        "prefix": " volume. We add the results and ",
+        "suffix": " to estimate the lobe’s *enthalp"
+      },
+      "messages": [
+        {
+          "id": "m-f266f659",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The article also discusses a different multiplier for relativistic gas. This qualifier keeps the brief’s recipe specific to the simulations.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-37b5e6fc",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:f0682d538a18a5de",
+        "range": [
+          1989,
+          2202
+        ],
+        "exact": "A close match can be misleading. At 50 million years we recover 99% of the weaker cluster jet’s energy with our usual 0.1% threshold. Raising the threshold to 1% gives **77%**. Lowering it to 0.01% gives **113%**.",
+        "prefix": "<!-- claims: NAT-18 NAT-14 -->\n\n",
+        "suffix": " Widening the boundary admits mo"
+      },
+      "messages": [
+        {
+          "id": "m-769ec658",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "The chart shows the jets at 30 million years. Naming the thresholds here keeps the 50-million-year example separate.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    },
+    {
+      "id": "t-e3849ac7",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:f0682d538a18a5de",
+        "range": [
+          4989,
+          5146
+        ],
+        "exact": "Our power estimates above use the simulated lobes. No automated outline on these noiseless images met our criteria for estimating power from the image alone.",
+        "prefix": "all three conditions even once. ",
+        "suffix": " <!-- claims: DET-05 -->\n\n### Wh"
+      },
+      "messages": [
+        {
+          "id": "m-a5015d16",
+          "by": "ED",
+          "at": "2026-12-19T13:02:31.336+11:00",
+          "body": "This is the practical consequence of the test. It helps distinguish the earlier power estimates, which use the simulated lobes.",
+          "drafted_by": "Codex (Astra 6.3)"
+        }
+      ]
+    }
+  ]
 }
