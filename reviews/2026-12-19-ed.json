@@ -352,6 +352,1180 @@
           "drafted_by": "Codex (Astra 6.3)"
         }
       ]
+    },
+    {
+      "id": "t-05b01faf",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          414,
+          447
+        ],
+        "exact": "lobe enthalpy accounts for 45–48%",
+        "prefix": "e 0.1%. In the high-power runs, ",
+        "suffix": " of the energy supplied in the c"
+      },
+      "messages": [
+        {
+          "id": "m-574c455c",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Consider stating here that lobe enthalpy is the non-relativistic $2.5pV$ (γ=5/3) quantity, since X-ray cavity specialists reading the abstract standalone often default to $4pV$. Note also that the abstract expanded from 229 to 302 words in the previous pass; check against PASA’s abstract word limit.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-0e4d55f4",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          1055,
+          1125
+        ],
+        "exact": "flattens the inferred relation between jet power and radio luminosity.",
+        "prefix": "osphere, the enthalpy shortfall ",
+        "suffix": "\n\nFor one side-on viewing direct"
+      },
+      "messages": [
+        {
+          "id": "m-d53fc439",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Clarify that the enthalpy shortfall flattens the inferred (cavity-based) relation rather than the intrinsic jet-power–radio-luminosity relation.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-e278c263",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          1449,
+          1505
+        ],
+        "exact": "in any of 108 lobe views at any tested tracer threshold.",
+        "prefix": "e suitable for estimating power ",
+        "suffix": " A third method, which fits elli"
+      },
+      "messages": [
+        {
+          "id": "m-2e50ef75",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Specify ‘tracer threshold’ here: immediately after ‘outlining X-ray depressions’, a bare ‘threshold’ can be misread as an X-ray brightness or detection threshold rather than the jet mass-fraction cut.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-20054c85",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          2285,
+          2374
+        ],
+        "exact": "gives a mechanical power that can be compared with the radiative losses of the atmosphere",
+        "prefix": "y enthalpy by the estimated age ",
+        "suffix": " [@birzan2004Cavities; @mcNamara"
+      },
+      "messages": [
+        {
+          "id": "m-e3f1085b",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Prefer the original impersonal phrasing (‘that can be compared’) over Astra’s ‘that we can compare’: this sentence summarises general observational practice in the cited literature rather than an analysis step in this study, and dropping ‘a measure of’ restores the original concision.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-318fd104",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          2733,
+          2820
+        ],
+        "exact": "The inferred power depends on estimates of the energy, the age and the cavity boundary.",
+        "prefix": "tive; @cavagnolo2010JetPower].\n\n",
+        "suffix": " Lobe enthalpy includes the work"
+      },
+      "messages": [
+        {
+          "id": "m-77cfb4e6",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Retain Astra’s improved framing (avoiding calling projection a ‘physical assumption’) while removing the first-person ‘we’ in this general background paragraph.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-15d51165",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          4694,
+          4803
+        ],
+        "exact": "Although Table 1 lists rounded nominal ages, all calculations use the elapsed time recorded in each snapshot.",
+        "prefix": "vironment separately (Table 1). ",
+        "suffix": " The high-power group lobe reach"
+      },
+      "messages": [
+        {
+          "id": "m-c7007f5c",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Connect this sentence explicitly to Table 1’s rounded nominal ages so its purpose is clear, and break the run of three consecutive ‘We’ sentence openers introduced in the previous pass.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-6c4c6f6f",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          5639,
+          5683
+        ],
+        "exact": "the combined Bîrzan and Cavagnolo catalogues",
+        "prefix": " |\n\nOf 44 named cavity hosts in ",
+        "suffix": ", 32 have direct matches in the "
+      },
+      "messages": [
+        {
+          "id": "m-c5143d52",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Cite the specific catalogues here so readers know whether Bîrzan refers to @birzan2004Cavities, @birzan2008Radiative or both (alongside @cavagnolo2010JetPower). In the next sentence, please also clarify whether ‘nearer’ in halo mass is judged on a logarithmic or linear scale given the order-of-magnitude span between the group and cluster haloes.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-55ca6457",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          6324,
+          6376
+        ],
+        "exact": "Applied to the original simulated radio luminosities",
+        "prefix": "of the same hosts to that case. ",
+        "suffix": ", the latter relation assigns th"
+      },
+      "messages": [
+        {
+          "id": "m-adef169a",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Unintroduced forward reference: simulated radio luminosities (PRAiSE2) are not introduced until the Discussion, and ‘original’ is opaque here because the entrained-gas dimming illustration has not yet appeared. Consider either introducing the PRAiSE2 spectra briefly in this section or pointing forward to the Discussion, and dropping ‘original’ here.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-48b8f7e6",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          7847,
+          7909
+        ],
+        "exact": "Large-scale inflow appreciably changes the whole-domain energy",
+        "prefix": "he outer boundaries to the jet. ",
+        "suffix": ", particularly in the low-power "
+      },
+      "messages": [
+        {
+          "id": "m-992ee165",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "State the outer boundary conditions (e.g. zero-gradient outflow faces) in this section so specialist readers understand why large-scale inflow occurs across the outer domain boundaries.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-28ef090e",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          9144,
+          9173
+        ],
+        "exact": "each of three projected areas",
+        "prefix": "inal volume and at least 95% of ",
+        "suffix": ". The nine overlapping intervals"
+      },
+      "messages": [
+        {
+          "id": "m-88c153c2",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Clarify which three projections are meant here (the three side-on azimuths introduced later in the X-ray section, or the three orthogonal Cartesian planes), as no viewing directions have yet been introduced.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-8002a1b4",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          9876,
+          10288
+        ],
+        "exact": "Even at the most inclusive threshold, the largest fractions at any sampled age are 59% and 66% for the high-power group and cluster, respectively. Unlike the ranking, the absolute fractions depend strongly on the threshold. Across all 342 tenfold threshold steps (nine per lobe across 19 snapshots), no lobe retained 95% of its starting volume, although all three projected areas met that criterion in 196 steps.",
+        "prefix": "-LO to C-LO at every threshold. ",
+        "suffix": " Increasing the required jet fra"
+      },
+      "messages": [
+        {
+          "id": "m-55105d68",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Three fixes: use ‘threshold’ rather than ‘edge’ for consistency; restore the antecedent for the comparative (‘more sensitive’ was separated from the ranking sentence by the high-power upper bounds); and tighten Astra’s two-sentence breakdown (‘nine tenfold increases per lobe for two lobes...’) into one concise sentence while keeping the factorisation of 342 explicit.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-158bbfb6",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          10545,
+          11097
+        ],
+        "exact": "Thresholds of 0.01%, 0.1% and 1% give enthalpy fractions of 113%, 99% and 77%, respectively. Most of this variation reflects how much mixed gas we include: its pressure is close to the pre-jet value, and that pre-existing pressure contributes to the enthalpy integral. Indeed, at the working threshold, the cells assigned to the lobes contain *less* thermal energy than before injection, by 2.9% of the energy delivered. For comparison, the triangles in Figure [1](#fig-main-1) show the total change (thermal, kinetic and gravitational) in those cells.",
+        "prefix": "he low-power cluster at 50 Myr. ",
+        "suffix": " <!-- claims: NAT-01 NAT-02 NAT-"
+      },
+      "messages": [
+        {
+          "id": "m-64add9f9",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Name the three thresholds explicitly rather than pointing back to the previous paragraph; restore the original’s ‘Indeed’ and tighter single-sentence structure instead of Astra’s choppy split; and add ‘For comparison ... total change’ so readers checking Figure 1 (where the C-LO 50-Myr triangle sits near −0.14, not −0.029) do not mistake total energy change for thermal change alone.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-7b7c6475",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          11830,
+          11921
+        ],
+        "exact": "Almost all of that ambient gain occurs in gas containing a measurable amount of jet tracer.",
+        "prefix": "ide the lobes and 23.5% inside. ",
+        "suffix": " These comparisons show where th"
+      },
+      "messages": [
+        {
+          "id": "m-1bcec2a7",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Two ambiguities for author judgement: (1) clarify whether ‘that ambient gain’ refers specifically to G-HI’s 28.0% gain in the previous sentence or to the 31–91% ambient gains across all four runs; and (2) replace ‘measurable’ (which sounds observational) with the exact simulation criterion (e.g. non-zero tracer `tr1 > 0` or a specified threshold).",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-b7888f8e",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          12703,
+          12757
+        ],
+        "exact": "A numerical entropy update also changes lobe pressure.",
+        "prefix": "<!-- claims: NAT-14 BND-17 -->\n\n",
+        "suffix": " We restarted each simulation tw"
+      },
+      "messages": [
+        {
+          "id": "m-a5c86009",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Name PLUTO’s entropy switch briefly here (and note what it replaces) for readers outside the PLUTO community. Note also Astra’s comment at Conclusions on the 51%→63% vs 13-percentage-point rounding mismatch, which quoting one decimal place in this paragraph would resolve.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-3ea87dab",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          12809,
+          13160
+        ],
+        "exact": "In paired restarts from the same 10-Myr state, disabling the update raised the ratio of lobe enthalpy gained to energy supplied over the next 2 Myr from 42% to 51% in the high-power group and from 51% to 63% in the high-power cluster. The low-power group response was smaller, and the low-power cluster response changed sign with the tracer threshold.",
+        "prefix": "ate also changes lobe pressure. ",
+        "suffix": " The original high-power runs ma"
+      },
+      "messages": [
+        {
+          "id": "m-d8f95737",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Tighten Astra’s three staccato ‘We restarted... We divided... Disabling...’ sentences back toward the original single-sentence flow while preserving its clearer wording, and standardise ‘tracer cut’ to ‘tracer threshold’.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-b870e140",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          13613,
+          13630
+        ],
+        "exact": "the lobe centroid",
+        "prefix": "istance $R$ from the nucleus to ",
+        "suffix": ", the lobe volume $V$ and the ar"
+      },
+      "messages": [
+        {
+          "id": "m-9306d2b9",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Specify briefly whether the lobe centroid is volume-weighted (or mass- or pressure-weighted).",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-51b6d052",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          17275,
+          17457
+        ],
+        "exact": "Adopting a stellar velocity dispersion of 295 km s$^{-1}$ raises the estimate to 66 Myr, and replacing the frontal area with the full side-on silhouette as well raises it to 108 Myr.",
+        "prefix": "a give a buoyant age of 56 Myr. ",
+        "suffix": " A quoted buoyant age by itself "
+      },
+      "messages": [
+        {
+          "id": "m-127bdd82",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Combine Astra’s split sentences to avoid the awkward ‘Also replacing...’ opener (closer to the original flow while keeping Astra’s clearer terms). Please also state briefly where 295 km s$^{-1}$ comes from (e.g. a typical BCG dispersion or matched to the simulated cluster halo) so readers can follow the benchmark.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-aac6a7e1",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          17752,
+          17771
+        ],
+        "exact": "XRAiSE prescription",
+        "prefix": "vity at redshift 0.05 using the ",
+        "suffix": ", integrating along cell paths a"
+      },
+      "messages": [
+        {
+          "id": "m-88ba0b48",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Add citations for XRAiSE and APEC in this paragraph, and clarify whether ‘120-kpc aperture’ denotes a 120-kpc radius/half-width (matching the ±120 kpc axes of Figure 3a–b) or a diameter.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-dc21920b",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          18005,
+          18097
+        ],
+        "exact": "We tested two image-only methods for outlining cavities on noiseless, full-depth X-ray maps.",
+        "prefix": "rapolation outside their range. ",
+        "suffix": " The seed-and-grow method grows "
+      },
+      "messages": [
+        {
+          "id": "m-d5e523f5",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Restore the original ‘image-only’ distinction: placing ‘only’ before ‘noiseless, full-depth X-ray maps’ blurs whether the restriction is against simulation tracer input or against noisy/slab maps.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-46f20a98",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          18460,
+          18498
+        ],
+        "exact": "To use an outline for an age estimate,",
+        "prefix": "r snapshot gave 108 test views. ",
+        "suffix": " we required it to cover at leas"
+      },
+      "messages": [
+        {
+          "id": "m-b15b05ab",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Terminology check: lines 90 and 100 state that the eligibility criteria are for estimating ‘age’, whereas the Abstract, line 96 and Conclusions say for estimating ‘power’. Harmonising to ‘age and power’ (or stating that an eligible outline is required for dynamical ages and hence power) would keep the thread consistent.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-7468b0ea",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          19347,
+          19442
+        ],
+        "exact": "accounted for a median of 95% of the increase in integrated flux deficit relative to full depth",
+        "prefix": "±10 kpc slab *before* jet onset ",
+        "suffix": ". The evolved ambient gas outsid"
+      },
+      "messages": [
+        {
+          "id": "m-dc336e73",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Confirm whether ‘fractional integrated flux deficit’ is meant here: unchanged pre-jet emission outside ±10 kpc cancels out of an absolute flux deficit ($F_0 - F_t$) and increases only a fractional deficit $(F_0 - F_t)/F_0$ by reducing the denominator $F_0$.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-4a407495",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          21805,
+          22237
+        ],
+        "exact": "The ellipse method returned outlines in 23 of 72 views; at the working tracer threshold, all 23 overestimated the volume by 22–54%. Counting estimates within a factor of two of the true volume, the seed-and-grow method gave 19 and the radial method 26. Adopting the ellipse method required at least eight more than the better benchmark (34); with only 23 outlines returned, it fell short, so we retained the two original benchmarks.",
+        "prefix": " and 40 Myr) for all four runs. ",
+        "suffix": " <!-- claims: DET-09 -->\n\nThe vo"
+      },
+      "messages": [
+        {
+          "id": "m-c6212ec9",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Move ‘at the working tracer threshold’ out of the first clause so it modifies the volume comparison rather than image-only outline detection, and tighten Astra’s four short sentences while making the 23 vs 34 comparison explicit.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-6a96f3fb",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          23080,
+          23166
+        ],
+        "exact": "none of the three methods produced an outline that met our criteria for estimating age",
+        "prefix": "ured. At the working threshold, ",
+        "suffix": ". We therefore report no image-d"
+      },
+      "messages": [
+        {
+          "id": "m-14b2316f",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Confirm whether the rim-ellipse method was also evaluated against the 75% coverage, 95% purity and boundary criteria (and failed all 72 views), or whether it was excluded solely by the 34/72 volume-adoption rule in the preceding paragraph. If the latter, distinguish the two failure modes explicitly here.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-7c181fd8",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          24720,
+          24896
+        ],
+        "exact": "The excess energy of the swept-up gas relative to its upstream state could then be estimated and added to the cavity’s *internal* energy, counting the expansion work only once.",
+        "prefix": "gas piled up around the cavity. ",
+        "suffix": " The observed shock and cavity p"
+      },
+      "messages": [
+        {
+          "id": "m-266e1d52",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Restore the original impersonal voice rather than Astra’s ‘We could then estimate...’, since this describes a general observational accounting approach (illustrated next by NGC 5813) rather than a calculation performed here.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-3d070dcc",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          28196,
+          28424
+        ],
+        "exact": "We expect less dimming at higher power, especially in groups: we treat G-HI as a reference case with negligible additional dimming, expect C-HI to be less affected than C-LO and regard the extent of dimming in G-LO as uncertain.",
+        "prefix": "d less need for extra pressure. ",
+        "suffix": " <!-- claims: RAD-04 -->\n\nAs an "
+      },
+      "messages": [
+        {
+          "id": "m-8371a074",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Smooth four staccato sentences into one without changing any qualification. Please also clarify why G-HI is introduced as ‘a reference case’ here when the illustration in the next paragraph compares C-LO against C-HI rather than G-HI.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-66b6427d",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "snap:51de89a2a835ff72",
+        "range": [
+          29848,
+          30002
+        ],
+        "exact": "In the high-power runs, lobe enthalpy accounts for 40–48% of the energy supplied at the working threshold and at most two thirds across all 11 thresholds.",
+        "prefix": "nfold raises the ratio to 1.13. ",
+        "suffix": " The numerical entropy update ma"
+      },
+      "messages": [
+        {
+          "id": "m-ae79dc95",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Harmonise residual jargon (‘delivery’, ‘working edge’, ‘full sweep’) with the terminology Astra standardised earlier in this paragraph.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-cfa67579",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          32073,
+          32137
+        ],
+        "exact": "privately retained images, target rasters, masks and fit records",
+        "prefix": "he original inputs requires the ",
+        "suffix": ".\n\n## Author contributions and a"
+      },
+      "messages": [
+        {
+          "id": "m-22ae6c63",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "For PASA’s data-availability policy, consider noting briefly why these intermediate image products are retained privately and whether they are available on reasonable request.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-731d760f",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/main.md",
+        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "range": [
+          34088,
+          34162
+        ],
+        "exact": "[The authors will reconcile the complete record of AI use before release.]",
+        "prefix": "comparisons and paper guidance. ",
+        "suffix": "\n\n## References\n"
+      },
+      "messages": [
+        {
+          "id": "m-1c838745",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "When reconciling this declaration before release, remember to record the editorial review passes by OpenAI Codex (Astra 6.3) and Google DeepMind Gemini (4 Neon) (and check the public brief’s footer credit line, which currently omits Gemini 4 Carbon and the editorial passes).",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-0ba8039f",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/figures.md",
+        "rev": "snap:86df1c89b4c87981",
+        "range": [
+          383,
+          644
+        ],
+        "exact": "Diamonds show the thermal energy gained by 30 Myr outside the lobes but within $R_{100}$, the radius of the furthest cell moving at least 100 km s$^{-1}$. The horizontal dotted line marks equality with the delivered energy, and the last G-HI point is at 40 Myr.",
+        "prefix": " time zero in those same cells. ",
+        "suffix": "](../figures/native_delivered_en"
+      },
+      "messages": [
+        {
+          "id": "m-c2249366",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Explain the horizontal dotted reference line at 1.0 and note the 40-Myr endpoint for G-HI, matching the Figure 2 caption.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-af62a7d9",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/figures.md",
+        "rev": "snap:86df1c89b4c87981",
+        "range": [
+          1658,
+          2025
+        ],
+        "exact": "Grey lines show the other 18 snapshots along one side-on viewing direction, and teal circles mark their medians. (d) Ratio of inferred to true volume for lobes inside the search aperture and those extending beyond it. This is also the enthalpy ratio when we use the true mean lobe pressure. Each vertical tick represents one lobe view, with missed detections at zero.",
+        "prefix": "y more than 5% since time zero. ",
+        "suffix": " Dots mark medians and the dashe"
+      },
+      "messages": [
+        {
+          "id": "m-15806a69",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Disagree with Astra’s ‘viewed from one side’ in (c): it weakens the original’s ‘in one side-on direction’ and collides with panel (d)’s use of ‘sides’ to mean lobes (‘78 sides’, ‘30 sides’). Also specify ‘teal circles mark their medians’ (confirming the medians cover those 18 snapshots) and ‘vertical tick’ to distinguish data marks from axis ticks.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-a0556139",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          1254,
+          1305
+        ],
+        "exact": "We sum pressure times volume across these cells and",
+        "prefix": " of its mass came from the jet. ",
+        "suffix": " multiply by 2.5 (for our simula"
+      },
+      "messages": [
+        {
+          "id": "m-55c6bfb3",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Tighten Astra’s two-sentence split back closer to the original phrasing for flow and page-1 economy, while leaving Astra’s ‘(for our simulated gas)’ qualifier untouched.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-5883551b",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          3218,
+          3476
+        ],
+        "exact": "If they had travelled from the galaxy’s centre at the speed expected for buoyant bubbles, the journey would have taken 95 million years. Dividing by that longer time leaves just **13% of the actual mean power**. All four jets were still active when measured.",
+        "prefix": "for 40% of the energy supplied. ",
+        "suffix": " <!-- claims: NAT-01 NAT-15 -->\n"
+      },
+      "messages": [
+        {
+          "id": "m-988536a4",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Replace specialist ‘nucleus’ with ‘galaxy’s centre’ for general readers and trim page-2 length.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-7d5c345e",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          3614,
+          3852
+        ],
+        "exact": "Across 18 snapshots viewed from one side-on direction, a median 42% of the lobe area had dimmed by more than 5% since the jet turned on; counting only X-rays within 10 kiloparsecs in front of and behind the jets raised this median to 91%.",
+        "prefix": "ind a lobe can hide the cavity. ",
+        "suffix": " <!-- claims: XR-08 -->\n\n![Three"
+      },
+      "messages": [
+        {
+          "id": "m-87d14561",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Replace Astra’s ambiguous ‘viewed from the same side’ with ‘viewed from one side-on direction’ (closer to the original) and condense to keep page 2 within the two-page A4 budget.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-6cb1649c",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          3879,
+          4045
+        ],
+        "exact": "Three cavity-tracing methods compared across 72 lobe views (both lobes of 12 snapshots from three directions). Missing outlines (grey) did not meet the volume target.",
+        "prefix": " 91%. <!-- claims: XR-08 -->\n\n![",
+        "suffix": "](../figures/brief_volume_scores"
+      },
+      "messages": [
+        {
+          "id": "m-2679f804",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Tighten caption length for page 2 and align ‘Missing outlines (grey)’ with the chart legend (‘No outline’) rather than ‘failure’.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-8e818128",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          4463,
+          4813
+        ],
+        "exact": "An outline can yield a plausible volume by missing part of the lobe while including outside gas. We required outlines to cover at least 75% of the projected lobe, keep at least 95% of their area inside it and avoid the search-area edge. Across 108 lobe views and 11 lobe-edge definitions, neither dim-region method met all three conditions even once.",
+        "prefix": "ative. <!-- claims: DET-09 -->\n\n",
+        "suffix": " Our power estimates above use t"
+      },
+      "messages": [
+        {
+          "id": "m-0be1d6e8",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Astra’s edits added 59 words (+13%) to page 2 of this two-page brief, risking overflow onto a third page. Tightening here recovers ~19 words (removing repetition of ‘lobe’ and ‘method that searched for dim regions’) while keeping Astra’s useful closing clarification and its anchor intact. Please verify the rendered two-page A4 layout after deciding edits.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    },
+    {
+      "id": "t-8f1bf2ae",
+      "status": "open",
+      "anchor": {
+        "file": "manuscript/text/brief.md",
+        "rev": "snap:b3026a0019693612",
+        "range": [
+          5023,
+          5402
+        ],
+        "exact": "For the powerful group jet, the mean pressure inside each lobe is 6.5–10.2 times the pre-jet pressure at its centre, so using that undisturbed pressure would lower the energy estimate by the same factor. Bright gas around the lobe may help account for energy transferred to the surroundings, provided we measure its extra energy and count the work of pushing gas aside only once.",
+        "prefix": " -->\n\n### What to measure next\n\n",
+        "suffix": " <!-- claims: NAT-01 NAT-14 -->\n"
+      },
+      "messages": [
+        {
+          "id": "m-8da80c68",
+          "by": "ED",
+          "at": "2026-12-19T13:38:57.388+11:00",
+          "body": "Restore the physical intuition from the original draft (that the lobe gas is 6.5–10.2 times more pressurised than the undisturbed atmosphere at its centre), which Astra’s procedural phrasing (‘we compared...’) removed, while also saving space on page 2.",
+          "drafted_by": "Gemini (4 Neon)"
+        }
+      ]
+    }
+  ],
+  "drafted_edits": [
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "at any of the eleven thresholds tested.",
+      "wording": "at any of the 11 thresholds tested.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "flattens the relation between jet power and radio luminosity.",
+      "wording": "flattens the inferred relation between jet power and radio luminosity.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "in any of 108 lobe views at any tested threshold.",
+      "wording": "in any of 108 lobe views at any tested tracer threshold.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "gives a measure of mechanical power that we can compare with the radiative losses of the atmosphere",
+      "wording": "gives a mechanical power that can be compared with the radiative losses of the atmosphere",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "The inferred power depends on how well we estimate the energy, the age and the cavity boundary.",
+      "wording": "The inferred power depends on estimates of the energy, the age and the cavity boundary.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We use the elapsed time recorded in each snapshot.",
+      "wording": "Although Table 1 lists rounded nominal ages, all calculations use the elapsed time recorded in each snapshot.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We take the corresponding potential $\\Phi_0$ to vanish at the origin.",
+      "wording": "We take the corresponding gravitational potential to vanish at the origin.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "On each side $s$ of the nucleus,",
+      "wording": "On each side ($s\\in\\{+,-\\}$) of the nucleus,",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "repeated the measurement at eleven thresholds",
+      "wording": "repeated the measurement at 11 thresholds",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "Even at the most inclusive edge, the largest fractions at any sampled age are 59% and 66% for the high-power group and cluster, respectively. The absolute fractions are more sensitive to the threshold. We tested nine tenfold increases per lobe for two lobes in each of 19 snapshots. In none of the 342 tests did a lobe retain 95% of its starting volume, although all three projected areas met that criterion in 196 tests.",
+      "wording": "Even at the most inclusive threshold, the largest fractions at any sampled age are 59% and 66% for the high-power group and cluster, respectively. Unlike the ranking, the absolute fractions depend strongly on the threshold. Across all 342 tenfold threshold steps (nine per lobe across 19 snapshots), no lobe retained 95% of its starting volume, although all three projected areas met that criterion in 196 steps.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "The three thresholds give enthalpy fractions of 113%, 99% and 77%, respectively. Most of this variation reflects how much mixed gas we include. Its pressure is close to the pre-jet value, and that pre-existing pressure contributes to the enthalpy integral. At the working threshold, the cells we assign to the lobes contain *less* thermal energy than they did before injection. The difference amounts to 2.9% of the energy delivered since injection began. The triangles in Figure [1](#fig-main-1) show the sum of thermal, kinetic and gravitational energy changes in those cells.",
+      "wording": "Thresholds of 0.01%, 0.1% and 1% give enthalpy fractions of 113%, 99% and 77%, respectively. Most of this variation reflects how much mixed gas we include: its pressure is close to the pre-jet value, and that pre-existing pressure contributes to the enthalpy integral. Indeed, at the working threshold, the cells assigned to the lobes contain *less* thermal energy than before injection, by 2.9% of the energy delivered. For comparison, the triangles in Figure [1](#fig-main-1) show the total change (thermal, kinetic and gravitational) in those cells.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "The thermal gain alone is 20.0% of that same input. The shell lies wholly outside the tracer-defined lobe. We quote the thermal component separately because the gravitational term changes with the choice of potential zero wherever the regional mass changes.",
+      "wording": "The thermal gain alone is 20.0% of the energy delivered. The shell lies wholly outside the tracer-defined lobe. We quote the thermal component separately because the gravitational term depends on the zero point of the gravitational potential wherever the regional mass changes.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We restarted each simulation twice from the same 10-Myr state, once with the update enabled and once with it disabled. We divided the gain in lobe enthalpy over the next 2 Myr by the energy supplied during that interval. Disabling the update raised this fraction from 42% to 51% in the high-power group and from 51% to 63% in the high-power cluster. The low-power group response was smaller, and the low-power cluster response changed sign with the tracer cut.",
+      "wording": "In paired restarts from the same 10-Myr state, disabling the update raised the ratio of lobe enthalpy gained to energy supplied over the next 2 Myr from 42% to 51% in the high-power group and from 51% to 63% in the high-power cluster. The low-power group response was smaller, and the low-power cluster response changed sign with the tracer threshold.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "the area $S$ of the largest occupied cross-section perpendicular to the jet. In the initial atmosphere let $c_s(R)$ be the sound speed and $g(R)$ the magnitude of the acceleration.",
+      "wording": "the area $S$ of the largest occupied cross-section perpendicular to the jet (the frontal area). In the initial atmosphere let $c_s(R)$ be the sound speed and $g(R)$ the magnitude of the gravitational acceleration.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "At 30 Myr the high-power group lobes represent 40.4% of delivery.",
+      "wording": "At 30 Myr the high-power group lobes account for 40.4% of the energy delivered.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "In the other two runs, the closest estimate switches from sound crossing to buoyant rise.",
+      "wording": "In the high-power cluster and low-power group, the closest estimate switches from sound crossing to buoyant rise at later epochs.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "Adopting a stellar velocity dispersion of 295 km s$^{-1}$ raises the estimate to 66 Myr. Also replacing the frontal area with the full side-on silhouette raises it to 108 Myr.",
+      "wording": "Adopting a stellar velocity dispersion of 295 km s$^{-1}$ raises the estimate to 66 Myr, and replacing the frontal area with the full side-on silhouette as well raises it to 108 Myr.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We tested two methods for outlining cavities using only noiseless, full-depth X-ray maps.",
+      "wording": "We tested two image-only methods for outlining cavities on noiseless, full-depth X-ray maps.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "Light along the line of sight hides much of the true lobe",
+      "wording": "Emission along the line of sight hides much of the true lobe",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "Across 108 views, two methods and eleven thresholds, only five combinations reach 75% coverage. Three fall below 95% purity and two touch the aperture boundary. At the strictest threshold the median volume ratio",
+      "wording": "Across 108 views, two methods and 11 thresholds, only five combinations reach 75% coverage; of those five, three fall below 95% purity and two touch the aperture boundary. At the strictest threshold (0.1), the median volume ratio",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "At the working threshold the ellipse method returned outlines in 23 of 72 views. All 23 overestimated the volume by 22–54%. We counted estimates within a factor of two of the true volume. The seed-and-grow method gave 19 and the radial method 26. To adopt the ellipse method, we required at least eight more than the better benchmark, or 34. We retained the two original benchmarks.",
+      "wording": "The ellipse method returned outlines in 23 of 72 views; at the working tracer threshold, all 23 overestimated the volume by 22–54%. Counting estimates within a factor of two of the true volume, the seed-and-grow method gave 19 and the radial method 26. Adopting the ellipse method required at least eight more than the better benchmark (34); with only 23 outlines returned, it fell short, so we retained the two original benchmarks.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "The mean lobe pressure is 0.95–1.05 times",
+      "wording": "In that run, the mean lobe pressure is 0.95–1.05 times",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We could then estimate the excess energy of the swept-up gas relative to its upstream state and add it to the cavity’s *internal* energy, counting the expansion work only once.",
+      "wording": "The excess energy of the swept-up gas relative to its upstream state could then be estimated and added to the cavity’s *internal* energy, counting the expansion work only once.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "except the strictest one in the cluster at 50 Myr.",
+      "wording": "except the strictest one (0.1) in the cluster at 50 Myr.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "are 0.35 and 0.75 [@birzan2008Radiative; @cavagnolo2010JetPower]",
+      "wording": "are 0.35 and 0.75, respectively [@birzan2008Radiative; @cavagnolo2010JetPower]",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We expect less dimming at higher power, especially in groups. We assume negligible additional dimming in G-HI, our reference case. C-HI may be less affected than C-LO. The extent of dimming in G-LO remains uncertain.",
+      "wording": "We expect less dimming at higher power, especially in groups: we treat G-HI as a reference case with negligible additional dimming, expect C-HI to be less affected than C-LO and regard the extent of dimming in G-LO as uncertain.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "We retain the original spectra, which already weight emission by jet mass fraction. That fraction does not measure the pressure of entrained gas.",
+      "wording": "We retain the original spectra; although they already weight emission by the jet mass fraction, that fraction does not measure the pressure of entrained gas.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "In the high-power runs, lobe enthalpy accounts for 40–48% of delivery at the working edge and at most two thirds across the full sweep.",
+      "wording": "In the high-power runs, lobe enthalpy accounts for 40–48% of the energy supplied at the working threshold and at most two thirds across all 11 thresholds.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "Across 108 held-out lobe views,",
+      "wording": "Across 108 test lobe views,",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "detector controls, and full radio comparisons.",
+      "wording": "detector controls and full radio comparisons.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/figures.md",
+      "was": "Diamonds show the thermal energy gained by 30 Myr outside the lobes but within $R_{100}$, the radius of the furthest cell moving at least 100 km s$^{-1}$.",
+      "wording": "Diamonds show the thermal energy gained by 30 Myr outside the lobes but within $R_{100}$, the radius of the furthest cell moving at least 100 km s$^{-1}$. The horizontal dotted line marks equality with the delivered energy, and the last G-HI point is at 40 Myr.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/figures.md",
+      "was": "Inferred power as a percentage of mean jet power at the 0.1% jet mass fraction threshold. Diamonds use the true age, so the power ratio equals the ratio of lobe enthalpy to cumulative energy input. For the other curves, we divide each lobe’s enthalpy ($2.5pV$) by the indicated age estimate, sum the two powers and divide by the mean injector power.",
+      "wording": "Inferred power as a percentage of mean delivered power at the 0.1% jet mass fraction threshold. Diamonds use the true age, so the power ratio equals the ratio of lobe enthalpy to cumulative energy input. For the other curves, we divide each lobe’s enthalpy ($2.5pV$) by the indicated age estimate, sum the two powers and divide by the mean delivered power.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/figures.md",
+      "was": "Grey lines show the other 18 snapshots viewed from one side. Circles mark medians. (d) Ratio of inferred to true volume for lobes inside the search aperture and those extending beyond it. This is also the enthalpy ratio when we use the true mean lobe pressure. Each tick represents one lobe view, with missed detections at zero.",
+      "wording": "Grey lines show the other 18 snapshots along one side-on viewing direction, and teal circles mark their medians. (d) Ratio of inferred to true volume for lobes inside the search aperture and those extending beyond it. This is also the enthalpy ratio when we use the true mean lobe pressure. Each vertical tick represents one lobe view, with missed detections at zero.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "For each cell we multiply pressure by volume. We add the results and",
+      "wording": "We sum pressure times volume across these cells and",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "All four jets keep the same ranking across eleven definitions of the lobe edge. Even with the most inclusive edge, enthalpy accounts for at most two thirds of the energy supplied by either powerful jet at any age we studied. Gas around the lobes also gains thermal energy. We do not yet know how much of that gain came from shocks.",
+      "wording": "All four jets keep that ranking across 11 definitions of the lobe edge. Even with the most inclusive edge, enthalpy accounts for at most two thirds of the energy supplied by either powerful jet at any age we studied. Gas around the lobes also gains thermal energy, though how much came from shocks remains unknown.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "Even when we use the age closest to the true value in each case, we recover only **8–72% of the mean power** delivered by the jet.",
+      "wording": "Even using the age closest to the true value recovers only **8–72% of the mean power** delivered by the jet.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "If they had travelled from the nucleus at the speed expected for buoyant bubbles, the journey would have taken 95 million years. Dividing the lobes’ enthalpy by that longer time gives just **13% of the actual mean power**. All four jets were still active when we measured them.",
+      "wording": "If they had travelled from the galaxy’s centre at the speed expected for buoyant bubbles, the journey would have taken 95 million years. Dividing by that longer time leaves just **13% of the actual mean power**. All four jets were still active when measured.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "In 18 snapshots viewed from the same side, we measured how much of the lobe area had dimmed by more than 5% since the jet turned on. The median rose from 42% to 91% when we counted only X-rays from a slice extending 10 kiloparsecs in front of and behind the jets.",
+      "wording": "Across 18 snapshots viewed from one side-on direction, a median 42% of the lobe area had dimmed by more than 5% since the jet turned on; counting only X-rays within 10 kiloparsecs in front of and behind the jets raised this median to 91%.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "We tested three ways of tracing cavities in the same 72 lobe views. For each of 12 snapshots we viewed both lobes from three directions. A missing outline counted as a failure.",
+      "wording": "Three cavity-tracing methods compared across 72 lobe views (both lobes of 12 snapshots from three directions). Missing outlines (grey) did not meet the volume target.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "eight more than the best alternative.",
+      "wording": "eight more than the better alternative.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "An outline can give a plausible volume by missing part of a lobe and including gas outside it. We required each outline to cover at least 75% of the lobe in the image, with at least 95% of the outlined area inside the lobe. It also had to avoid the edge of the search area. Across 108 lobe views and eleven definitions of the lobe edge, neither method that searched for dim regions met all three conditions even once.",
+      "wording": "An outline can yield a plausible volume by missing part of the lobe while including outside gas. We required outlines to cover at least 75% of the projected lobe, keep at least 95% of their area inside it and avoid the search-area edge. Across 108 lobe views and 11 lobe-edge definitions, neither dim-region method met all three conditions even once.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/brief.md",
+      "was": "For the powerful group jet, we compared the mean pressure inside each lobe with the pressure at its centre before the jet turned on. Using that earlier pressure would lower the energy estimate by a factor of 6.5–10.2. Bright gas around the lobe may help account for energy transferred to the surroundings. We would need to measure the extra energy in this gas and count the work of pushing it aside only once.",
+      "wording": "For the powerful group jet, the mean pressure inside each lobe is 6.5–10.2 times the pre-jet pressure at its centre, so using that undisturbed pressure would lower the energy estimate by the same factor. Bright gas around the lobe may help account for energy transferred to the surroundings, provided we measure its extra energy and count the work of pushing gas aside only once.",
+      "at": "2026-12-19T13:38:57.388+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "$\\bar{Q}=D(t)/t$, as follows",
+      "wording": "$\\bar{Q}=D(t)/t$, as follows:",
+      "at": "2026-12-19T13:39:18.413+11:00"
+    },
+    {
+      "by": "Gemini (4 Neon)",
+      "file": "manuscript/text/main.md",
+      "was": "shows each inferred power as a fraction of the mean power delivered,",
+      "wording": "shows each inferred power as a percentage of the mean power delivered,",
+      "at": "2026-12-19T13:39:18.413+11:00"
     }
   ]
 }
