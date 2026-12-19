@@ -1,0 +1,5 @@
+[manuscript]
+# Source files in reading order.
+files = ["manuscript/text/main.md", "manuscript/text/figures.md", "manuscript/text/brief.md"]
+bibliography = ["references/refs.yaml"]
+csl = "csl/cambridge-university-press-author-date.csl"

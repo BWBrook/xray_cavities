@@ -1,0 +1,20 @@
+{
+  "scrivmark": 1,
+  "round": {
+    "id": "2026-12-19-ed",
+    "reviewer": {
+      "name": "Editorial review",
+      "initials": "ED"
+    },
+    "author": null,
+    "author_branch": "main",
+    "base": "735f23870e50ac837b6fc1735fe4be110cd482b2",
+    "returned": null,
+    "integrated": null,
+    "closed": null,
+    "status": "open",
+    "statement": "OpenAI Codex (Astra 6.3) copy-edited the article, figure captions and public brief. Its proposals and comments were carried forward from 2026-12-18-bwb for a second independent editorial pass. The agent guide was read for context. The scope excludes an audit of the analyses and references."
+  },
+  "changes": [],
+  "threads": []
+}
