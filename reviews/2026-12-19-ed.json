@@ -9,25 +9,5431 @@
     "author": null,
     "author_branch": "main",
     "base": "735f23870e50ac837b6fc1735fe4be110cd482b2",
-    "returned": null,
-    "integrated": null,
+    "returned": "f1f470f64eea3cd4544da040adbcbd728a4fb19e",
+    "integrated": "735f23870e50ac837b6fc1735fe4be110cd482b2",
     "closed": null,
-    "status": "open",
-    "statement": "OpenAI Codex (Astra 6.3) copy-edited the article, figure captions and public brief. Its proposals and comments were carried forward from 2026-12-18-bwb for a second independent editorial pass. The agent guide was read for context. The scope excludes an audit of the analyses and references."
+    "status": "returned",
+    "statement": "OpenAI Codex (Astra 6.3) copy-edited the article, figure captions and public brief; its proposals and comments were carried forward from 2026-12-18-bwb. Google DeepMind Gemini (4 Neon) then completed an independent, semi-blind editorial pass over the edited text, figures and brief, retaining, refining or challenging Astra's proposals and adding anchored comments. The agent guide was read for context only. The scope excludes an audit of the analyses and references.",
+    "returned_at": "2026-12-19T14:42:07.276+11:00",
+    "handovers": [
+      {
+        "to": "author",
+        "at": "2026-12-19T14:42:07.276+11:00",
+        "by": "ED",
+        "agent": "Gemini (4 Neon)"
+      }
+    ]
   },
-  "changes": [],
+  "changes": [
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "in",
+      "reviewer": "across",
+      "r_range": [
+        181,
+        187
+      ],
+      "b_range": [
+        181,
+        183
+      ],
+      "id": "c1",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Each atmosphere, a galaxy group and a cluster, hosts jets differing in power by a factor of 100",
+      "reviewer": "We model two jet powers a factor of 100 apart in both a galaxy group and a galaxy cluster",
+      "r_range": [
+        221,
+        310
+      ],
+      "b_range": [
+        217,
+        312
+      ],
+      "id": "c2",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "For lobes defined by a jet mass fraction above 0.1%, enthalpy accounts for 45–48% of the powerful cluster jet’s energy",
+      "reviewer": "Our working lobe definition includes gas with a jet mass fraction above 0.1%. In the high-power runs, lobe enthalpy accounts for 45–48% of the energy supplied in the cluster",
+      "r_range": [
+        312,
+        485
+      ],
+      "b_range": [
+        314,
+        432
+      ],
+      "id": "c3",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "across eleven thresholds",
+      "reviewer": "at any of the 11 thresholds tested",
+      "r_range": [
+        547,
+        581
+      ],
+      "b_range": [
+        494,
+        518
+      ],
+      "id": "c4",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "In",
+      "reviewer": "For",
+      "r_range": [
+        676,
+        679
+      ],
+      "b_range": [
+        613,
+        615
+      ],
+      "id": "c5",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " jet",
+      "r_range": [
+        701,
+        705
+      ],
+      "b_range": [
+        637,
+        637
+      ],
+      "id": "c6",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "recovery",
+      "reviewer": "the recovered fraction",
+      "r_range": [
+        764,
+        786
+      ],
+      "b_range": [
+        696,
+        704
+      ],
+      "id": "c7",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "working",
+      "reviewer": "0.1%",
+      "r_range": [
+        813,
+        817
+      ],
+      "b_range": [
+        731,
+        738
+      ],
+      "id": "c8",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "on",
+      "reviewer": "for",
+      "r_range": [
+        902,
+        905
+      ],
+      "b_range": [
+        823,
+        825
+      ],
+      "id": "c9",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " side",
+      "reviewer": "",
+      "r_range": [
+        916,
+        916
+      ],
+      "b_range": [
+        836,
+        841
+      ],
+      "id": "c10",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "clock recovers only 8–72% of mean",
+      "reviewer": "age estimate at each epoch yields only 8–72% of the mean jet",
+      "r_range": [
+        935,
+        995
+      ],
+      "b_range": [
+        860,
+        893
+      ],
+      "id": "c11",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "matched ages the enthalpy shortfall flattens the jet-power–radio-luminosity relation",
+      "reviewer": "fixed age and atmosphere, the enthalpy shortfall flattens the inferred relation between jet power and radio luminosity",
+      "r_range": [
+        1006,
+        1124
+      ],
+      "b_range": [
+        904,
+        988
+      ],
+      "id": "c12",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "In one side-on direction, restricting emission to within 10 kpc of the midplane raises the median share of lobe area dimmed by more than 5% from 42% to 91%",
+      "reviewer": "For one side-on viewing direction, a median of 42% of the projected lobe area has dimmed by more than 5% since jet onset. Restricting emission to within 10 kpc of the midplane raises this median to 91%. We test two automated methods for outlining X-ray depressions",
+      "r_range": [
+        1127,
+        1391
+      ],
+      "b_range": [
+        991,
+        1146
+      ],
+      "id": "c13",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "automated deficit rule qualifies any of 108 sides for a power estimate at any tested ",
+      "reviewer": "yields an outline suitable for estimating power in any of 108 lobe views at any tested tracer ",
+      "r_range": [
+        1401,
+        1495
+      ],
+      "b_range": [
+        1156,
+        1241
+      ],
+      "id": "c14",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "rim ellipse overestimates all 23 volumes it returns on 72 sides",
+      "reviewer": "third method, which fits ellipses to bright rims, returns outlines for only 23 of 72 views and overestimates the volume in all 23",
+      "r_range": [
+        1508,
+        1637
+      ],
+      "b_range": [
+        1254,
+        1317
+      ],
+      "id": "c15",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Using undisturbed atmospheric pressure at the centroid instead of lobe pressure lowers high-power group enthalpies by factors",
+      "reviewer": "For the high-power group jet, using the undisturbed atmospheric pressure at the lobe centroid instead of the mean lobe pressure lowers enthalpy by a factor",
+      "r_range": [
+        1639,
+        1794
+      ],
+      "b_range": [
+        1319,
+        1444
+      ],
+      "id": "c16",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "it has vacated",
+      "reviewer": "of the cavities",
+      "r_range": [
+        2154,
+        2169
+      ],
+      "b_range": [
+        1804,
+        1818
+      ],
+      "id": "c17",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "an",
+      "reviewer": "the estimated",
+      "r_range": [
+        2267,
+        2280
+      ],
+      "b_range": [
+        1916,
+        1918
+      ],
+      "id": "c18",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " then",
+      "reviewer": "",
+      "r_range": [
+        2284,
+        2284
+      ],
+      "b_range": [
+        1922,
+        1927
+      ],
+      "id": "c19",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Three physical assumptions enter that inference",
+      "reviewer": "The inferred power depends on estimates of the energy, the age and the cavity boundary",
+      "r_range": [
+        2733,
+        2819
+      ],
+      "b_range": [
+        2376,
+        2423
+      ],
+      "id": "c20",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "A dynamical age obtained from present-day size assumes a speed for the journey from the nucleus",
+      "reviewer": "Estimating an age from the distance travelled requires an assumed speed",
+      "r_range": [
+        2965,
+        3036
+      ],
+      "b_range": [
+        2569,
+        2664
+      ],
+      "id": "c21",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "A similar cavity power could therefore result from very different energy transfers, ages or outlines",
+      "reviewer": "Very different energy transfers, ages or outlines can therefore yield similar estimates of cavity power",
+      "r_range": [
+        3248,
+        3351
+      ],
+      "b_range": [
+        2876,
+        2976
+      ],
+      "id": "c22",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "established lobes did roughly as much work on the shocked atmosphere as the energy they stored internally and in bulk motion",
+      "reviewer": "the work that established lobes did on the shocked atmosphere roughly equalled the sum of their internal and bulk kinetic energies",
+      "r_range": [
+        3517,
+        3647
+      ],
+      "b_range": [
+        3142,
+        3266
+      ],
+      "id": "c23",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "makes a deficit in a cavity inventory physically plausible",
+      "reviewer": "suggests why a cavity might account for only part of the energy supplied",
+      "r_range": [
+        3692,
+        3764
+      ],
+      "b_range": [
+        3311,
+        3369
+      ],
+      "id": "c24",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "measure the energy, clock and outline contributions in the same sources, comparing jets at fixed power, atmosphere and age in turn. Each run supplies its own measured delivery and elapsed time as references",
+      "reviewer": "isolate the contributions of enthalpy, age and X-ray outline to errors in inferred power for the same sources. We compare jets at fixed power, atmosphere and age in turn, using each run’s measured energy input and elapsed time as reference values",
+      "r_range": [
+        4039,
+        4285
+      ],
+      "b_range": [
+        3644,
+        3850
+      ],
+      "id": "c25",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We used PLUTO [@mignone2007PLUTO] to evolve two oppositely directed jets in each of two initially hydrostatic atmospheres",
+      "reviewer": "In each simulation we used PLUTO [@mignone2007PLUTO] to evolve a pair of oppositely directed jets in an initially hydrostatic atmosphere",
+      "r_range": [
+        4325,
+        4461
+      ],
+      "b_range": [
+        3890,
+        4011
+      ],
+      "id": "c26",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The same pair of nominal powers was used in both, so power can be compared at fixed atmosphere and environment at fixed power",
+      "reviewer": "We used the same two nominal jet powers in both atmospheres so that we could vary power and environment separately",
+      "r_range": [
+        4568,
+        4682
+      ],
+      "b_range": [
+        4118,
+        4243
+      ],
+      "id": "c27",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "All measurements use the saved elapsed time",
+      "reviewer": "Although Table 1 lists rounded nominal ages, all calculations use the elapsed time recorded in each snapshot",
+      "r_range": [
+        4694,
+        4802
+      ],
+      "b_range": [
+        4255,
+        4298
+      ],
+      "id": "c28",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The 19 epochs sample the active evolution of four sources",
+      "reviewer": "All four sources were still active at their selected epochs, giving 19 snapshots in total",
+      "r_range": [
+        4909,
+        4998
+      ],
+      "b_range": [
+        4405,
+        4462
+      ],
+      "id": "c29",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The bipolar power labels give the prescribed kinetic input",
+      "reviewer": "Bipolar kinetic power is the prescribed total for both jets",
+      "r_range": [
+        5082,
+        5141
+      ],
+      "b_range": [
+        4546,
+        4604
+      ],
+      "id": "c30",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The energy analysis uses the measured delivery",
+      "reviewer": "For the energy analysis we use the measured net energy input",
+      "r_range": [
+        5143,
+        5203
+      ],
+      "b_range": [
+        4606,
+        4652
+      ],
+      "id": "c31",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "associations",
+      "reviewer": "matches",
+      "r_range": [
+        5753,
+        5760
+      ],
+      "b_range": [
+        5202,
+        5214
+      ],
+      "id": "c32",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "use",
+      "reviewer": "are matched through",
+      "r_range": [
+        5798,
+        5817
+      ],
+      "b_range": [
+        5252,
+        5255
+      ],
+      "id": "c33",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Assigning a jet power from radio luminosity is more sensitive",
+      "reviewer": "The jet power inferred from radio luminosity is more sensitive to the choice of calibration",
+      "r_range": [
+        5997,
+        6088
+      ],
+      "b_range": [
+        5435,
+        5496
+      ],
+      "id": "c34",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "moves the number nearest the low-power cluster",
+      "reviewer": "reduces the number of hosts closest to the low-power cluster case",
+      "r_range": [
+        6187,
+        6252
+      ],
+      "b_range": [
+        5595,
+        5641
+      ],
+      "id": "c35",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "a ",
+      "r_range": [
+        6649,
+        6651
+      ],
+      "b_range": [
+        6038,
+        6038
+      ],
+      "id": "c36",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " of",
+      "r_range": [
+        6656,
+        6659
+      ],
+      "b_range": [
+        6043,
+        6043
+      ],
+      "id": "c37",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "a ",
+      "r_range": [
+        6671,
+        6673
+      ],
+      "b_range": [
+        6055,
+        6055
+      ],
+      "id": "c38",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " of",
+      "r_range": [
+        6691,
+        6694
+      ],
+      "b_range": [
+        6073,
+        6073
+      ],
+      "id": "c39",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Its $960\\times960\\times1014$ cells",
+      "reviewer": "The mesh contains $960\\times960\\times1014$ cells that",
+      "r_range": [
+        6883,
+        6936
+      ],
+      "b_range": [
+        6262,
+        6296
+      ],
+      "id": "c40",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "gravitational ",
+      "r_range": [
+        7193,
+        7207
+      ],
+      "b_range": [
+        6553,
+        6553
+      ],
+      "id": "c41",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " $\\Phi_0$",
+      "reviewer": "",
+      "r_range": [
+        7216,
+        7216
+      ],
+      "b_range": [
+        6562,
+        6571
+      ],
+      "id": "c42",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We reconstruct the signed gas-energy flux across the entire maintained injector surface at the saved fluid states, approximately 1 Myr apart, and integrate it in time with",
+      "reviewer": "From snapshots taken approximately 1 Myr apart, we reconstruct the signed gas-energy flux across the entire boundary of the region maintained by the injector. We integrate this flux over time using",
+      "r_range": [
+        7243,
+        7440
+      ],
+      "b_range": [
+        6598,
+        6769
+      ],
+      "id": "c43",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "result, $D(t)$, includes kinetic and internal energy transport and pressure work",
+      "reviewer": "cumulative net energy delivered by time $t$, $D(t)$, includes the transport of kinetic and internal energy and the work done by pressure",
+      "r_range": [
+        7467,
+        7603
+      ],
+      "b_range": [
+        6796,
+        6876
+      ],
+      "id": "c44",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "It includes both the jet cones and",
+      "reviewer": "We account for flux through both jet cones and for",
+      "r_range": [
+        7605,
+        7655
+      ],
+      "b_range": [
+        6878,
+        6912
+      ],
+      "id": "c45",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "At",
+      "reviewer": "By",
+      "r_range": [
+        7710,
+        7712
+      ],
+      "b_range": [
+        6967,
+        6969
+      ],
+      "id": "c46",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "deliver",
+      "reviewer": "have delivered",
+      "r_range": [
+        7737,
+        7751
+      ],
+      "b_range": [
+        6994,
+        7001
+      ],
+      "id": "c47",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "nominal ",
+      "r_range": [
+        7782,
+        7790
+      ],
+      "b_range": [
+        7032,
+        7032
+      ],
+      "id": "c48",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "labels",
+      "reviewer": "powers",
+      "r_range": [
+        7798,
+        7804
+      ],
+      "b_range": [
+        7040,
+        7046
+      ],
+      "id": "c49",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Our primary lobe consists of all cells with fraction above $10^{-3}$",
+      "reviewer": "At our working threshold, we assign all cells with a jet mass fraction above $10^{-3}$ (0.1%) to the lobes",
+      "r_range": [
+        8192,
+        8298
+      ],
+      "b_range": [
+        7434,
+        7502
+      ],
+      "id": "c50",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "$s$",
+      "reviewer": "($s\\in\\{+,-\\}$)",
+      "r_range": [
+        8361,
+        8376
+      ],
+      "b_range": [
+        7565,
+        7568
+      ],
+      "id": "c51",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": ",",
+      "r_range": [
+        8391,
+        8392
+      ],
+      "b_range": [
+        7583,
+        7583
+      ],
+      "id": "c52",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "enclosed",
+      "reviewer": "lobe",
+      "r_range": [
+        8408,
+        8412
+      ],
+      "b_range": [
+        7599,
+        7607
+      ],
+      "id": "c53",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "its",
+      "reviewer": "the",
+      "r_range": [
+        8440,
+        8443
+      ],
+      "b_range": [
+        7635,
+        7638
+      ],
+      "id": "c54",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ",",
+      "reviewer": " over it to obtain the enthalpy",
+      "r_range": [
+        8452,
+        8483
+      ],
+      "b_range": [
+        7647,
+        7648
+      ],
+      "id": "c55",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The familiar relativistic convention, $4pV$, gives 1.6 times this integral at the same pressure and volume",
+      "reviewer": "For the same pressure distribution and volume, the relativistic convention, $4pV$, gives an enthalpy 1.6 times our estimate",
+      "r_range": [
+        8594,
+        8717
+      ],
+      "b_range": [
+        7759,
+        7865
+      ],
+      "id": "c56",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Observed cavities often require an estimate of lobe pressure from their surroundings",
+      "reviewer": "Observers often infer lobe pressure from the surrounding gas",
+      "r_range": [
+        8719,
+        8779
+      ],
+      "b_range": [
+        7867,
+        7951
+      ],
+      "id": "c57",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Here",
+      "reviewer": "Knowing",
+      "r_range": [
+        8781,
+        8788
+      ],
+      "b_range": [
+        7953,
+        7957
+      ],
+      "id": "c58",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " simulated",
+      "reviewer": "",
+      "r_range": [
+        8792,
+        8792
+      ],
+      "b_range": [
+        7961,
+        7971
+      ],
+      "id": "c59",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "is available, which",
+      "reviewer": "in the simulations",
+      "r_range": [
+        8811,
+        8829
+      ],
+      "b_range": [
+        7990,
+        8009
+      ],
+      "id": "c60",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the ",
+      "reviewer": "",
+      "r_range": [
+        8861,
+        8861
+      ],
+      "b_range": [
+        8041,
+        8045
+      ],
+      "id": "c61",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "clock",
+      "reviewer": "age",
+      "r_range": [
+        8874,
+        8877
+      ],
+      "b_range": [
+        8058,
+        8063
+      ],
+      "id": "c62",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "eleven",
+      "reviewer": "11",
+      "r_range": [
+        8993,
+        8995
+      ],
+      "b_range": [
+        8179,
+        8185
+      ],
+      "id": "c63",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We asked whether increasing the threshold tenfold would retain at least 95% of the volume and",
+      "reviewer": "For each lobe separately, we asked whether a tenfold increase in threshold retained at least 95% of the original volume and at least 95%",
+      "r_range": [
+        9070,
+        9206
+      ],
+      "b_range": [
+        8260,
+        8353
+      ],
+      "id": "c64",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We applied this criterion to each lobe side separately. The nine overlapping intervals",
+      "reviewer": "The nine overlapping intervals for each lobe",
+      "r_range": [
+        9241,
+        9285
+      ],
+      "b_range": [
+        8388,
+        8474
+      ],
+      "id": "c65",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The low-power group reaches 68%. The low-power cluster rises from 58% at 10 Myr to 99% at 50 Myr",
+      "reviewer": "In the low-power runs, the fraction reaches 68% in the group and rises from 58% at 10 Myr to 99% at 50 Myr in the cluster",
+      "r_range": [
+        9626,
+        9747
+      ],
+      "b_range": [
+        8815,
+        8911
+      ],
+      "id": "c66",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The ordering at 30 Myr persists",
+      "reviewer": "At 30 Myr the enthalpy fraction increases from G-HI through C-HI and G-LO to C-LO",
+      "r_range": [
+        9774,
+        9855
+      ],
+      "b_range": [
+        8938,
+        8969
+      ],
+      "id": "c67",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " The high-power group recovers least, followed by the high-power cluster, the low-power group and the low-power cluster. Even at the most inclusive edge",
+      "reviewer": " Even at the most inclusive threshold",
+      "r_range": [
+        9875,
+        9912
+      ],
+      "b_range": [
+        8989,
+        9141
+      ],
+      "id": "c68",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The absolute fractions are more sensitive",
+      "reviewer": "Unlike the ranking, the absolute fractions depend strongly on the threshold",
+      "r_range": [
+        10023,
+        10098
+      ],
+      "b_range": [
+        9252,
+        9293
+      ],
+      "id": "c69",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "None of the 342 tenfold steps retains 95% of the starting volume, although all three projected areas meet that criterion in 196",
+      "reviewer": "Across all 342 tenfold threshold steps (nine per lobe across 19 snapshots), no lobe retained 95% of its starting volume, although all three projected areas met that criterion in 196 steps",
+      "r_range": [
+        10100,
+        10287
+      ],
+      "b_range": [
+        9295,
+        9422
+      ],
+      "id": "c70",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the volume of a lobe side",
+      "reviewer": "each lobe’s volume",
+      "r_range": [
+        10362,
+        10380
+      ],
+      "b_range": [
+        9497,
+        9522
+      ],
+      "id": "c71",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The three thresholds",
+      "reviewer": "Thresholds of 0.01%, 0.1% and 1%",
+      "r_range": [
+        10545,
+        10577
+      ],
+      "b_range": [
+        9687,
+        9707
+      ],
+      "id": "c72",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "comes from the volume of mixed gas included at nearly the pressure it had before the jet turned on. The enthalpy integral includes that pre-existing pressure",
+      "reviewer": "reflects how much mixed gas we include: its pressure is close to the pre-jet value, and that pre-existing pressure contributes to the enthalpy integral",
+      "r_range": [
+        10661,
+        10812
+      ],
+      "b_range": [
+        9791,
+        9948
+      ],
+      "id": "c73",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": ",",
+      "r_range": [
+        10846,
+        10847
+      ],
+      "b_range": [
+        9982,
+        9982
+      ],
+      "id": "c74",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "classed as lobe",
+      "reviewer": "assigned to the lobes",
+      "r_range": [
+        10858,
+        10879
+      ],
+      "b_range": [
+        9993,
+        10008
+      ],
+      "id": "c75",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the same cells ",
+      "reviewer": "",
+      "r_range": [
+        10915,
+        10915
+      ],
+      "b_range": [
+        10044,
+        10059
+      ],
+      "id": "c76",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "cumulative delivery",
+      "reviewer": "the energy delivered",
+      "r_range": [
+        10944,
+        10964
+      ],
+      "b_range": [
+        10088,
+        10107
+      ],
+      "id": "c77",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The",
+      "reviewer": "For comparison, the",
+      "r_range": [
+        10966,
+        10985
+      ],
+      "b_range": [
+        10109,
+        10112
+      ],
+      "id": "c78",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "sum of thermal, kinetic and gravitational energy changes",
+      "reviewer": "total change (thermal, kinetic and gravitational)",
+      "r_range": [
+        11032,
+        11081
+      ],
+      "b_range": [
+        10159,
+        10215
+      ],
+      "id": "c79",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the thermal gain on the ambient side of the primary lobe edge spans 31–91% of delivery",
+      "reviewer": "and the 0.1% threshold, the ambient thermal gain spans 31–91% of the energy delivered",
+      "r_range": [
+        11483,
+        11568
+      ],
+      "b_range": [
+        10617,
+        10703
+      ],
+      "id": "c80",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "It exceeds the lobe's thermal gain in every run at both measured tracer cuts",
+      "reviewer": "The ambient thermal gain exceeds that inside the lobes in every run at both thresholds tested here",
+      "r_range": [
+        11608,
+        11706
+      ],
+      "b_range": [
+        10743,
+        10819
+      ],
+      "id": "c81",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "lead narrows to 28.0% versus 23.5% at the tighter cut, and almost all of that ambient gain is in gas with some measurable",
+      "reviewer": "gap narrows at the other threshold, with thermal gains of 28.0% outside the lobes and 23.5% inside. Almost all of that ambient gain occurs in gas containing a measurable amount of",
+      "r_range": [
+        11761,
+        11940
+      ],
+      "b_range": [
+        10874,
+        10995
+      ],
+      "id": "c82",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "spatial budgets locate the gas that gained thermal energy",
+      "reviewer": "comparisons show where thermal energy increased",
+      "r_range": [
+        11959,
+        12006
+      ],
+      "b_range": [
+        11014,
+        11071
+      ],
+      "id": "c83",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "gas lying between $R_{100}$ and the analogous 300 km s$^{-1}$ radius contains a signed energy gain of 27.4% of delivery, including 20.0% in thermal energy",
+      "reviewer": "the net energy gain in the shell between $R_{100}$ and the corresponding radius for 300 km s$^{-1}$ is 27.4% of the energy delivered. The thermal gain alone is 20.0% of the energy delivered",
+      "r_range": [
+        12310,
+        12499
+      ],
+      "b_range": [
+        11375,
+        11529
+      ],
+      "id": "c84",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "changes with the choice of potential zero",
+      "reviewer": "depends on the zero point of the gravitational potential",
+      "r_range": [
+        12629,
+        12685
+      ],
+      "b_range": [
+        11659,
+        11700
+      ],
+      "id": "c85",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "suppressing the update raised the enthalpy gained per unit of",
+      "reviewer": "disabling the update raised the ratio of lobe enthalpy gained to",
+      "r_range": [
+        12856,
+        12920
+      ],
+      "b_range": [
+        11871,
+        11932
+      ],
+      "id": "c86",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "cut",
+      "reviewer": "threshold",
+      "r_range": [
+        13150,
+        13159
+      ],
+      "b_range": [
+        12162,
+        12165
+      ],
+      "id": "c87",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "high-power production enthalpies may therefore be biased low",
+      "reviewer": "original high-power runs may therefore underestimate lobe enthalpy",
+      "r_range": [
+        13165,
+        13231
+      ],
+      "b_range": [
+        12171,
+        12231
+      ],
+      "id": "c88",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The experiment measures",
+      "reviewer": "We measured",
+      "r_range": [
+        13233,
+        13244
+      ],
+      "b_range": [
+        12233,
+        12256
+      ],
+      "id": "c89",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "production",
+      "reviewer": "original",
+      "r_range": [
+        13294,
+        13302
+      ],
+      "b_range": [
+        12306,
+        12316
+      ],
+      "id": "c90",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Cavity power combines the energy estimate with a second measurement, the time over which the jet supplied it",
+      "reviewer": "We divide each lobe’s enthalpy by its estimated age to infer power",
+      "r_range": [
+        13428,
+        13494
+      ],
+      "b_range": [
+        12442,
+        12550
+      ],
+      "id": "c91",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We",
+      "reviewer": "The age estimates",
+      "r_range": [
+        13496,
+        13513
+      ],
+      "b_range": [
+        12552,
+        12554
+      ],
+      "id": "c92",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "centroid ",
+      "reviewer": "",
+      "r_range": [
+        13522,
+        13522
+      ],
+      "b_range": [
+        12563,
+        12572
+      ],
+      "id": "c93",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "of each",
+      "reviewer": "from the nucleus to the",
+      "r_range": [
+        13535,
+        13558
+      ],
+      "b_range": [
+        12585,
+        12592
+      ],
+      "id": "c94",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ", its",
+      "reviewer": " centroid, the lobe",
+      "r_range": [
+        13563,
+        13582
+      ],
+      "b_range": [
+        12597,
+        12602
+      ],
+      "id": "c95",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ",",
+      "reviewer": "",
+      "r_range": [
+        13593,
+        13593
+      ],
+      "b_range": [
+        12613,
+        12614
+      ],
+      "id": "c96",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "its",
+      "reviewer": "the",
+      "r_range": [
+        13614,
+        13617
+      ],
+      "b_range": [
+        12635,
+        12638
+      ],
+      "id": "c97",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " (the frontal area)",
+      "r_range": [
+        13673,
+        13692
+      ],
+      "b_range": [
+        12694,
+        12694
+      ],
+      "id": "c98",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "gravitational ",
+      "r_range": [
+        13784,
+        13798
+      ],
+      "b_range": [
+        12786,
+        12786
+      ],
+      "id": "c99",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "$C_D=0.75$ and",
+      "reviewer": "the drag coefficient is $C_D=0.75$ and the effective radius is",
+      "r_range": [
+        14088,
+        14150
+      ],
+      "b_range": [
+        13076,
+        13090
+      ],
+      "id": "c100",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "buoyant estimate assigns the bubble its *present* terminal speed, at which buoyancy balances drag, for its whole journey from the nucleus",
+      "reviewer": "buoyant-rise estimate assumes that the bubble travelled from the nucleus at its *present* terminal speed, at which buoyancy balances drag",
+      "r_range": [
+        14191,
+        14328
+      ],
+      "b_range": [
+        13131,
+        13268
+      ],
+      "id": "c101",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "clock $j$ we sum the two side powers",
+      "reviewer": "age estimator (or clock) $j$, we sum the powers inferred for the two lobes",
+      "r_range": [
+        14476,
+        14550
+      ],
+      "b_range": [
+        13416,
+        13452
+      ],
+      "id": "c102",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "their enthalpy-weighted harmonic mean. Comparing $Q_j$ with the measured mean delivery $\\bar{Q}=D(t)/t$ gives a simple separation of energy and age,\n$$\n\\frac{Q_j}{\\bar{Q}}=\\frac{H}{D(t)}\\,\\frac{t}{t_{j,\\mathrm{eff}}} .\n$$\nFigure [2](#fig-main-2) shows each inferred power as a fraction of measured mean delivery, alongside the power recovered",
+      "reviewer": "the enthalpy-weighted harmonic mean of the two lobe ages. We can separate the contributions of energy and age by expressing $Q_j$ as a fraction of the mean power delivered by the jets, $\\bar{Q}=D(t)/t$, as follows:\n$$\n\\frac{Q_j}{\\bar{Q}}=\\frac{H}{D(t)}\\,\\frac{t}{t_{j,\\mathrm{eff}}} .\n$$\nFigure [2](#fig-main-2) shows each inferred power as a percentage of the mean power delivered, alongside the estimate obtained",
+      "r_range": [
+        14631,
+        15045
+      ],
+      "b_range": [
+        13533,
+        13875
+      ],
+      "id": "c103",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "elapsed time on all 38 lobe sides",
+      "reviewer": "the elapsed time for both lobes in all 19 snapshots",
+      "r_range": [
+        15211,
+        15262
+      ],
+      "b_range": [
+        14041,
+        14074
+      ],
+      "id": "c104",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "represent 40.4% of delivery",
+      "reviewer": "account for 40.4% of the energy delivered",
+      "r_range": [
+        15662,
+        15703
+      ],
+      "b_range": [
+        14474,
+        14501
+      ],
+      "id": "c105",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "is",
+      "reviewer": "gives the",
+      "r_range": [
+        15980,
+        15989
+      ],
+      "b_range": [
+        14778,
+        14780
+      ],
+      "id": "c106",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "age ",
+      "r_range": [
+        15998,
+        16002
+      ],
+      "b_range": [
+        14789,
+        14789
+      ],
+      "id": "c107",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "that",
+      "reviewer": "the low-power",
+      "r_range": [
+        16013,
+        16026
+      ],
+      "b_range": [
+        14800,
+        14804
+      ],
+      "id": "c108",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ",",
+      "reviewer": "",
+      "r_range": [
+        16038,
+        16038
+      ],
+      "b_range": [
+        14816,
+        14817
+      ],
+      "id": "c109",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " run",
+      "r_range": [
+        16087,
+        16091
+      ],
+      "b_range": [
+        14866,
+        14866
+      ],
+      "id": "c110",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The",
+      "reviewer": "In the",
+      "r_range": [
+        16093,
+        16099
+      ],
+      "b_range": [
+        14868,
+        14871
+      ],
+      "id": "c111",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " each switch",
+      "reviewer": ", the closest estimate switches",
+      "r_range": [
+        16138,
+        16169
+      ],
+      "b_range": [
+        14910,
+        14922
+      ],
+      "id": "c112",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " at later epochs",
+      "r_range": [
+        16205,
+        16221
+      ],
+      "b_range": [
+        14958,
+        14958
+      ],
+      "id": "c113",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "For",
+      "reviewer": "The ratio of",
+      "r_range": [
+        16307,
+        16319
+      ],
+      "b_range": [
+        15044,
+        15047
+      ],
+      "id": "c114",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "rise alone, the",
+      "reviewer": "age to true",
+      "r_range": [
+        16328,
+        16339
+      ],
+      "b_range": [
+        15056,
+        15071
+      ],
+      "id": "c115",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " overestimate",
+      "reviewer": "",
+      "r_range": [
+        16343,
+        16343
+      ],
+      "b_range": [
+        15075,
+        15088
+      ],
+      "id": "c116",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "4.4–5.5-fold",
+      "reviewer": "4.4–5.5",
+      "r_range": [
+        16355,
+        16362
+      ],
+      "b_range": [
+        15100,
+        15112
+      ],
+      "id": "c117",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "2.9-fold",
+      "reviewer": "2.9",
+      "r_range": [
+        16380,
+        16383
+      ],
+      "b_range": [
+        15130,
+        15138
+      ],
+      "id": "c118",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "in",
+      "reviewer": "of",
+      "r_range": [
+        16411,
+        16413
+      ],
+      "b_range": [
+        15166,
+        15168
+      ],
+      "id": "c119",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "enter observations",
+      "reviewer": "affect observational estimates of buoyant age",
+      "r_range": [
+        16546,
+        16591
+      ],
+      "b_range": [
+        15301,
+        15319
+      ],
+      "id": "c120",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "It can give too little or too much",
+      "reviewer": "This approximation can underestimate or overestimate the",
+      "r_range": [
+        16736,
+        16792
+      ],
+      "b_range": [
+        15464,
+        15498
+      ],
+      "id": "c121",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " the age changes",
+      "reviewer": ", replacing $g$ with $g_\\sigma$ multiplies the buoyant age",
+      "r_range": [
+        16844,
+        16902
+      ],
+      "b_range": [
+        15550,
+        15566
+      ],
+      "id": "c122",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "For the 30-Myr high-power cluster, the buoyant age is 56 Myr with the initial gravity and frontal section",
+      "reviewer": "In the high-power cluster at 30 Myr, the initial gravitational field and frontal area give a buoyant age of 56 Myr",
+      "r_range": [
+        17162,
+        17276
+      ],
+      "b_range": [
+        15826,
+        15931
+      ],
+      "id": "c123",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "It becomes 66 Myr on adopting a stellar dispersion of 295 km s$^{-1}$ and 108 Myr when the full side-on silhouette is also substituted for the frontal section",
+      "reviewer": "Adopting a stellar velocity dispersion of 295 km s$^{-1}$ raises the estimate to 66 Myr, and replacing the frontal area with the full side-on silhouette as well raises it to 108 Myr",
+      "r_range": [
+        17278,
+        17459
+      ],
+      "b_range": [
+        15933,
+        16091
+      ],
+      "id": "c124",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "fitted two image-only outlines on noiseless, full-depth ",
+      "reviewer": "tested two image-only methods for outlining cavities on noiseless, full-depth X-ray ",
+      "r_range": [
+        18011,
+        18095
+      ],
+      "b_range": [
+        16643,
+        16699
+      ],
+      "id": "c125",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "One grows connected deficits from seeds against",
+      "reviewer": "The seed-and-grow method grows connected regions of reduced brightness from seed pixels, using",
+      "r_range": [
+        18101,
+        18195
+      ],
+      "b_range": [
+        16705,
+        16752
+      ],
+      "id": "c126",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "other",
+      "reviewer": "radial method",
+      "r_range": [
+        18225,
+        18238
+      ],
+      "b_range": [
+        16782,
+        16787
+      ],
+      "id": "c127",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "against",
+      "reviewer": "relative to",
+      "r_range": [
+        18274,
+        18285
+      ],
+      "b_range": [
+        16823,
+        16830
+      ],
+      "id": "c128",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "case-ages",
+      "reviewer": "snapshots",
+      "r_range": [
+        18409,
+        18418
+      ],
+      "b_range": [
+        16954,
+        16963
+      ],
+      "id": "c129",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The three views and two lobes gave 108 test sides",
+      "reviewer": "Viewing each of two lobes from three directions per snapshot gave 108 test views",
+      "r_range": [
+        18420,
+        18500
+      ],
+      "b_range": [
+        16965,
+        17014
+      ],
+      "id": "c130",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "a clock we required it to cover at least 75% of the projected tracer footprint, to have at least 95% of its area on the lobe, and to avoid the 120-kpc aperture boundary",
+      "reviewer": "an age estimate, we required it to cover at least 75% of the projected lobe defined by the tracer (coverage). At least 95% of the outlined area had to lie within that projection (purity), and the outline had to avoid the boundary of the 120-kpc aperture",
+      "r_range": [
+        18524,
+        18777
+      ],
+      "b_range": [
+        17038,
+        17206
+      ],
+      "id": "c131",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Light",
+      "reviewer": "Emission",
+      "r_range": [
+        18804,
+        18812
+      ],
+      "b_range": [
+        17233,
+        17238
+      ],
+      "id": "c132",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "In one side-on direction, the median share of the projected lobe more than 5% dimmer than at time zero",
+      "reviewer": "For one side-on viewing direction, we measured the fraction of the projected lobe area that was more than 5% dimmer than at time zero. Across the 18 test snapshots the median fraction",
+      "r_range": [
+        19076,
+        19259
+      ],
+      "b_range": [
+        17502,
+        17604
+      ],
+      "id": "c133",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The light emitted by gas",
+      "reviewer": "Light emitted",
+      "r_range": [
+        19334,
+        19347
+      ],
+      "b_range": [
+        17679,
+        17703
+      ],
+      "id": "c134",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "thin",
+      "reviewer": "±10 kpc",
+      "r_range": [
+        19360,
+        19367
+      ],
+      "b_range": [
+        17716,
+        17720
+      ],
+      "id": "c135",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "activity",
+      "reviewer": "onset",
+      "r_range": [
+        19386,
+        19391
+      ],
+      "b_range": [
+        17739,
+        17747
+      ],
+      "id": "c136",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " of",
+      "r_range": [
+        19414,
+        19417
+      ],
+      "b_range": [
+        17770,
+        17770
+      ],
+      "id": "c137",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " relative to full depth",
+      "r_range": [
+        19464,
+        19487
+      ],
+      "b_range": [
+        17817,
+        17817
+      ],
+      "id": "c138",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "undisturbed group slabs themselves can trigger the radial detector, so physically dimmed area provides the measure of the depth effect here",
+      "reviewer": "radial method can detect apparent cavities even in undisturbed group slabs. We therefore use the area that actually dimmed to measure the effect of projection depth",
+      "r_range": [
+        19743,
+        19907
+      ],
+      "b_range": [
+        18073,
+        18212
+      ],
+      "id": "c139",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "full images, seed-and-grow and radial outlines cover a median 23% and 42% of the projected lobe area",
+      "reviewer": "full-depth images, median coverage is 23% for the seed-and-grow method and 42% for the radial method",
+      "r_range": [
+        19946,
+        20046
+      ],
+      "b_range": [
+        18251,
+        18351
+      ],
+      "id": "c140",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "qualifies on any test side, and both leave all undisturbed controls empty",
+      "reviewer": "method meets all three criteria in any test view. Neither finds a cavity in the undisturbed full-depth controls",
+      "r_range": [
+        20056,
+        20167
+      ],
+      "b_range": [
+        18361,
+        18434
+      ],
+      "id": "c141",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Revolving the outlines about the jet axis gives median volume ratios of 0.05 and 0.41 on the 78 sides where the lobe fits inside the search aperture, counting empty outlines as zero",
+      "reviewer": "We estimate volume by revolving each outline about the jet axis and assign zero volume to missing outlines. In the 78 views where the lobe fits inside the search aperture, the median ratios of inferred to true volume are 0.05 and 0.41, respectively",
+      "r_range": [
+        20169,
+        20417
+      ],
+      "b_range": [
+        18436,
+        18617
+      ],
+      "id": "c142",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "On the 30 sides extending beyond it",
+      "reviewer": "In the 30 views where the lobe extends beyond the aperture",
+      "r_range": [
+        20446,
+        20504
+      ],
+      "b_range": [
+        18646,
+        18681
+      ],
+      "id": "c143",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ",",
+      "reviewer": " snapshots of",
+      "r_range": [
+        20563,
+        20576
+      ],
+      "b_range": [
+        18740,
+        18741
+      ],
+      "id": "c144",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "outputs",
+      "reviewer": "jets",
+      "r_range": [
+        20588,
+        20592
+      ],
+      "b_range": [
+        18753,
+        18760
+      ],
+      "id": "c145",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Over",
+      "reviewer": "Across",
+      "r_range": [
+        20647,
+        20653
+      ],
+      "b_range": [
+        18815,
+        18819
+      ],
+      "id": "c146",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "sides",
+      "reviewer": "views",
+      "r_range": [
+        20662,
+        20667
+      ],
+      "b_range": [
+        18828,
+        18833
+      ],
+      "id": "c147",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "outline exceeds the native volume on 28 sides, including 12 by more than a factor of two",
+      "reviewer": "method overestimates the volume in 28 views, exceeding twice the true volume in 12",
+      "r_range": [
+        20710,
+        20792
+      ],
+      "b_range": [
+        18876,
+        18964
+      ],
+      "id": "c148",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "of",
+      "reviewer": "times",
+      "r_range": [
+        20852,
+        20857
+      ],
+      "b_range": [
+        19024,
+        19026
+      ],
+      "id": "c149",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "lobe ",
+      "r_range": [
+        20918,
+        20923
+      ],
+      "b_range": [
+        19087,
+        19087
+      ],
+      "id": "c150",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Missed lobe and included exterior can compensate",
+      "reviewer": "Including gas outside the lobe can compensate for missing part of the lobe",
+      "r_range": [
+        20929,
+        21003
+      ],
+      "b_range": [
+        19093,
+        19141
+      ],
+      "id": "c151",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "reference edge never makes either",
+      "reviewer": "tracer threshold never yields an",
+      "r_range": [
+        21043,
+        21075
+      ],
+      "b_range": [
+        19181,
+        19214
+      ],
+      "id": "c152",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Of the 108 sides seen by two methods at eleven thresholds, only five selections reach 75% coverage. Three",
+      "reviewer": "Across 108 views, two methods and 11 thresholds, only five combinations reach 75% coverage; of those five, three",
+      "r_range": [
+        21115,
+        21227
+      ],
+      "b_range": [
+        19254,
+        19359
+      ],
+      "id": "c153",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "(0.1), ",
+      "r_range": [
+        21314,
+        21321
+      ],
+      "b_range": [
+        19446,
+        19446
+      ],
+      "id": "c154",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " radial",
+      "reviewer": "",
+      "r_range": [
+        21324,
+        21324
+      ],
+      "b_range": [
+        19449,
+        19456
+      ],
+      "id": "c155",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " for the radial method",
+      "r_range": [
+        21344,
+        21366
+      ],
+      "b_range": [
+        19476,
+        19476
+      ],
+      "id": "c156",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "native",
+      "reviewer": "true",
+      "r_range": [
+        21413,
+        21417
+      ],
+      "b_range": [
+        19523,
+        19529
+      ],
+      "id": "c157",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "it",
+      "reviewer": "the true volume",
+      "r_range": [
+        21445,
+        21460
+      ],
+      "b_range": [
+        19557,
+        19559
+      ],
+      "id": "c158",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "on the same development images",
+      "reviewer": "using the same high-power group images at 20 Myr",
+      "r_range": [
+        21665,
+        21713
+      ],
+      "b_range": [
+        19764,
+        19794
+      ],
+      "id": "c159",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "all four runs at 10, 30 and 40 Myr in advance. At the working threshold the ellipse returned 23 outlines on 72 sides. All 23 overestimated",
+      "reviewer": "three ages in advance (10, 30 and 40 Myr) for all four runs. The ellipse method returned outlines in 23 of 72 views; at the working tracer threshold, all 23 overestimated the",
+      "r_range": [
+        21747,
+        21921
+      ],
+      "b_range": [
+        19828,
+        19966
+      ],
+      "id": "c160",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Our adoption rule required at least eight more volumes within a factor of two than each benchmark. Seed-and-grow gave 19 and radial gave 26, so the ellipse needed at least 34. We",
+      "reviewer": "Counting estimates within a factor of two of the true volume, the seed-and-grow method gave 19 and the radial method 26. Adopting the ellipse method required at least eight more than the better benchmark (34); with only 23 outlines returned, it fell short, so we",
+      "r_range": [
+        21940,
+        22202
+      ],
+      "b_range": [
+        19985,
+        20163
+      ],
+      "id": "c161",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Figure [3](#fig-main-3)d also gives the enthalpy ratio if each outline is assigned the true mean pressure of that lobe side",
+      "reviewer": "The volume ratios in Figure [3](#fig-main-3)d are also enthalpy ratios if we assign each outline the true mean pressure of the corresponding lobe",
+      "r_range": [
+        22266,
+        22411
+      ],
+      "b_range": [
+        20227,
+        20350
+      ],
+      "id": "c162",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "As a proxy we sampled the *initial* atmosphere at the radius of each of the 38 native side centroids",
+      "reviewer": "To approximate this pressure, we sampled the *initial* atmosphere at the distance of each lobe centroid from the nucleus (two lobes in each of 19 snapshots)",
+      "r_range": [
+        22716,
+        22872
+      ],
+      "b_range": [
+        20655,
+        20755
+      ],
+      "id": "c163",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "native enthalpy",
+      "reviewer": "the enthalpy calculated with the simulated lobe pressure",
+      "r_range": [
+        22912,
+        22968
+      ],
+      "b_range": [
+        20795,
+        20810
+      ],
+      "id": "c164",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "lobe edge, none of the three methods supplied an outline eligible for a clock",
+      "reviewer": "threshold, none of the three methods produced an outline that met our criteria for estimating age",
+      "r_range": [
+        23182,
+        23279
+      ],
+      "b_range": [
+        21024,
+        21101
+      ],
+      "id": "c165",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "jet ",
+      "r_range": [
+        23318,
+        23322
+      ],
+      "b_range": [
+        21140,
+        21140
+      ],
+      "id": "c166",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "These",
+      "reviewer": "Our",
+      "r_range": [
+        23329,
+        23332
+      ],
+      "b_range": [
+        21147,
+        21152
+      ],
+      "id": "c167",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " only",
+      "r_range": [
+        23344,
+        23349
+      ],
+      "b_range": [
+        21164,
+        21164
+      ],
+      "id": "c168",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "For a bubble expanding slowly against nearly constant external pressure, the jet can supply chiefly the internal energy and the work needed to displace the gas, both counted in enthalpy. The low-power cluster also illustrates why numerical agreement with delivery is insufficient on its own",
+      "reviewer": "When a bubble expands slowly against nearly constant external pressure, most of the jet energy may go into the bubble’s internal energy and the work of displacing gas. Enthalpy includes both. Yet the low-power cluster illustrates why close agreement between enthalpy and energy input can be misleading",
+      "r_range": [
+        23531,
+        23832
+      ],
+      "b_range": [
+        21346,
+        21636
+      ],
+      "id": "c169",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Its",
+      "reviewer": "In that run, the",
+      "r_range": [
+        23834,
+        23850
+      ],
+      "b_range": [
+        21638,
+        21641
+      ],
+      "id": "c170",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ", and the amount of",
+      "reviewer": ". How much",
+      "r_range": [
+        23926,
+        23936
+      ],
+      "b_range": [
+        21717,
+        21736
+      ],
+      "id": "c171",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "included",
+      "reviewer": "we include",
+      "r_range": [
+        23947,
+        23957
+      ],
+      "b_range": [
+        21747,
+        21755
+      ],
+      "id": "c172",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "changes",
+      "reviewer": "appreciably affects",
+      "r_range": [
+        23975,
+        23994
+      ],
+      "b_range": [
+        21773,
+        21780
+      ],
+      "id": "c173",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " appreciably",
+      "reviewer": "",
+      "r_range": [
+        24016,
+        24016
+      ],
+      "b_range": [
+        21802,
+        21814
+      ],
+      "id": "c174",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "This whole-lobe",
+      "reviewer": "The corresponding",
+      "r_range": [
+        24018,
+        24035
+      ],
+      "b_range": [
+        21816,
+        21831
+      ],
+      "id": "c175",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "shared by the four runs, the more overpressured lobe recovers a smaller fraction of delivery",
+      "reviewer": "common to all four runs, greater lobe overpressure is associated with a smaller fraction of the energy input recovered",
+      "r_range": [
+        24179,
+        24297
+      ],
+      "b_range": [
+        21975,
+        22067
+      ],
+      "id": "c176",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The ambient thermal gains establish an energy response outside the lobe, while the fraction dissipated irreversibly in shocks remains open",
+      "reviewer": "Thermal energy increases outside the lobes, but we cannot yet say what fraction of the jet energy dissipates irreversibly in shocks",
+      "r_range": [
+        24311,
+        24442
+      ],
+      "b_range": [
+        22081,
+        22219
+      ],
+      "id": "c177",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "provide a route to testing the missing-energy interpretation in a powerful group source",
+      "reviewer": "could reveal how much energy a powerful jet in a galaxy group transfers to the surrounding gas",
+      "r_range": [
+        24508,
+        24602
+      ],
+      "b_range": [
+        22285,
+        22372
+      ],
+      "id": "c178",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "An estimate of the excess energy in the swept atmosphere relative to its upstream state could then be combined with the cavity's",
+      "reviewer": "The excess energy of the swept-up gas relative to its upstream state could then be estimated and added to the cavity’s",
+      "r_range": [
+        24723,
+        24841
+      ],
+      "b_range": [
+        22493,
+        22621
+      ],
+      "id": "c179",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the same measurement improves the recovery of the simulated high-power group jet remains an open observational test",
+      "reviewer": "this approach would give a better estimate of the energy supplied by the simulated high-power group jet remains to be tested",
+      "r_range": [
+        25005,
+        25129
+      ],
+      "b_range": [
+        22785,
+        22900
+      ],
+      "id": "c180",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "jets",
+      "reviewer": "high- and low-power sources",
+      "r_range": [
+        25204,
+        25231
+      ],
+      "b_range": [
+        22975,
+        22979
+      ],
+      "id": "c181",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "a ",
+      "r_range": [
+        25351,
+        25353
+      ],
+      "b_range": [
+        23099,
+        23099
+      ],
+      "id": "c182",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "frequency of ",
+      "r_range": [
+        25364,
+        25377
+      ],
+      "b_range": [
+        23110,
+        23110
+      ],
+      "id": "c183",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ", with",
+      "reviewer": ". All spectra include",
+      "r_range": [
+        25384,
+        25405
+      ],
+      "b_range": [
+        23117,
+        23123
+      ],
+      "id": "c184",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "use ",
+      "r_range": [
+        25460,
+        25464
+      ],
+      "b_range": [
+        23178,
+        23178
+      ],
+      "id": "c185",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": " in every run",
+      "reviewer": "",
+      "r_range": [
+        25504,
+        25504
+      ],
+      "b_range": [
+        23218,
+        23231
+      ],
+      "id": "c186",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "over true age and 0.69–0.95 with native buoyant ages",
+      "reviewer": "divided by true age and 0.69–0.95 for power inferred using buoyant ages calculated from the simulation fields",
+      "r_range": [
+        25824,
+        25933
+      ],
+      "b_range": [
+        23551,
+        23603
+      ],
+      "id": "c187",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Keeping the true ages and radio luminosities fixed, we find a flatter slope at every tested lobe edge except the strictest cut",
+      "reviewer": "At fixed true ages and radio luminosities, replacing delivered energy with enthalpy flattens the slope at every tested threshold except the strictest one (0.1)",
+      "r_range": [
+        26042,
+        26201
+      ],
+      "b_range": [
+        23712,
+        23838
+      ],
+      "id": "c188",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "There the low-power lobe retains only 14% of delivery as enthalpy",
+      "reviewer": "In that case, lobe enthalpy accounts for only 14% of the energy supplied by the low-power jet",
+      "r_range": [
+        26228,
+        26321
+      ],
+      "b_range": [
+        23865,
+        23930
+      ],
+      "id": "c189",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "With all four choices of gravity and drag area at the working threshold, the buoyant clock counteracts the enthalpy bias",
+      "reviewer": "At the working threshold, using buoyant ages in place of true ages counteracts the flattening",
+      "r_range": [
+        26402,
+        26495
+      ],
+      "b_range": [
+        24011,
+        24131
+      ],
+      "id": "c190",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "At 50 Myr in the cluster, either adopting stellar-dispersion gravity or substituting the projected area reverses the clock effect",
+      "reviewer": "This holds for all four combinations of gravitational acceleration and drag area. In the cluster at 50 Myr, either inferring gravity from the stellar velocity dispersion or using the side-on area reverses the effect of the age estimate on the slope",
+      "r_range": [
+        26575,
+        26823
+      ],
+      "b_range": [
+        24211,
+        24340
+      ],
+      "id": "c191",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": ", respectively",
+      "r_range": [
+        26987,
+        27001
+      ],
+      "b_range": [
+        24504,
+        24504
+      ],
+      "id": "c192",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Distance enters both axes",
+      "reviewer": "Both cavity power and radio luminosity depend on distance",
+      "r_range": [
+        27193,
+        27250
+      ],
+      "b_range": [
+        24696,
+        24721
+      ],
+      "id": "c193",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Accounting",
+      "reviewer": "After accounting",
+      "r_range": [
+        27281,
+        27297
+      ],
+      "b_range": [
+        24752,
+        24762
+      ],
+      "id": "c194",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "it",
+      "reviewer": "distance",
+      "r_range": [
+        27302,
+        27310
+      ],
+      "b_range": [
+        24767,
+        24769
+      ],
+      "id": "c195",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Measured delivery",
+      "reviewer": "The measured mean jet power",
+      "r_range": [
+        27433,
+        27460
+      ],
+      "b_range": [
+        24892,
+        24909
+      ],
+      "id": "c196",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "and buoyant-age convention with native pressures, geometry and gravity",
+      "reviewer": "convention and buoyant ages with pressures, geometry and gravity from the simulations",
+      "r_range": [
+        27563,
+        27648
+      ],
+      "b_range": [
+        25012,
+        25082
+      ],
+      "id": "c197",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "by taking up pressure otherwise available",
+      "reviewer": "if it supplies some of the pressure otherwise attributed",
+      "r_range": [
+        27859,
+        27915
+      ],
+      "b_range": [
+        25293,
+        25334
+      ],
+      "id": "c198",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "At 40% of the equipartition field",
+      "reviewer": "Assuming a magnetic field strength of 40% of the equipartition value",
+      "r_range": [
+        27938,
+        28006
+      ],
+      "b_range": [
+        25357,
+        25390
+      ],
+      "id": "c199",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ". We take G-HI as the reference with negligible extra dimming. C-HI may be less affected than C-LO. G-LO remains",
+      "reviewer": ": we treat G-HI as a reference case with negligible additional dimming, expect C-HI to be less affected than C-LO and regard the extent of dimming in G-LO as",
+      "r_range": [
+        28259,
+        28416
+      ],
+      "b_range": [
+        25643,
+        25755
+      ],
+      "id": "c200",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "We illustrate this energy partition in",
+      "reviewer": "As an illustration, we apply this energy partition to",
+      "r_range": [
+        28453,
+        28506
+      ],
+      "b_range": [
+        25792,
+        25830
+      ],
+      "id": "c201",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "For two relativistic components, the pressure ratio",
+      "reviewer": "If both particle populations are relativistic, the ratio of non-radiating to radiating particle pressure",
+      "r_range": [
+        28519,
+        28623
+      ],
+      "b_range": [
+        25843,
+        25894
+      ],
+      "id": "c202",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "magnetic ",
+      "r_range": [
+        28662,
+        28671
+      ],
+      "b_range": [
+        25933,
+        25933
+      ],
+      "id": "c203",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "divides",
+      "reviewer": "partition reduces",
+      "r_range": [
+        28702,
+        28719
+      ],
+      "b_range": [
+        25964,
+        25971
+      ],
+      "id": "c204",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " radio",
+      "r_range": [
+        28723,
+        28729
+      ],
+      "b_range": [
+        25975,
+        25975
+      ],
+      "id": "c205",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " a factor of",
+      "r_range": [
+        28743,
+        28755
+      ],
+      "b_range": [
+        25989,
+        25989
+      ],
+      "id": "c206",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "wider radio separation lowers the cluster pair's delivered-power slope from 0.933 to 0.719",
+      "reviewer": "larger difference in log radio luminosity lowers the slope for the cluster pair from 0.933 to 0.719 when we use delivered power",
+      "r_range": [
+        28837,
+        28964
+      ],
+      "b_range": [
+        26071,
+        26161
+      ],
+      "id": "c207",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " for $D/t$",
+      "r_range": [
+        28984,
+        28994
+      ],
+      "b_range": [
+        26181,
+        26181
+      ],
+      "id": "c208",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "radio separation",
+      "reviewer": "difference in log luminosity",
+      "r_range": [
+        29039,
+        29067
+      ],
+      "b_range": [
+        26226,
+        26242
+      ],
+      "id": "c209",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " the two",
+      "r_range": [
+        29091,
+        29099
+      ],
+      "b_range": [
+        26266,
+        26266
+      ],
+      "id": "c210",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ", which",
+      "reviewer": "; although they",
+      "r_range": [
+        29138,
+        29153
+      ],
+      "b_range": [
+        26305,
+        26312
+      ],
+      "id": "c211",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "the ",
+      "r_range": [
+        29181,
+        29185
+      ],
+      "b_range": [
+        26340,
+        26340
+      ],
+      "id": "c212",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ". That",
+      "reviewer": ", that",
+      "r_range": [
+        29202,
+        29208
+      ],
+      "b_range": [
+        26357,
+        26363
+      ],
+      "id": "c213",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "the ",
+      "r_range": [
+        29466,
+        29470
+      ],
+      "b_range": [
+        26621,
+        26621
+      ],
+      "id": "c214",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " the",
+      "r_range": [
+        29488,
+        29492
+      ],
+      "b_range": [
+        26639,
+        26639
+      ],
+      "id": "c215",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The low-power cluster gives the closest agreement between enthalpy and delivery at our working lobe edge",
+      "reviewer": "Lobe enthalpy comes closest to the energy supplied in the low-power cluster at 50 Myr. The ratio is 0.99 at our working threshold of 0.1%",
+      "r_range": [
+        29604,
+        29741
+      ],
+      "b_range": [
+        26751,
+        26855
+      ],
+      "id": "c216",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "At 50 Myr the ratio of 0.99 spans 0.77–1.13 when we vary the tracer threshold by a factor of ten in either direction",
+      "reviewer": "Raising the threshold tenfold lowers the ratio to 0.77, while lowering it tenfold raises the ratio to 1.13",
+      "r_range": [
+        29743,
+        29849
+      ],
+      "b_range": [
+        26857,
+        26973
+      ],
+      "id": "c217",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "delivery",
+      "reviewer": "the energy supplied",
+      "r_range": [
+        29912,
+        29931
+      ],
+      "b_range": [
+        27036,
+        27044
+      ],
+      "id": "c218",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "edge",
+      "reviewer": "threshold",
+      "r_range": [
+        29947,
+        29956
+      ],
+      "b_range": [
+        27060,
+        27064
+      ],
+      "id": "c219",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the full sweep",
+      "reviewer": "all 11 thresholds",
+      "r_range": [
+        29987,
+        30004
+      ],
+      "b_range": [
+        27095,
+        27109
+      ],
+      "id": "c220",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Turning it off increased the fraction of energy supplied over 10–12 Myr",
+      "reviewer": "Over 10–12 Myr, turning off the update increased the fraction of newly supplied energy",
+      "r_range": [
+        30064,
+        30150
+      ],
+      "b_range": [
+        27169,
+        27240
+      ],
+      "id": "c221",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Age",
+      "reviewer": "Overestimating the age",
+      "r_range": [
+        30433,
+        30455
+      ],
+      "b_range": [
+        27523,
+        27526
+      ],
+      "id": "c222",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "the closest of three dynamical clocks after comparison with the true age recovers only 8–72% of mean",
+      "reviewer": "whichever of the three dynamical ages comes closest to the true age at each epoch, we recover only 8–72% of the mean jet",
+      "r_range": [
+        30529,
+        30649
+      ],
+      "b_range": [
+        27600,
+        27700
+      ],
+      "id": "c223",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The power dependence of both factors matters when cavity measurements are used to infer jet power from",
+      "reviewer": "Both the enthalpy shortfall and the age error vary with jet power, so both affect the calibration of jet power against",
+      "r_range": [
+        30657,
+        30775
+      ],
+      "b_range": [
+        27708,
+        27810
+      ],
+      "id": "c224",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "Light along the line of sight hides lobe gas, while background fitting can include gas outside the cavity",
+      "reviewer": "Emission along the line of sight can hide part of a cavity, and fitting the background can bring gas outside the cavity into the outline",
+      "r_range": [
+        30826,
+        30962
+      ],
+      "b_range": [
+        27861,
+        27966
+      ],
+      "id": "c225",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "effects can yield a plausible volume while tracing",
+      "reviewer": "errors can offset each other, giving a plausible volume for",
+      "r_range": [
+        30970,
+        31029
+      ],
+      "b_range": [
+        27974,
+        28024
+      ],
+      "id": "c226",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "its",
+      "reviewer": "the",
+      "r_range": [
+        31132,
+        31135
+      ],
+      "b_range": [
+        28127,
+        28130
+      ],
+      "id": "c227",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "atmosphere",
+      "reviewer": "atmospheric pressure",
+      "r_range": [
+        31148,
+        31168
+      ],
+      "b_range": [
+        28143,
+        28153
+      ],
+      "id": "c228",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " lobe",
+      "r_range": [
+        31175,
+        31180
+      ],
+      "b_range": [
+        28160,
+        28160
+      ],
+      "id": "c229",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "native",
+      "reviewer": "mean",
+      "r_range": [
+        31206,
+        31210
+      ],
+      "b_range": [
+        28186,
+        28192
+      ],
+      "id": "c230",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "None of the 108 held-out sides qualified for an image-only power under either outline rule",
+      "reviewer": "Across 108 test lobe views, neither the seed-and-grow nor the radial method yielded an outline suitable for estimating jet power from the image alone",
+      "r_range": [
+        31295,
+        31444
+      ],
+      "b_range": [
+        28277,
+        28367
+      ],
+      "id": "c231",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "compact energy and clock tables, and side-by-side X-ray scores",
+      "reviewer": "tables of energy and age estimates, and X-ray scores for individual lobe views",
+      "r_range": [
+        31573,
+        31651
+      ],
+      "b_range": [
+        28496,
+        28558
+      ],
+      "id": "c232",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "to ",
+      "r_range": [
+        31860,
+        31863
+      ],
+      "b_range": [
+        28767,
+        28767
+      ],
+      "id": "c233",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": ",",
+      "reviewer": "",
+      "r_range": [
+        31932,
+        31932
+      ],
+      "b_range": [
+        28836,
+        28837
+      ],
+      "id": "c234",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "The simulations and native-field analyses used",
+      "reviewer": "We ran the simulations and analysed the resulting fields using facilities provided by",
+      "r_range": [
+        32370,
+        32455
+      ],
+      "b_range": [
+        29275,
+        29321
+      ],
+      "id": "c235",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "measured native clocks",
+      "reviewer": "calculated dynamical ages from the simulation fields",
+      "r_range": [
+        33132,
+        33184
+      ],
+      "b_range": [
+        29998,
+        30020
+      ],
+      "id": "c236",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "measured the tracer sensitivity",
+      "reviewer": "assessed sensitivity to the tracer threshold",
+      "r_range": [
+        33266,
+        33310
+      ],
+      "b_range": [
+        30102,
+        30133
+      ],
+      "id": "c237",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/main.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " also",
+      "r_range": [
+        33341,
+        33346
+      ],
+      "b_range": [
+        30164,
+        30164
+      ],
+      "id": "c238",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/figures.md",
+      "old_file": null,
+      "base": "![Energy as a fraction of cumulative net injector delivery. Circles give $2.5\\int p\\,\\mathrm{d}V$ in lobe cells above 0.1% jet mass fraction. Shading spans the 0.01% and 1% cuts. Squares give $4pV$ at 0.1%. Triangles sum the thermal, kinetic and gravitational changes from time zero in the same cells. Diamonds give the 30 Myr thermal gain outside the lobe within $R_{100}$, the radius of the furthest cell moving at least 100 km s$^{-1}$.](../figures/native_delivered_energy_partition.png){#fig-main-1 width=100%}",
+      "reviewer": "![Energy as a fraction of the cumulative net energy delivered by the injector. Circles show lobe enthalpy, $2.5\\int p\\,\\mathrm{d}V$, for cells with a jet mass fraction above 0.1%. Shading spans the estimates at thresholds of 0.01% and 1%. Squares give $4pV$ at 0.1%. Triangles show the sum of changes in thermal, kinetic and gravitational energy since time zero in those same cells. Diamonds show the thermal energy gained by 30 Myr outside the lobes but within $R_{100}$, the radius of the furthest cell moving at least 100 km s$^{-1}$. The horizontal dotted line marks equality with the delivered energy, and the last G-HI point is at 40 Myr.](../figures/native_delivered_energy_partition.png){#fig-main-1 width=100%}",
+      "r_range": [
+        0,
+        719
+      ],
+      "b_range": [
+        0,
+        514
+      ],
+      "id": "c239",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/figures.md",
+      "old_file": null,
+      "base": "![Mean power recovery at the 0.1% jet mass threshold. Diamonds use true age, giving native lobe enthalpy divided by cumulative delivery. Other curves sum the two side powers, each computed from $2.5pV$ and the indicated clock, and divide by mean injector power. The percentage scale is logarithmic. The last G-HI point is at 40 Myr.](../figures/native_clock_power.png){#fig-main-2 width=100%}",
+      "reviewer": "![Inferred power as a percentage of mean delivered power at the 0.1% jet mass fraction threshold. Diamonds use the true age, so the power ratio equals the ratio of lobe enthalpy to cumulative energy input. For the other curves, we divide each lobe’s enthalpy ($2.5pV$) by the indicated age estimate, sum the two powers and divide by the mean delivered power. The percentage scale is logarithmic. The last G-HI point is at 40 Myr.](../figures/native_clock_power.png){#fig-main-2 width=100%}",
+      "r_range": [
+        767,
+        1256
+      ],
+      "b_range": [
+        562,
+        954
+      ],
+      "id": "c240",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/figures.md",
+      "old_file": null,
+      "base": "![Projection and cavity enthalpy. (a, b) G-HI at 20 Myr along $y$ at full depth (±200 kpc) and within ±10 kpc. Darker pixels are brighter at 1 keV. Teal marks the full 0.1% tracer footprint. (c) Fraction dimmed by more than 5% since time zero, for 18 other outputs in one side-on direction. Circles mark medians. (d) Inferred/native volume ratio, equal to the enthalpy ratio at supplied lobe pressure. Ticks show sides, including misses at zero. Dots mark medians and the dashed line marks equality.](../figures/xray_projection_and_enthalpy.png){#fig-main-3 width=100%}",
+      "reviewer": "![Projection and cavity enthalpy. (a, b) G-HI at 20 Myr viewed along the $y$ axis at full depth (±200 kpc) and within ±10 kpc of the midplane. Darker pixels indicate higher surface brightness at 1 keV. The teal outline shows the full projected lobe at the 0.1% tracer threshold. (c) Fraction of the projected lobe area that has dimmed by more than 5% since time zero. Grey lines show the other 18 snapshots along one side-on viewing direction, and teal circles mark their medians. (d) Ratio of inferred to true volume for lobes inside the search aperture and those extending beyond it. This is also the enthalpy ratio when we use the true mean lobe pressure. Each vertical tick represents one lobe view, with missed detections at zero. Dots mark medians and the dashed line marks equality.](../figures/xray_projection_and_enthalpy.png){#fig-main-3 width=100%}",
+      "r_range": [
+        1290,
+        2149
+      ],
+      "b_range": [
+        988,
+        1557
+      ],
+      "id": "c241",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "The lobes can appear as dark patches in X-ray images",
+      "reviewer": "In X-ray images, these lobes can appear as dark patches called cavities",
+      "r_range": [
+        225,
+        296
+      ],
+      "b_range": [
+        225,
+        277
+      ],
+      "id": "c242",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "measure the volume of each cavity and estimate its pressure",
+      "reviewer": "estimate each cavity’s volume from its outline and its pressure from the surrounding gas",
+      "r_range": [
+        310,
+        398
+      ],
+      "b_range": [
+        291,
+        350
+      ],
+      "id": "c243",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "a powerful jet and a weaker one in both a galaxy group and a ",
+      "reviewer": "jets at two power settings, a factor of 100 apart, in both a galaxy group and a galaxy ",
+      "r_range": [
+        566,
+        653
+      ],
+      "b_range": [
+        518,
+        579
+      ],
+      "id": "c244",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": " Their power settings differ by a factor of 100. We measured the energy supplied by the jets, including the work done by pressure, as the gas entered each simulation",
+      "reviewer": " We measured the net energy entering through the jet source, including the work done by pressure",
+      "r_range": [
+        661,
+        757
+      ],
+      "b_range": [
+        587,
+        752
+      ],
+      "id": "c245",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "![Each dot counts cells containing more than 0.1% jet material by mass. The ends of each line show what happens when we require 1% (left) or 0.01% (right).](../figures/brief_tracer_edge.png){#fig-native-brief width=100%}",
+      "reviewer": "![Each dot shows the share of jet energy we infer at 30 million years when we count cells with more than 0.1% jet material by mass. The line ends show the estimates at 1% (left) and 0.01% (right).](../figures/brief_tracer_edge.png){#fig-native-brief width=100%}",
+      "r_range": [
+        791,
+        1052
+      ],
+      "b_range": [
+        786,
+        1006
+      ],
+      "id": "c246",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "add up",
+      "reviewer": "sum",
+      "r_range": [
+        1257,
+        1260
+      ],
+      "b_range": [
+        1211,
+        1217
+      ],
+      "id": "c247",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "in",
+      "reviewer": "across",
+      "r_range": [
+        1283,
+        1289
+      ],
+      "b_range": [
+        1240,
+        1242
+      ],
+      "id": "c248",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "(for our simulated gas) ",
+      "r_range": [
+        1322,
+        1346
+      ],
+      "b_range": [
+        1275,
+        1275
+      ],
+      "id": "c249",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": ". That",
+      "reviewer": ", which",
+      "r_range": [
+        1379,
+        1386
+      ],
+      "b_range": [
+        1308,
+        1314
+      ],
+      "id": "c250",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "moving",
+      "reviewer": "pushing",
+      "r_range": [
+        1449,
+        1456
+      ],
+      "b_range": [
+        1377,
+        1383
+      ],
+      "id": "c251",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "**The four jets keep their order at 30 million years** across eleven choices of",
+      "reviewer": "At 30 million years, **we recover a smaller share of the energy for the powerful jet in each environment**. All four jets keep that ranking across 11 definitions of the",
+      "r_range": [
+        1500,
+        1668
+      ],
+      "b_range": [
+        1427,
+        1506
+      ],
+      "id": "c252",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": ". How much of that gain came from shocks remains open",
+      "reviewer": ", though how much came from shocks remains unknown",
+      "r_range": [
+        1871,
+        1921
+      ],
+      "b_range": [
+        1709,
+        1762
+      ],
+      "id": "c253",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "The weaker cluster jet illustrates the risk of taking a close match too literally",
+      "reviewer": "A close match can be misleading",
+      "r_range": [
+        1955,
+        1986
+      ],
+      "b_range": [
+        1796,
+        1877
+      ],
+      "id": "c254",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "its energy at the working edge. The two other definitions in the chart give **77% and ",
+      "reviewer": "the weaker cluster jet’s energy with our usual 0.1% threshold. Raising the threshold to 1% gives **77%**. Lowering it to 0.01% gives **",
+      "r_range": [
+        2026,
+        2161
+      ],
+      "b_range": [
+        1917,
+        2003
+      ],
+      "id": "c255",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "repeated two million years of each run, starting ten",
+      "reviewer": "reran each simulation from 10 to 12",
+      "r_range": [
+        2379,
+        2414
+      ],
+      "b_range": [
+        2221,
+        2273
+      ],
+      "id": "c256",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "Their original estimates",
+      "reviewer": "Our original estimates for these jets",
+      "r_range": [
+        2652,
+        2689
+      ],
+      "b_range": [
+        2511,
+        2535
+      ],
+      "id": "c257",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "At our working lobe edge, three standard methods all overestimate the age of every lobe side. Even choosing the closest method after looking up the true age gives",
+      "reviewer": "With our usual lobe boundary, all three standard methods we tested make every lobe seem too old. Even using the age closest to the true value recovers only",
+      "r_range": [
+        2877,
+        3032
+      ],
+      "b_range": [
+        2723,
+        2885
+      ],
+      "id": "c258",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "nucleus",
+      "reviewer": "galaxy’s centre",
+      "r_range": [
+        3249,
+        3264
+      ],
+      "b_range": [
+        3102,
+        3109
+      ],
+      "id": "c259",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "this",
+      "reviewer": "that",
+      "r_range": [
+        3367,
+        3371
+      ],
+      "b_range": [
+        3212,
+        3216
+      ],
+      "id": "c260",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "age",
+      "reviewer": "time",
+      "r_range": [
+        3379,
+        3383
+      ],
+      "b_range": [
+        3224,
+        3227
+      ],
+      "id": "c261",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " just",
+      "r_range": [
+        3390,
+        3395
+      ],
+      "b_range": [
+        3234,
+        3234
+      ],
+      "id": "c262",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " mean",
+      "r_range": [
+        3415,
+        3420
+      ],
+      "b_range": [
+        3254,
+        3254
+      ],
+      "id": "c263",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "are",
+      "reviewer": "were",
+      "r_range": [
+        3444,
+        3448
+      ],
+      "b_range": [
+        3278,
+        3281
+      ],
+      "id": "c264",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": " when measured",
+      "r_range": [
+        3461,
+        3475
+      ],
+      "b_range": [
+        3294,
+        3294
+      ],
+      "id": "c265",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "Hot",
+      "reviewer": "X-rays from hot",
+      "r_range": [
+        3543,
+        3558
+      ],
+      "b_range": [
+        3362,
+        3365
+      ],
+      "id": "c266",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "adds light to",
+      "reviewer": "can hide",
+      "r_range": [
+        3593,
+        3601
+      ],
+      "b_range": [
+        3400,
+        3413
+      ],
+      "id": "c267",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "image",
+      "reviewer": "cavity",
+      "r_range": [
+        3606,
+        3612
+      ],
+      "b_range": [
+        3418,
+        3423
+      ],
+      "id": "c268",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "In one side-on direction, we compared each sightline with its brightness before the jet started. At full depth, a median 42% of the lobe footprint had dimmed by more than 5%. Counting only light from within 10 kiloparsecs of the midplane raised that share",
+      "reviewer": "Across 18 snapshots viewed from one side-on direction, a median 42% of the lobe area had dimmed by more than 5% since the jet turned on; counting only X-rays within 10 kiloparsecs in front of and behind the jets raised this median",
+      "r_range": [
+        3614,
+        3844
+      ],
+      "b_range": [
+        3425,
+        3680
+      ],
+      "id": "c269",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "![Volume estimates on the same 72 lobe views. Each of 24 lobes appears from three directions. We counted a missing outline as a failure.](../figures/brief_volume_scores.png){#fig-volume-brief width=100%}",
+      "reviewer": "![Three cavity-tracing methods compared across 72 lobe views (both lobes of 12 snapshots from three directions). Missing outlines (grey) did not meet the volume target.](../figures/brief_volume_scores.png){#fig-volume-brief width=100%}",
+      "r_range": [
+        3877,
+        4112
+      ],
+      "b_range": [
+        3713,
+        3916
+      ],
+      "id": "c270",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "search",
+      "reviewer": "searched",
+      "r_range": [
+        4151,
+        4159
+      ],
+      "b_range": [
+        3955,
+        3961
+      ],
+      "id": "c271",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "A third fits an ellipse to bright rims",
+      "reviewer": "The third fitted an ellipse to bright rims and produced only 23 outlines",
+      "r_range": [
+        4177,
+        4249
+      ],
+      "b_range": [
+        3979,
+        4017
+      ],
+      "id": "c272",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "Every ellipse that returned an outline overestimated the volume**, by 22–54%. The method needed 34 estimates within a factor of two to improve enough on both alternatives. It returned only 23",
+      "reviewer": "All 23 overestimated the volume by 22–54%.** To meet our target, the method needed at least 34 estimates between half and twice the true volume, eight more than the better alternative",
+      "r_range": [
+        4253,
+        4436
+      ],
+      "b_range": [
+        4021,
+        4212
+      ],
+      "id": "c273",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "Volume alone can look convincing when the outline misses part of the lobe and includes a similar amount of gas outside it",
+      "reviewer": "An outline can yield a plausible volume by missing part of the lobe while including outside gas",
+      "r_range": [
+        4463,
+        4558
+      ],
+      "b_range": [
+        4239,
+        4360
+      ],
+      "id": "c274",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "the outline",
+      "reviewer": "outlines",
+      "r_range": [
+        4572,
+        4580
+      ],
+      "b_range": [
+        4374,
+        4385
+      ],
+      "id": "c275",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "projected ",
+      "r_range": [
+        4610,
+        4620
+      ],
+      "b_range": [
+        4415,
+        4415
+      ],
+      "id": "c276",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "lie",
+      "reviewer": "keep",
+      "r_range": [
+        4626,
+        4630
+      ],
+      "b_range": [
+        4421,
+        4424
+      ],
+      "id": "c277",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "within",
+      "reviewer": "of their area inside",
+      "r_range": [
+        4644,
+        4664
+      ],
+      "b_range": [
+        4438,
+        4444
+      ],
+      "id": "c278",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "",
+      "reviewer": "search-area ",
+      "r_range": [
+        4682,
+        4694
+      ],
+      "b_range": [
+        4462,
+        4462
+      ],
+      "id": "c279",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": " of the search area",
+      "reviewer": "",
+      "r_range": [
+        4698,
+        4698
+      ],
+      "b_range": [
+        4466,
+        4485
+      ],
+      "id": "c280",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "On the larger sample of 108 sides, neither dim-region method met all three conditions on any side at any of the eleven lobe definitions",
+      "reviewer": "Across 108 lobe views and 11 lobe-edge definitions, neither dim-region method met all three conditions even once. Our power estimates above use the simulated lobes",
+      "r_range": [
+        4700,
+        4863
+      ],
+      "b_range": [
+        4487,
+        4622
+      ],
+      "id": "c281",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "These tests cover automated outlines on noiseless images",
+      "reviewer": "No automated outline on these noiseless images met our criteria for estimating power from the image alone",
+      "r_range": [
+        4865,
+        4970
+      ],
+      "b_range": [
+        4624,
+        4680
+      ],
+      "id": "c282",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": "taking the pressure of the undisturbed atmosphere at the lobe centre would lower the energy estimate by a further factor of 6.5–10.2. The gas in the lobe is that much more pressurised",
+      "reviewer": "the mean pressure inside each lobe is 6.5–10.2 times the pre-jet pressure at its centre, so using that undisturbed pressure would lower the energy estimate by the same factor",
+      "r_range": [
+        5051,
+        5225
+      ],
+      "b_range": [
+        4761,
+        4944
+      ],
+      "id": "c283",
+      "decision": null,
+      "by": null,
+      "at": null
+    },
+    {
+      "type": "text",
+      "file": "manuscript/text/brief.md",
+      "old_file": null,
+      "base": ". That test would need to measure the extra energy in this gas and count the work of pushing it",
+      "reviewer": ", provided we measure its extra energy and count the work of pushing gas",
+      "r_range": [
+        5313,
+        5385
+      ],
+      "b_range": [
+        5032,
+        5127
+      ],
+      "id": "c284",
+      "decision": null,
+      "by": null,
+      "at": null
+    }
+  ],
   "threads": [
     {
       "id": "t-3697f3e3",
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          1325,
-          1626
+          1330,
+          1638
         ],
-        "exact": "We test two automated methods for outlining X-ray depressions. Neither yields an outline suitable for estimating power in any of 108 lobe views at any tested threshold. A third method, which fits ellipses to bright rims, returns outlines for only 23 of 72 views and overestimates the volume in all 23.",
+        "exact": "We test two automated methods for outlining X-ray depressions. Neither yields an outline suitable for estimating power in any of 108 lobe views at any tested tracer threshold. A third method, which fits ellipses to bright rims, returns outlines for only 23 of 72 views and overestimates the volume in all 23.",
         "prefix": "lane raises this median to 91%. ",
         "suffix": " For the high-power group jet, u"
       },
@@ -46,10 +5452,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          6142,
-          6199
+          6195,
+          6252
         ],
         "exact": "the number of hosts closest to the low-power cluster case",
         "prefix": "99JetPower from 1 to 20 reduces ",
@@ -70,10 +5476,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          8524,
-          8648
+          8594,
+          8718
         ],
         "exact": "For the same pressure distribution and volume, the relativistic convention, $4pV$, gives an enthalpy 1.6 times our estimate.",
         "prefix": "{d}V .\n$$\nWe write $H=H_++H_-$. ",
@@ -94,10 +5500,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          11702,
-          11829
+          11733,
+          11860
         ],
         "exact": "In the high-power group the gap narrows at the other threshold, with thermal gains of 28.0% outside the lobes and 23.5% inside.",
         "prefix": " here, $10^{-3}$ and $10^{-4}$. ",
@@ -118,10 +5524,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          11922,
-          11976
+          11953,
+          12007
         ],
         "exact": "These comparisons show where thermal energy increased.",
         "prefix": "easurable amount of jet tracer. ",
@@ -142,14 +5548,14 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          14653,
-          14869
+          14628,
+          14844
         ],
         "exact": "is the enthalpy-weighted harmonic mean of the two lobe ages. We can separate the contributions of energy and age by expressing $Q_j$ as a fraction of the mean power delivered by the jets, $\\bar{Q}=D(t)/t$, as follows",
         "prefix": " age $t_{j,\\mathrm{eff}}=H/Q_j$ ",
-        "suffix": "\n$$\n\\frac{Q_j}{\\bar{Q}}=\\frac{H}"
+        "suffix": ":\n$$\n\\frac{Q_j}{\\bar{Q}}=\\frac{H"
       },
       "messages": [
         {
@@ -166,10 +5572,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          22344,
-          22388
+          22457,
+          22501
         ],
         "exact": "$H_X/H=(V_X/V)(p_X/\\bar{p}_{\\mathrm{lobe}})$",
         "prefix": "ed pressure $p_X$, the ratio is ",
@@ -190,10 +5596,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          26639,
-          26691
+          26771,
+          26823
         ],
         "exact": "reverses the effect of the age estimate on the slope",
         "prefix": "rsion or using the side-on area ",
@@ -214,10 +5620,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          29875,
-          30051
+          30064,
+          30240
         ],
         "exact": "Over 10–12 Myr, turning off the update increased the fraction of newly supplied energy that appeared as lobe enthalpy by 9 percentage points in the group and 13 in the cluster.",
         "prefix": "te may depress these fractions. ",
@@ -238,10 +5644,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:39fd65c405a9a0b5",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          33750,
-          33784
+          33934,
+          33968
         ],
         "exact": "[review model versions to confirm]",
         "prefix": "er sweep and the ellipse scores ",
@@ -262,7 +5668,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:f0682d538a18a5de",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           793,
           987
@@ -286,13 +5692,13 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:f0682d538a18a5de",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          1323,
-          1362
+          1306,
+          1345
         ],
         "exact": "multiply by 2.5 (for our simulated gas)",
-        "prefix": " volume. We add the results and ",
+        "prefix": "s volume across these cells and ",
         "suffix": " to estimate the lobe’s *enthalp"
       },
       "messages": [
@@ -310,10 +5716,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:f0682d538a18a5de",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          1989,
-          2202
+          1955,
+          2168
         ],
         "exact": "A close match can be misleading. At 50 million years we recover 99% of the weaker cluster jet’s energy with our usual 0.1% threshold. Raising the threshold to 1% gives **77%**. Lowering it to 0.01% gives **113%**.",
         "prefix": "<!-- claims: NAT-18 NAT-14 -->\n\n",
@@ -334,10 +5740,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:f0682d538a18a5de",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          4989,
-          5146
+          4814,
+          4971
         ],
         "exact": "Our power estimates above use the simulated lobes. No automated outline on these noiseless images met our criteria for estimating power from the image alone.",
         "prefix": "all three conditions even once. ",
@@ -358,7 +5764,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           414,
           447
@@ -382,7 +5788,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           1055,
           1125
@@ -406,7 +5812,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           1449,
           1505
@@ -430,7 +5836,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           2285,
           2374
@@ -454,7 +5860,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           2733,
           2820
@@ -478,7 +5884,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           4694,
           4803
@@ -502,10 +5908,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          5639,
-          5683
+          5692,
+          5736
         ],
         "exact": "the combined Bîrzan and Cavagnolo catalogues",
         "prefix": " |\n\nOf 44 named cavity hosts in ",
@@ -526,10 +5932,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          6324,
-          6376
+          6377,
+          6429
         ],
         "exact": "Applied to the original simulated radio luminosities",
         "prefix": "of the same hosts to that case. ",
@@ -550,10 +5956,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          7847,
-          7909
+          7905,
+          7967
         ],
         "exact": "Large-scale inflow appreciably changes the whole-domain energy",
         "prefix": "he outer boundaries to the jet. ",
@@ -574,10 +5980,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          9144,
-          9173
+          9210,
+          9239
         ],
         "exact": "each of three projected areas",
         "prefix": "inal volume and at least 95% of ",
@@ -598,7 +6004,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           9876,
           10288
@@ -622,7 +6028,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           10545,
           11097
@@ -646,10 +6052,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          11830,
-          11921
+          11861,
+          11952
         ],
         "exact": "Almost all of that ambient gain occurs in gas containing a measurable amount of jet tracer.",
         "prefix": "ide the lobes and 23.5% inside. ",
@@ -670,14 +6076,14 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          12703,
-          12757
+          12754,
+          12808
         ],
         "exact": "A numerical entropy update also changes lobe pressure.",
         "prefix": "<!-- claims: NAT-14 BND-17 -->\n\n",
-        "suffix": " We restarted each simulation tw"
+        "suffix": " In paired restarts from the sam"
       },
       "messages": [
         {
@@ -694,7 +6100,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           12809,
           13160
@@ -718,10 +6124,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          13613,
-          13630
+          13555,
+          13572
         ],
         "exact": "the lobe centroid",
         "prefix": "istance $R$ from the nucleus to ",
@@ -742,10 +6148,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          17275,
-          17457
+          17278,
+          17460
         ],
         "exact": "Adopting a stellar velocity dispersion of 295 km s$^{-1}$ raises the estimate to 66 Myr, and replacing the frontal area with the full side-on silhouette as well raises it to 108 Myr.",
         "prefix": "a give a buoyant age of 56 Myr. ",
@@ -766,10 +6172,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          17752,
-          17771
+          17791,
+          17810
         ],
         "exact": "XRAiSE prescription",
         "prefix": "vity at redshift 0.05 using the ",
@@ -790,10 +6196,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          18005,
-          18097
+          18008,
+          18100
         ],
         "exact": "We tested two image-only methods for outlining cavities on noiseless, full-depth X-ray maps.",
         "prefix": "rapolation outside their range. ",
@@ -814,10 +6220,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          18460,
-          18498
+          18502,
+          18540
         ],
         "exact": "To use an outline for an age estimate,",
         "prefix": "r snapshot gave 108 test views. ",
@@ -838,10 +6244,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          19347,
-          19442
+          19392,
+          19487
         ],
         "exact": "accounted for a median of 95% of the increase in integrated flux deficit relative to full depth",
         "prefix": "±10 kpc slab *before* jet onset ",
@@ -862,10 +6268,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          21805,
-          22237
+          21808,
+          22240
         ],
         "exact": "The ellipse method returned outlines in 23 of 72 views; at the working tracer threshold, all 23 overestimated the volume by 22–54%. Counting estimates within a factor of two of the true volume, the seed-and-grow method gave 19 and the radial method 26. Adopting the ellipse method required at least eight more than the better benchmark (34); with only 23 outlines returned, it fell short, so we retained the two original benchmarks.",
         "prefix": " and 40 Myr) for all four runs. ",
@@ -886,10 +6292,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          23080,
-          23166
+          23193,
+          23279
         ],
         "exact": "none of the three methods produced an outline that met our criteria for estimating age",
         "prefix": "ured. At the working threshold, ",
@@ -910,10 +6316,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          24720,
-          24896
+          24723,
+          24899
         ],
         "exact": "The excess energy of the swept-up gas relative to its upstream state could then be estimated and added to the cavity’s *internal* energy, counting the expansion work only once.",
         "prefix": "gas piled up around the cavity. ",
@@ -934,10 +6340,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          28196,
-          28424
+          28199,
+          28427
         ],
         "exact": "We expect less dimming at higher power, especially in groups: we treat G-HI as a reference case with negligible additional dimming, expect C-HI to be less affected than C-LO and regard the extent of dimming in G-LO as uncertain.",
         "prefix": "d less need for extra pressure. ",
@@ -958,10 +6364,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "snap:51de89a2a835ff72",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          29848,
-          30002
+          29851,
+          30005
         ],
         "exact": "In the high-power runs, lobe enthalpy accounts for 40–48% of the energy supplied at the working threshold and at most two thirds across all 11 thresholds.",
         "prefix": "nfold raises the ratio to 1.13. ",
@@ -982,10 +6388,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          32073,
-          32137
+          32257,
+          32321
         ],
         "exact": "privately retained images, target rasters, masks and fit records",
         "prefix": "he original inputs requires the ",
@@ -1006,10 +6412,10 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/main.md",
-        "rev": "git:634ef4b404276648d974382b5021093fcf29cef2",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
-          34088,
-          34162
+          34272,
+          34346
         ],
         "exact": "[The authors will reconcile the complete record of AI use before release.]",
         "prefix": "comparisons and paper guidance. ",
@@ -1030,7 +6436,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/figures.md",
-        "rev": "snap:86df1c89b4c87981",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           383,
           644
@@ -1054,7 +6460,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/figures.md",
-        "rev": "snap:86df1c89b4c87981",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           1658,
           2025
@@ -1078,7 +6484,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           1254,
           1305
@@ -1102,7 +6508,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           3218,
           3476
@@ -1126,7 +6532,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           3614,
           3852
@@ -1150,7 +6556,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           3879,
           4045
@@ -1174,7 +6580,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           4463,
           4813
@@ -1198,7 +6604,7 @@
       "status": "open",
       "anchor": {
         "file": "manuscript/text/brief.md",
-        "rev": "snap:b3026a0019693612",
+        "rev": "git:f1f470f64eea3cd4544da040adbcbd728a4fb19e",
         "range": [
           5023,
           5402
